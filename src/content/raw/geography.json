@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "geo-nile-length",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "How long is the Nile River, in kilometres?",
+    "answer": 6650,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Nile River",
+      "url": "https://www.britannica.com/place/Nile-River"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-everest-height",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "How high is the summit of Mount Everest above sea level, in metres, using the 2020 China-Nepal survey?",
+    "answer": 8849,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Mount Everest",
+      "url": "https://www.britannica.com/place/Mount-Everest"
+    },
+    "referenceYear": 2020,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-burj-khalifa-height",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "How tall is the Burj Khalifa in Dubai, in metres, including its spire?",
+    "answer": 828,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "Council on Tall Buildings and Urban Habitat",
+      "title": "Burj Khalifa",
+      "url": "https://www.skyscrapercenter.com/building/burj-khalifa/3"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-equator-circumference",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What is the circumference of the Earth around the equator, in kilometres?",
+    "answer": 40075,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-kilimanjaro-height",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "How high is Mount Kilimanjaro in Tanzania above sea level, in metres?",
+    "answer": 5895,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Mount Kilimanjaro",
+      "url": "https://www.britannica.com/place/Mount-Kilimanjaro"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-russia-area",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What is the total area of Russia, in millions of square kilometres?",
+    "answer": 17.1,
+    "unit": "million km²",
+    "decimals": 1,
+    "source": {
+      "publisher": "CIA World Factbook",
+      "title": "Russia",
+      "url": "https://www.cia.gov/the-world-factbook/countries/russia/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-channel-tunnel-length",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "How long is the Channel Tunnel between England and France, in kilometres, in total?",
+    "answer": 50.5,
+    "unit": "km",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Channel Tunnel",
+      "url": "https://www.britannica.com/topic/Channel-Tunnel"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-mount-fuji-height",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "How high is Mount Fuji in Japan above sea level, in metres?",
+    "answer": 3776,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Mount Fuji",
+      "url": "https://www.britannica.com/place/Mount-Fuji"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-antarctica-area",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What is the area of Antarctica, in millions of square kilometres?",
+    "answer": 14.2,
+    "unit": "million km²",
+    "decimals": 1,
+    "source": {
+      "publisher": "CIA World Factbook",
+      "title": "Antarctica",
+      "url": "https://www.cia.gov/the-world-factbook/countries/antarctica/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-great-wall-length",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "According to China's 2012 national survey, how long are all the Great Wall of China's historical wall sections combined, in kilometres?",
+    "answer": 21196,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "UNESCO World Heritage Centre",
+      "title": "The Great Wall",
+      "url": "https://whc.unesco.org/en/list/438/"
+    },
+    "referenceYear": 2012,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-sahara-area",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What is the approximate area of the Sahara Desert, in millions of square kilometres?",
+    "answer": 9.2,
+    "unit": "million km²",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Sahara",
+      "url": "https://www.britannica.com/place/Sahara-desert-Africa"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-challenger-deep-depth",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "How deep is the Challenger Deep in the Mariana Trench, the deepest known point in the ocean, in metres below sea level?",
+    "answer": 10935,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "NOAA",
+      "title": "Mariana Trench",
+      "url": "https://oceanservice.noaa.gov/facts/deepestpart.html"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-monaco-area",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What is the land area of Monaco, in square kilometres?",
+    "answer": 2,
+    "unit": "km²",
+    "decimals": 1,
+    "source": {
+      "publisher": "CIA World Factbook",
+      "title": "Monaco",
+      "url": "https://www.cia.gov/the-world-factbook/countries/monaco/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-panama-canal-length",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "How long is the Panama Canal from deep water to deep water, in kilometres?",
+    "answer": 82,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Panama Canal",
+      "url": "https://www.britannica.com/topic/Panama-Canal"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-suez-canal-length",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "How long is the Suez Canal in Egypt, in kilometres?",
+    "answer": 193,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Suez Canal",
+      "url": "https://www.britannica.com/topic/Suez-Canal"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-australia-area",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What is the total area of Australia, in millions of square kilometres?",
+    "answer": 7.7,
+    "unit": "million km²",
+    "decimals": 1,
+    "source": {
+      "publisher": "CIA World Factbook",
+      "title": "Australia",
+      "url": "https://www.cia.gov/the-world-factbook/countries/australia/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-nigeria-population",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What was the population of Nigeria in 2023, in millions of people?",
+    "answer": 224,
+    "unit": "million people",
+    "decimals": 0,
+    "source": {
+      "publisher": "United Nations",
+      "title": "World Population Prospects 2024",
+      "url": "https://population.un.org/wpp/"
+    },
+    "referenceYear": 2023,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-brazil-population",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "According to Brazil's 2022 census, how many people live in Brazil, in millions?",
+    "answer": 203,
+    "unit": "million people",
+    "decimals": 0,
+    "source": {
+      "publisher": "IBGE (Brazilian Institute of Geography and Statistics)",
+      "title": "Census 2022",
+      "url": "https://censo2022.ibge.gov.br/en/"
+    },
+    "referenceYear": 2022,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-lake-superior-area",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What is the surface area of Lake Superior, in square kilometres?",
+    "answer": 82100,
+    "unit": "km²",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Lake Superior",
+      "url": "https://www.britannica.com/place/Lake-Superior"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-angel-falls-height",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "How high is Angel Falls in Venezuela, the world's tallest uninterrupted waterfall, in metres?",
+    "answer": 979,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Angel Falls",
+      "url": "https://www.britannica.com/place/Angel-Falls"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-great-barrier-reef-length",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "Roughly how long is the Great Barrier Reef along the Queensland coast, in kilometres?",
+    "answer": 2300,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "Great Barrier Reef Marine Park Authority",
+      "title": "About the Reef",
+      "url": "https://www.gbrmpa.gov.au/the-reef/reef-facts"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-indonesia-islands",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "Roughly how many islands does Indonesia have?",
+    "answer": 17500,
+    "unit": "islands",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Indonesia",
+      "url": "https://www.britannica.com/place/Indonesia"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-london-sydney-distance",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What is the great-circle (shortest-path) distance from London to Sydney, in kilometres?",
+    "answer": 17000,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "Great Circle Mapper",
+      "title": "Distance calculator",
+      "url": "https://www.greatcirclemap.com/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-greenland-area",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What is the total area of Greenland, in square kilometres?",
+    "answer": 2166000,
+    "unit": "km²",
+    "decimals": 0,
+    "source": {
+      "publisher": "CIA World Factbook",
+      "title": "Greenland",
+      "url": "https://www.cia.gov/the-world-factbook/countries/greenland/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-tokyo-urban-population",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "How many people live in the Tokyo urban agglomeration, the world's most populous, as of 2023, in millions?",
+    "answer": 37,
+    "unit": "million people",
+    "decimals": 0,
+    "source": {
+      "publisher": "United Nations",
+      "title": "World Urbanization Prospects",
+      "url": "https://population.un.org/wup/"
+    },
+    "referenceYear": 2023,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-danube-length",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "How long is the Danube River, in kilometres?",
+    "answer": 2850,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Danube River",
+      "url": "https://www.britannica.com/place/Danube-River"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-trans-siberian-length",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "How long is the Trans-Siberian Railway from Moscow to Vladivostok, in kilometres?",
+    "answer": 9289,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Trans-Siberian Railroad",
+      "url": "https://www.britannica.com/topic/Trans-Siberian-Railroad"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-lake-baikal-depth",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "What is the maximum depth of Lake Baikal in Russia, the deepest lake on Earth, in metres?",
+    "answer": 1642,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "UNESCO World Heritage Centre",
+      "title": "Lake Baikal",
+      "url": "https://whc.unesco.org/en/list/754/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-canada-coastline",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "How long is Canada's total coastline, including islands, in kilometres?",
+    "answer": 202080,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "CIA World Factbook",
+      "title": "Canada",
+      "url": "https://www.cia.gov/the-world-factbook/countries/canada/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-france-time-zones",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "Counting overseas territories, how many time zones does France span (excluding its Antarctic claim)?",
+    "answer": 12,
+    "unit": "time zones",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "France",
+      "url": "https://www.britannica.com/place/France"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-ocean-average-depth",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "What is the average depth of the world's oceans, in metres?",
+    "answer": 3700,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "NOAA",
+      "title": "Ocean facts",
+      "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-chile-length",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "How far does Chile extend from north to south, in kilometres?",
+    "answer": 4300,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Chile",
+      "url": "https://www.britannica.com/place/Chile"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-lhasa-elevation",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "At roughly what elevation above sea level is the city of Lhasa, Tibet, in metres?",
+    "answer": 3650,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Lhasa",
+      "url": "https://www.britannica.com/place/Lhasa"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-mont-blanc-height",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "How high is Mont Blanc, the highest peak in the Alps, in metres?",
+    "answer": 4806,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Mont Blanc",
+      "url": "https://www.britannica.com/place/Mont-Blanc"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-gotthard-tunnel-length",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "How long is the Gotthard Base Tunnel in Switzerland, the world's longest railway tunnel, in kilometres?",
+    "answer": 57.1,
+    "unit": "km",
+    "decimals": 1,
+    "source": {
+      "publisher": "Swiss Federal Railways (SBB)",
+      "title": "Gotthard Base Tunnel",
+      "url": "https://www.sbb.ch/en"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-greenland-ice-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of Greenland's area is covered by its ice sheet?",
+    "answer": 80,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Greenland Ice Sheet",
+      "url": "https://climate.nasa.gov/vital-signs/ice-sheets/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-pacific-ocean-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of Earth's total surface area is covered by the Pacific Ocean?",
+    "answer": 32,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NOAA",
+      "title": "How big is the Pacific Ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/pacific.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-atlantic-ocean-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of Earth's total surface area is covered by the Atlantic Ocean?",
+    "answer": 21,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Atlantic Ocean",
+      "url": "https://www.britannica.com/place/Atlantic-Ocean"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-india-population-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the world's population lived in India in 2023?",
+    "answer": 17.8,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "United Nations",
+      "title": "World Population Prospects 2024",
+      "url": "https://population.un.org/wpp/"
+    },
+    "referenceYear": 2023,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-africa-land-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of Earth's total land area is in Africa?",
+    "answer": 20,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Africa",
+      "url": "https://www.britannica.com/place/Africa"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-england-population-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the United Kingdom's population lived in England at the 2021 census?",
+    "answer": 84,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Office for National Statistics",
+      "title": "Population estimates",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates"
+    },
+    "referenceYear": 2021,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-russia-asia-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of Russia's land area lies in Asia, east of the Ural Mountains?",
+    "answer": 77,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Russia",
+      "url": "https://www.britannica.com/place/Russia"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-japan-forest-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of Japan's land area is covered by forest?",
+    "answer": 68,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "FAO",
+      "title": "Global Forest Resources Assessment 2020",
+      "url": "https://www.fao.org/forest-resources-assessment/en/"
+    },
+    "referenceYear": 2020,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-japan-mountain-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "Roughly what percentage of Japan's land area is mountainous?",
+    "answer": 73,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Japan",
+      "url": "https://www.britannica.com/place/Japan"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-nz-north-island-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of New Zealand's population lives on the North Island?",
+    "answer": 77,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Stats NZ",
+      "title": "Population estimates",
+      "url": "https://www.stats.govt.nz/topics/population"
+    },
+    "referenceYear": 2023,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-earth-land-ice-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "About what percentage of Earth's land area is covered by glaciers and ice sheets?",
+    "answer": 10,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USGS",
+      "title": "Glaciers and icecaps",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/glaciers-and-icecaps-storing-water-ice"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-amazon-brazil-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the Amazon rainforest lies within Brazil?",
+    "answer": 60,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "World Wildlife Fund",
+      "title": "Amazon",
+      "url": "https://www.worldwildlife.org/places/amazon"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-africa-population-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the world's population lived in Africa in 2023?",
+    "answer": 18,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "United Nations",
+      "title": "World Population Prospects 2024",
+      "url": "https://population.un.org/wpp/"
+    },
+    "referenceYear": 2023,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-antarctica-land-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "Antarctica makes up what percentage of Earth's total land area?",
+    "answer": 9,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "CIA World Factbook",
+      "title": "World: Geography",
+      "url": "https://www.cia.gov/the-world-factbook/countries/world/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-netherlands-below-sea-level",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the Netherlands' land area lies below sea level?",
+    "answer": 26,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Government of the Netherlands",
+      "title": "Water management",
+      "url": "https://www.government.nl/topics/water-management"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-coastal-population-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the world's population lives within 100 km of a coast?",
+    "answer": 40,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "United Nations",
+      "title": "Atlas of the Oceans",
+      "url": "https://www.un.org/depts/los/global_reporting/WOA_RPROC/Chapter_18.pdf"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-australia-arid-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "About what percentage of Australia's land area is arid or semi-arid?",
+    "answer": 70,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Geoscience Australia",
+      "title": "Australia's landscape",
+      "url": "https://www.ga.gov.au/scientific-topics/national-location-information/dimensions/climate"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-india-agri-land-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of India's land area is agricultural land?",
+    "answer": 60,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "World Bank",
+      "title": "Agricultural land (% of land area)",
+      "url": "https://data.worldbank.org/indicator/AG.LND.AGRI.ZS?locations=IN"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-world-agri-land-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the world's total land area is used for agriculture (cropland plus pasture)?",
+    "answer": 37,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "FAO",
+      "title": "FAOSTAT Land Use",
+      "url": "https://www.fao.org/faostat/en/#data/RL"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-ontario-population-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Canada's population lived in Ontario at the 2021 census?",
+    "answer": 38,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Statistics Canada",
+      "title": "Census of Population 2021",
+      "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/index-eng.cfm"
+    },
+    "referenceYear": 2021,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-moscow-population-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Russia's population lives in the city of Moscow (city proper), per the 2021 census?",
+    "answer": 9,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Rosstat",
+      "title": "All-Russian Population Census 2020/21",
+      "url": "https://rosstat.gov.ru/vpn_popul"
+    },
+    "referenceYear": 2021,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-seoul-capital-area-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of South Korea's population lives in the Seoul Capital Area (Seoul, Incheon and Gyeonggi)?",
+    "answer": 50,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Statistics Korea (KOSTAT)",
+      "title": "Population Census",
+      "url": "https://kostat.go.kr/anse/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-java-population-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Indonesia's population lives on the island of Java (2020 census)?",
+    "answer": 56,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Statistics Indonesia (BPS)",
+      "title": "Population Census 2020",
+      "url": "https://sensus.bps.go.id/"
+    },
+    "referenceYear": 2020,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-western-australia-area-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Australia's land area is Western Australia?",
+    "answer": 33,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Geoscience Australia",
+      "title": "Area of Australia - States and Territories",
+      "url": "https://www.ga.gov.au/scientific-topics/national-location-information/dimensions/area-of-australia-states-and-territories"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-nunavut-area-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Canada's total area (land and fresh water) is the territory of Nunavut?",
+    "answer": 21,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Statistics Canada",
+      "title": "Land and freshwater area",
+      "url": "https://www150.statcan.gc.ca/n1/pub/11-402-x/2012000/chap/geo/tbl/tbl07-eng.htm"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-us-federal-land-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the land in the United States is owned by the federal government?",
+    "answer": 28,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Congressional Research Service",
+      "title": "Federal Land Ownership",
+      "url": "https://crsreports.congress.gov/product/pdf/R/R42346"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-arctic-ocean-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the world's total ocean area does the Arctic Ocean make up?",
+    "answer": 4,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Arctic Ocean",
+      "url": "https://www.britannica.com/place/Arctic-Ocean"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-ulaanbaatar-population-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "What percentage of Mongolia's population lives in its capital, Ulaanbaatar (2022)?",
+    "answer": 47,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "National Statistics Office of Mongolia",
+      "title": "Population",
+      "url": "https://www.nso.mn/en"
+    },
+    "referenceYear": 2022,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-nz-renewable-electricity",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "What percentage of New Zealand's electricity generation came from renewable sources in 2022?",
+    "answer": 82,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "MBIE (New Zealand)",
+      "title": "Energy in New Zealand",
+      "url": "https://www.mbie.govt.nz/building-and-energy/energy-and-natural-resources/energy-statistics-and-modelling/energy-statistics/"
+    },
+    "referenceYear": 2022,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-canada-freshwater-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "What percentage of Canada's total area is covered by fresh water?",
+    "answer": 9,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Statistics Canada",
+      "title": "Land and freshwater area",
+      "url": "https://www150.statcan.gc.ca/n1/pub/11-402-x/2012000/chap/geo/tbl/tbl07-eng.htm"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-turkey-europe-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "What percentage of Turkey's land area lies in Europe (Thrace)?",
+    "answer": 3,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Turkey",
+      "url": "https://www.britannica.com/place/Turkey"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-freshwater-in-ice-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the world's fresh water is held in glaciers and ice caps?",
+    "answer": 69,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USGS",
+      "title": "Where is Earth's water?",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "geo-finland-lake-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "What percentage of Finland's total area is inland water?",
+    "answer": 10,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "CIA World Factbook",
+      "title": "Finland",
+      "url": "https://www.cia.gov/the-world-factbook/countries/finland/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-reykjavik-area-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "What percentage of Iceland's population lives in the Capital Region around Reykjavik?",
+    "answer": 64,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Statistics Iceland",
+      "title": "Population",
+      "url": "https://statice.is/statistics/population/"
+    },
+    "referenceYear": 2023,
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-baikal-freshwater-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the world's unfrozen surface fresh water does Lake Baikal hold?",
+    "answer": 20,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "UNESCO World Heritage Centre",
+      "title": "Lake Baikal",
+      "url": "https://whc.unesco.org/en/list/754/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  }
+]

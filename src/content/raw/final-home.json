@@ -1,0 +1,852 @@
+[
+ {
+  "id": "fh-nickel-is-nickel",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a US nickel is actually nickel?",
+  "answer": 25,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Mint",
+   "title": "Coin Specifications",
+   "url": "https://www.usmint.gov/learn/coin-and-medal-programs/coin-specifications"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-vinegar-acid",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "What percentage of white distilled vinegar is acetic acid?",
+  "answer": 5,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Vinegar",
+   "url": "https://www.britannica.com/topic/vinegar"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-rubbing-alcohol",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "What percentage alcohol is a typical bottle of rubbing alcohol from a pharmacy?",
+  "answer": 70,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Isopropyl alcohol",
+   "url": "https://www.britannica.com/science/isopropyl-alcohol"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fh-heavy-cream-fat",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "What is the minimum percentage of milk fat in US heavy cream?",
+  "answer": 36,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Code of Federal Regulations",
+   "title": "21 CFR 131.150 Heavy cream",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-131/subpart-B/section-131.150"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-maple-syrup-sugar",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "What is the minimum percentage of sugar in pure maple syrup?",
+  "answer": 66,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "Maple Syrup Grades and Standards",
+   "url": "https://www.ams.usda.gov/grades-standards/maple-syrup-grades-and-standards"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-honey-sugar",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "What percentage of honey's weight is sugar?",
+  "answer": 82,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-dry-pasta-carbs",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "What percentage of dry spaghetti's weight is carbohydrate?",
+  "answer": 75,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-peroxide-bottle",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "What percentage hydrogen peroxide is in the brown bottle sold at drugstores?",
+  "answer": 3,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Hydrogen peroxide",
+   "url": "https://www.britannica.com/science/hydrogen-peroxide"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-ev-to-wheels",
+  "kind": "stat",
+  "category": "Transport",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the electricity an electric car draws from the grid reaches its wheels as power?",
+  "answer": 77,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Department of Energy",
+   "title": "How Do All-Electric Cars Work?",
+   "url": "https://www.fueleconomy.gov/feg/evtech.shtml"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fh-workweek-share",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "A 40-hour workweek is what percentage of all the hours in a week?",
+  "answer": 23.8,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "US Department of Labor",
+   "title": "Wage and Hour Division: Fair Labor Standards Act",
+   "url": "https://www.dol.gov/agencies/whd/flsa"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-milk-sugar",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "What percentage of whole milk's weight is sugar?",
+  "answer": 5,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-walnut-fat",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "What percentage of a walnut's weight is fat?",
+  "answer": 65,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-chip-fat",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a potato chip's weight is fat?",
+  "answer": 35,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-burger-max-fat",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "What is the most fat, as a percentage of weight, that US law allows in ground beef sold as hamburger?",
+  "answer": 30,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Code of Federal Regulations",
+   "title": "9 CFR 319.15 Miscellaneous beef products",
+   "url": "https://www.ecfr.gov/current/title-9/chapter-III/subchapter-A/part-319/subpart-A/section-319.15"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-icecream-milkfat",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "What is the minimum percentage of milk fat in US ice cream?",
+  "answer": 10,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Code of Federal Regulations",
+   "title": "21 CFR 135.110 Ice cream",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-135/subpart-B/section-135.110"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-peanut-butter-peanuts",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "What is the minimum percentage of peanuts in US peanut butter?",
+  "answer": 90,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Code of Federal Regulations",
+   "title": "21 CFR 164.150 Peanut butter",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-164/subpart-B/section-164.150"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-led-savings",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "LED bulbs use at least what percentage less energy than old incandescent bulbs?",
+  "answer": 75,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Department of Energy",
+   "title": "LED Lighting",
+   "url": "https://www.energy.gov/energysaver/led-lighting"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-crude-to-gasoline",
+  "kind": "stat",
+  "category": "Transport",
+  "difficulty": "challenging",
+  "prompt": "What percentage of a barrel of crude oil is refined into gasoline in the US?",
+  "answer": 45,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Energy Information Administration",
+   "title": "How many gallons of gasoline and diesel fuel are made from one barrel of oil?",
+   "url": "https://www.eia.gov/tools/faqs/faq.php?id=327&t=6"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fh-outdoor-water",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the water used by an average US household goes outdoors?",
+  "answer": 30,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Environmental Protection Agency",
+   "title": "WaterSense: Statistics and Facts",
+   "url": "https://www.epa.gov/watersense/statistics-and-facts"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fh-ramp-slope",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "What is the steepest slope, as a percentage, allowed for a wheelchair ramp in the US?",
+  "answer": 8.3,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "US Department of Justice",
+   "title": "2010 ADA Standards for Accessible Design",
+   "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-pmi-down-payment",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "What percentage down payment on a home lets a buyer avoid private mortgage insurance?",
+  "answer": 20,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Consumer Financial Protection Bureau",
+   "title": "What is mortgage insurance and how does it work?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-mortgage-insurance-and-how-does-it-work-en-1953/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fh-bread-carbs",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "What percentage of white bread's weight is carbohydrate?",
+  "answer": 49,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-egg-yolk-calories",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "What percentage of a large egg's calories are in the yolk?",
+  "answer": 76,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fh-peanut-protein",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a peanut's weight is protein?",
+  "answer": 26,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-egg-protein",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "What percentage of a raw egg's weight is protein?",
+  "answer": 12.6,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-three-for-two",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "What percentage do you save when a store sells three items for the price of two?",
+  "answer": 33.3,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Percentage",
+   "url": "https://www.britannica.com/science/percentage"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-rice-carbs",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "What percentage of uncooked white rice's weight is carbohydrate?",
+  "answer": 80,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-silver-coins",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "Before 1965, what percentage of a US dime or quarter was silver?",
+  "answer": 90,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Mint",
+   "title": "Coin Specifications",
+   "url": "https://www.usmint.gov/learn/coin-and-medal-programs/coin-specifications"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-100-proof",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "What percentage alcohol by volume is a 100-proof spirit?",
+  "answer": 50,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Proof",
+   "url": "https://www.britannica.com/science/proof-alcohol"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-water-heating-energy",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a typical home's energy use goes to heating water?",
+  "answer": 18,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Department of Energy",
+   "title": "Water Heating",
+   "url": "https://www.energy.gov/energysaver/water-heating"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fh-water-boils",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "At what temperature does water boil at sea level, in degrees Fahrenheit?",
+  "answer": 212,
+  "unit": "°F",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Boiling point",
+   "url": "https://www.britannica.com/science/boiling-point"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-counter-height",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "How tall is a standard kitchen counter, in inches?",
+  "answer": 36,
+  "unit": "inches",
+  "decimals": 0,
+  "source": {
+   "publisher": "National Kitchen & Bath Association",
+   "title": "NKBA Kitchen Planning Guidelines",
+   "url": "https://www.nkba.org/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fh-outlet-volts",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "How many volts does a standard US wall outlet supply?",
+  "answer": 120,
+  "unit": "volts",
+  "decimals": 0,
+  "source": {
+   "publisher": "Electrical Safety Foundation International",
+   "title": "Electrical safety",
+   "url": "https://www.esfi.org/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-queen-width",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "How wide is a queen-size mattress, in inches?",
+  "answer": 60,
+  "unit": "inches",
+  "decimals": 0,
+  "source": {
+   "publisher": "Sleep Foundation",
+   "title": "Mattress Sizes and Dimensions",
+   "url": "https://www.sleepfoundation.org/mattress-information/mattress-sizes-and-dimensions"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-ream-sheets",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "How many sheets of paper are in a ream?",
+  "answer": 500,
+  "unit": "sheets",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Paper",
+   "url": "https://www.britannica.com/technology/paper"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-toothbrush-months",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "After how many months should you replace your toothbrush?",
+  "answer": 3,
+  "unit": "months",
+  "decimals": 0,
+  "source": {
+   "publisher": "American Dental Association",
+   "title": "Mouth Healthy: Toothbrushes",
+   "url": "https://www.mouthhealthy.org/all-topics-a-z/toothbrushes"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-ground-beef-temp",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "At what internal temperature in degrees Fahrenheit is ground beef safe to eat?",
+  "answer": 160,
+  "unit": "°F",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "Safe Minimum Internal Temperature Chart",
+   "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-minimum-internal-temperature-chart"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-water-heater-temp",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What temperature, in degrees Fahrenheit, does the US Department of Energy recommend for a home water heater?",
+  "answer": 120,
+  "unit": "°F",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Department of Energy",
+   "title": "Reduce Hot Water Use for Energy Savings",
+   "url": "https://www.energy.gov/energysaver/reduce-hot-water-use-energy-savings"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-dollar-length",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "How long is a US dollar bill, in inches?",
+  "answer": 6.1,
+  "unit": "inches",
+  "decimals": 1,
+  "source": {
+   "publisher": "Federal Reserve",
+   "title": "Currency FAQs",
+   "url": "https://www.federalreserve.gov/faqs/currency_12773.htm"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-mortgage-term",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "How many years is the most common US home mortgage term?",
+  "answer": 30,
+  "unit": "years",
+  "decimals": 0,
+  "source": {
+   "publisher": "Consumer Financial Protection Bureau",
+   "title": "Owning a Home",
+   "url": "https://www.consumerfinance.gov/owning-a-home/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-gallon-water-weight",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "How many pounds does a gallon of water weigh?",
+  "answer": 8.3,
+  "unit": "pounds",
+  "decimals": 1,
+  "source": {
+   "publisher": "US Geological Survey",
+   "title": "Water Density",
+   "url": "https://www.usgs.gov/special-topics/water-science-school/science/water-density"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-lane-width",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "How wide is a standard highway lane in the US, in feet?",
+  "answer": 12,
+  "unit": "feet",
+  "decimals": 0,
+  "source": {
+   "publisher": "Federal Highway Administration",
+   "title": "Lane Width",
+   "url": "https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-nickel-grams",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "How many grams does a US nickel weigh?",
+  "answer": 5,
+  "unit": "grams",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Mint",
+   "title": "Coin Specifications",
+   "url": "https://www.usmint.gov/learn/coin-and-medal-programs/coin-specifications"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-incandescent-hours",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "How many hours does a typical incandescent light bulb last?",
+  "answer": 1000,
+  "unit": "hours",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Department of Energy",
+   "title": "Lighting Choices to Save You Money",
+   "url": "https://www.energy.gov/energysaver/lighting-choices-save-you-money"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-olive-oil-tbsp",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "How many calories are in one tablespoon of olive oil?",
+  "answer": 119,
+  "unit": "calories",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-rice-cup-cal",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "How many calories are in one cup of cooked white rice?",
+  "answer": 205,
+  "unit": "calories",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-coffee-caffeine",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "How many milligrams of caffeine are in an 8 oz cup of brewed coffee?",
+  "answer": 95,
+  "unit": "mg",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Food and Drug Administration",
+   "title": "Spilling the Beans: How Much Caffeine Is Too Much?",
+   "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fh-two-by-four",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "How wide is a standard 2x4 board, in inches?",
+  "answer": 3.5,
+  "unit": "inches",
+  "decimals": 1,
+  "source": {
+   "publisher": "USDA Forest Products Laboratory",
+   "title": "Wood Handbook",
+   "url": "https://www.fpl.fs.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-dollar-lifespan",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "How many years does a US one-dollar bill last in circulation, on average?",
+  "answer": 6.6,
+  "unit": "years",
+  "decimals": 1,
+  "source": {
+   "publisher": "Federal Reserve",
+   "title": "How long is the lifespan of U.S. paper money?",
+   "url": "https://www.federalreserve.gov/faqs/how-long-is-the-lifespan-of-us-paper-money.htm"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fh-stud-spacing",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "How many inches apart, center to center, are wall studs usually spaced in a house?",
+  "answer": 16,
+  "unit": "inches",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA Forest Products Laboratory",
+   "title": "Wood Handbook",
+   "url": "https://www.fpl.fs.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ }
+]

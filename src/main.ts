@@ -1,0 +1,381 @@
+import '@fontsource/jersey-15';
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/500.css';
+import '@fontsource/inter/600.css';
+import '@fontsource/inter/800.css';
+import { Attempt, Authority, AnswerReceipt, browserStorage, RuleError } from './rules/authority';
+import { DESTINATIONS, destinationFor, MAX_TOTAL, scoreGuess } from './rules/scoring';
+import { DESIGNS as SHIPS, forge as forgeShip, RED as RED_PAL, GOLD as GOLD_PAL } from './game/shipforge';
+import { Scene } from './game/scene';
+import { BANK } from './rules/content';
+import { play, sfx } from './game/sfx';
+
+const app = document.getElementById('app')!;
+const live = document.getElementById('live')!;
+// Dev aid: ?sandbox keeps a throwaway game in sessionStorage so testing never touches real progress.
+const params = new URLSearchParams(location.search);
+// Dev-only switches are compiled out of production builds (import.meta.env.DEV is false there).
+const sandbox = import.meta.env.DEV && params.has('sandbox');
+// Dev aid: ?demo=<screen> renders any screen from throwaway in-memory data (used by screens.html)
+const demo = import.meta.env.DEV ? params.get('demo') : null;
+const mem = new Map<string, string>();
+const auth = new Authority(demo ? {
+  get: k => mem.get(k) ?? null, set: (k, v) => void mem.set(k, v), remove: k => void mem.delete(k), keys: () => [...mem.keys()],
+} as ReturnType<typeof browserStorage> : sandbox ? {
+  get: k => sessionStorage.getItem(k), set: (k, v) => sessionStorage.setItem(k, v), remove: k => sessionStorage.removeItem(k),
+  keys: () => Object.keys(sessionStorage).filter(k => k.startsWith('statistica:attempt:')),
+} as ReturnType<typeof browserStorage> : browserStorage());
+const scene = new Scene(document.getElementById('space') as HTMLCanvasElement);
+const prefs = JSON.parse(localStorage.getItem('statistica:prefs') ?? '{}') as { reducedMotion?: boolean; sound?: boolean };
+sfx.enabled = prefs.sound ?? true;
+const applyPrefs = () => {
+  const rm = prefs.reducedMotion ?? matchMedia('(prefers-reduced-motion: reduce)').matches;
+  scene.reducedMotion = rm; document.body.classList.toggle('rm', rm);
+};
+applyPrefs();
+
+let attempt: Attempt | null = null;
+const syncGold = (a: Attempt | null) => (scene.golden = !!a?.rounds.some(r => r.receipt?.points === 100));
+let timerId = 0;
+const fmt = (n: number) => n.toLocaleString('en-US');
+const h = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+const say = (s: string) => { live.textContent = ''; setTimeout(() => (live.textContent = s), 30) };
+const markColor = (p: number) => `rgb(${p >= 100 ? '255,210,90' : p >= 95 ? '90,216,255' : p >= 85 ? '90,255,176' : p >= 65 ? '184,240,74' : p >= 40 ? '255,162,74' : '255,72,96'})`; // tier colours
+
+function hud(right: string) {
+  if (!attempt) return `<header class="hud"><div class="logo">STATISTICA</div><div>${right}</div></header>`;
+  const a = attempt, total = a.totalPoints;
+  const pips = a.rounds.map((r, i) => `<i class="${r.receipt ? 'done' : i === a.currentIndex ? 'now' : ''}"></i>`).join('');
+  return `<header class="topbar">
+    <div class="chip"><small>SCORE</small><b id="hud-score">${total}</b></div>
+    <div class="prog" aria-label="Question ${a.currentIndex + 1} of 7"><div class="pips">${pips}</div><small>QUESTION ${a.currentIndex + 1} OF 7</small></div>
+    <div></div>
+    <div class="corner">${right}</div></header>`;
+}
+
+// ---------- Home ----------
+function home() {
+  clearInterval(timerId);
+  const d = auth.getDaily();
+  const a = d.resumable ?? d.today;
+  attempt = null;
+  scene.setTotal(a?.totalPoints ?? 0); syncGold(a);
+  const label = !a ? 'Play Daily Challenge' : a.state === 'completed' ? 'View Results' : a.state === 'expired' ? 'Challenge Closed' : 'Resume';
+  const resetIn = () => { const ms = d.nextResetAt - Date.now(); const hh = Math.floor(ms / 3.6e6), mm = Math.floor(ms / 6e4) % 60; return `${hh}h ${String(mm).padStart(2, '0')}m` };
+  app.innerHTML = `${hud(`<button class="icon-btn" data-go="settings" aria-label="Settings">⚙</button>`)}
+    <div class="spacer"></div>
+    <section class="dock home fade-in">
+      <h1 class="title" data-text="STATISTICA">STATISTICA</h1>
+      <p class="tag">HOW FAR CAN YOUR KNOWLEDGE TAKE YOU?</p><p class="fine top">7 questions · 30 seconds each · closer guesses fly farther</p>
+      <button class="btn" id="play" ${a?.state === 'expired' ? 'disabled' : ''}>${label}</button>
+      <p class="fine">DAILY CHALLENGE #${String(d.ordinal).padStart(3, '0')} · 7 questions · resets in <span id="reset">${resetIn()}</span></p>
+      ${d.damaged ? `<p class="err">Saved progress for today is damaged and can’t be replayed officially.</p>` : ''}
+      <nav class="nav"><button class="link" data-go="how">How to Play</button><button class="link" data-go="stats">Statistics</button></nav>
+    </section>`;
+  const play = document.getElementById('play') as HTMLButtonElement;
+  play.disabled = play.disabled || d.damaged;
+  play.onclick = () => {
+    try { attempt = auth.startOrResume(a?.challengeId); } catch (e) { return alertErr(e) }
+    attempt.state === 'completed' ? results() : roundView();
+  };
+  play.focus();
+  bindNav();
+}
+
+function bindNav() {
+  app.querySelectorAll<HTMLElement>('[data-go]').forEach(el => (el.onclick = () => ({ home, how, stats, settings } as Record<string, () => void>)[el.dataset.go!]()));
+}
+
+// ---------- Question ----------
+function roundView() {
+  const a = attempt!;
+  if (a.state === 'completed') return results();
+  const r = a.rounds[a.currentIndex];
+  if (r.receipt) return reveal(r.receipt);
+  const prompt = auth.prompt(a);
+  app.innerHTML = `${hud(`<button class="icon-btn" data-go="settings" aria-label="Settings (timer keeps running)">⚙</button>`)}
+    <div class="spacer"></div>
+    <section class="qpanel fade-in"><div class="kicker"><span>${h(prompt.categoryId.toUpperCase())}</span><span>QUESTION ${prompt.position} OF 7</span></div>
+      <h2 class="prompt" id="q" tabindex="-1">${h(prompt.prompt)}</h2></section>
+    <form class="dock inputbar fade-in" id="f" novalidate>
+      <div class="ring" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" class="track"/><circle cx="20" cy="20" r="17" class="arc" id="ring"/></svg><span id="timer" role="timer">30</span></div>
+      <div class="field"><input id="g" inputmode="decimal" autocomplete="off" aria-label="Your guess in ${h(prompt.unitLabel)}" aria-describedby="err" placeholder="your estimate…" /><span class="unit">${h(prompt.unitLabel)}</span></div>
+      <button class="btn lock" id="lock">LOCK IN</button>
+    </form>
+    <div class="dock err" id="err" role="alert"></div>`;
+  bindNav();
+  const input = document.getElementById('g') as HTMLInputElement;
+  const err = document.getElementById('err')!;
+  const timer = document.getElementById('timer')!;
+  const ring = document.getElementById('ring')!;
+  // Deadline starts only now that prompt + input are on screen.
+  const { deadlineAt } = auth.beginRound(a);
+  let rev = r.draft?.rev ?? 0;
+  if (r.draft) input.value = r.draft.raw;
+  input.focus();
+  input.oninput = () => {
+    input.value = input.value.replace(/[^\d.,]/g, '');
+    err.textContent = '';
+    play.key();
+    try { auth.saveDraft(a, ++rev, input.value) } catch { /* deadline passed; tick handles it */ }
+  };
+  let announced = new Set<number>(); let lastTick = -1;
+  const tick = () => {
+    const left = Math.max(0, deadlineAt - Date.now());
+    const s = Math.ceil(left / 1000);
+    timer.textContent = String(s);
+    ring.style.strokeDashoffset = String(106.8 * (1 - left / 30000));
+    timer.parentElement!.classList.toggle('low', s <= 5);
+    for (const m of [10, 5]) if (s === m && !announced.has(m)) { announced.add(m); say(`${m} seconds left`) }
+    if (s <= 5 && s > 0 && s !== lastTick) { lastTick = s; play.tick() }
+    if (left <= 0 && !a.rounds[a.currentIndex].receipt) { clearInterval(timerId); reveal(auth.resolveTimeout(a)) }
+  };
+  clearInterval(timerId); timerId = window.setInterval(tick, 200); tick();
+  const opId = `lock-${a.attemptId}-${a.currentIndex}`; // stable per round: repeated taps return one receipt
+  (document.getElementById('f') as HTMLFormElement).onsubmit = e => {
+    e.preventDefault();
+    try {
+      const rc = auth.lockAnswer(a, opId, input.value);
+      play.lock();
+      clearInterval(timerId); reveal(rc);
+    } catch (x) {
+      if (x instanceof RuleError && x.code === 'INVALID_INPUT') { err.textContent = x.message; input.focus(); }
+      else alertErr(x);
+    }
+  };
+}
+
+// ---------- Reveal ----------
+function reveal(rc: AnswerReceipt) {
+  const a = attempt!;
+  const last = a.currentIndex === 6;
+  const prevTotal = rc.cumulativeTotal - rc.points;
+  const guess = rc.normalizedGuess === null ? '—' : fmt(rc.normalizedGuess);
+  const tier = rc.normalizedGuess === null ? 'way-off' : rc.accuracyLabel.toLowerCase().replace(' ', '-');
+  const g = rc.normalizedGuess;
+  const offPct = g === null ? 0 : Math.abs(g - rc.actualAnswer) / rc.actualAnswer * 100;
+  const ratio = g === null ? 1 : Math.max(g / rc.actualAnswer, rc.actualAnswer / g);
+  const offText = g === null ? '' : g === rc.actualAnswer ? 'Exact!'
+    : ratio >= 2 ? `${ratio < 10 ? ratio.toFixed(1) : Math.round(ratio)}× too ${g > rc.actualAnswer ? 'high' : 'low'}`
+    : `${offPct < 1 ? offPct.toFixed(1) : Math.round(offPct)}% ${g > rc.actualAnswer ? 'high' : 'low'}`;
+  app.innerHTML = `${hud('')}
+    <div class="spacer"></div>
+    <section class="dock reveal tier-${tier}" id="rv">
+      <div class="compare"><div class="guess"><small>YOUR GUESS</small><b>${guess}</b> <span class="src">${rc.normalizedGuess === null ? 'No answer' : h(rc.unitLabel)}</span></div>
+        <div class="actual fade-in"><small>ACTUAL ANSWER</small><b>${fmt(rc.actualAnswer)}</b> <span class="src">${h(rc.unitLabel)}</span></div></div>
+      <div class="award"><span class="pts" id="pts">+0</span><span class="tierpill">${rc.normalizedGuess === null ? 'No Answer' : rc.accuracyLabel}</span></div>
+      <div class="meterrow"><div class="meter" aria-hidden="true"><i id="meter"></i></div>${offText ? `<span class="off">${offText}</span>` : ''}</div>
+      <div id="more" style="opacity:0;transition:opacity .3s">
+        <p class="src srcline"><a href="${h(rc.source.url)}" target="_blank" rel="noopener">${h(rc.source.publisher)} — ${h(rc.source.title)} ↗</a><span>unverified draft</span></p>
+        <button class="btn" id="next" style="margin-top:12px">${last ? 'View Results' : 'Next Question'}</button>
+      </div>
+      <div style="text-align:center"><button class="link" id="skip">Skip animation</button></div>
+    </section>`;
+  say(`Actual answer ${fmt(rc.actualAnswer)} ${rc.unitLabel}. ${rc.points} points, ${rc.accuracyLabel}. Total ${rc.cumulativeTotal}.`);
+  const pts = document.getElementById('pts')!, more = document.getElementById('more')!, score = document.getElementById('hud-score')!;
+  const next = document.getElementById('next') as HTMLButtonElement;
+  let done = false;
+  const settle = () => {
+    if (done) return; done = true;
+    pts.textContent = `+${rc.points}`; score.textContent = String(rc.cumulativeTotal);
+    (document.getElementById('meter') as HTMLElement).style.width = `${rc.points}%`;
+    if (rc.points < 40 && !scene.reducedMotion) document.getElementById('rv')?.classList.add('shake');
+    
+    more.style.opacity = '1';
+    document.getElementById('skip')?.remove(); next.focus();
+  };
+  syncGold(a);
+  const fb = scene.feedback(rc.points, rc.cumulativeTotal);
+  scene.flashWith(TIER_RGB[tier], rc.points >= 85 ? 0.55 : rc.points < 40 ? 0.45 : 0.25);
+  play.feedback(fb);
+  const label = rc.normalizedGuess === null ? 'NO ANSWER' : rc.accuracyLabel.toUpperCase();
+  const banner = fb.kind === 'gold' ? ['BULLSEYE!', 'gold'] : fb.kind === 'bad' ? [label, 'bad'] : fb.kind === 'nudge' && !fb.warp ? null
+    : [fb.warp ? `${label} · ${destinationFor(rc.cumulativeTotal).name.toUpperCase()}` : label, fb.kind === 'boost' ? 'boost' : 'hyper'];
+  document.querySelectorAll('.banner').forEach(b => b.remove());
+  if (banner && !scene.reducedMotion) {
+    const el = document.createElement('div'); el.className = `banner ${banner[1]}`; el.textContent = banner[0]; el.setAttribute('aria-hidden', 'true');
+    el.style.animationDuration = `${Math.max(1400, fb.duration)}ms`;
+    document.body.appendChild(el); setTimeout(() => el.remove(), Math.max(1400, fb.duration) + 100);
+  }
+  pts.classList.add(`tier-${fb.kind}`);
+  if (scene.reducedMotion) settle();
+  else {
+    const t0 = performance.now() + 500;
+    const step = (t: number) => {
+      if (done) return;
+      const k = Math.max(0, Math.min(1, (t - t0) / 650));
+      pts.textContent = `+${Math.round(rc.points * k)}`;
+      score.textContent = String(prevTotal + Math.round(rc.points * Math.max(0, Math.min(1, (t - t0 - 400) / 500))));
+      (document.getElementById('meter') as HTMLElement).style.width = `${rc.points * k}%`;
+      if (k >= 1 && !pts.classList.contains('pulse')) { pts.classList.add('pulse'); burst(pts, rc.points, tier) }
+      if (t - t0 > 1300) settle(); else requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+  document.getElementById('skip')!.onclick = () => { scene.settle(); settle() };
+  next.onclick = () => { document.querySelectorAll('.banner').forEach(b => b.remove()); scene.settle(); settle(); if (last) return results(); auth.next(a); roundView(); };
+}
+
+const TIER_RGB: Record<string, string> = { bullseye: '255,210,90', 'dead-on': '90,216,255', sharp: '90,255,176', close: '184,240,74', ballpark: '255,162,74', 'way-off': '255,72,96' };
+/** Spark burst from the points number: count and spread grow with accuracy. */
+function burst(from: HTMLElement, points: number, tier: string) {
+  if (scene.reducedMotion || points < 65) return;
+  const n = points >= 100 ? 70 : points >= 95 ? 40 : points >= 85 ? 24 : 10;
+  const r = from.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+  const col = TIER_RGB[tier];
+  for (let i = 0; i < n; i++) {
+    const p = document.createElement('i'); p.className = 'spark';
+    const a = Math.random() * Math.PI * 2, d = (points >= 100 ? 160 : points >= 95 ? 120 : 80) * (0.4 + Math.random() * 0.8);
+    p.style.cssText = `left:${cx}px;top:${cy}px;--dx:${Math.cos(a) * d}px;--dy:${Math.sin(a) * d - 20}px;--c:rgb(${col});--s:${2 + Math.random() * (points >= 100 ? 5 : 3)}px;animation-duration:${600 + Math.random() * 700}ms`;
+    document.body.appendChild(p); setTimeout(() => p.remove(), 1400);
+  }
+}
+
+// ---------- Results ----------
+const tierOf = (p: number, answered = true) => !answered ? 'way-off' : p >= 100 ? 'bullseye' : p >= 95 ? 'dead-on' : p >= 85 ? 'sharp' : p >= 65 ? 'close' : p >= 40 ? 'ballpark' : 'way-off';
+
+function results() {
+  const a = attempt!;
+  const shipIcon = forgeShip(SHIPS[0], scene.golden ? GOLD_PAL : RED_PAL).toDataURL();
+  clearInterval(timerId);
+  const total = a.totalPoints, dest = destinationFor(total), num = String(a.ordinal).padStart(3, '0');
+  scene.setTotal(total);
+  const recs = a.rounds.map(r => ({ rc: r.receipt!, q: BANK.find(x => x.revisionId === r.revisionId)! }));
+  const bulls = recs.filter(x => x.rc.points === 100).length;
+  const avg = Math.round(total / 7);
+  const share = `STATISTICA · Daily Challenge #${num} · ${total}/${MAX_TOTAL} · ${dest.name}\n${recs.map(x => ({ bullseye: '🟨', 'dead-on': '🟦', sharp: '🟩', close: '🟩', ballpark: '🟧', 'way-off': '🟥' } as Record<string, string>)[tierOf(x.rc.points, x.rc.normalizedGuess !== null)]).join('')}`;
+  app.innerHTML = `<header class="hud"><div class="logo">STATISTICA</div><div></div></header>
+    <div class="results-page">
+    <section class="sumcard fade-in tier-${tierOf(avg)}">
+      <div class="sumhead"><span>DAILY CHALLENGE #${num}</span><span>${new Date(a.completedAt ?? Date.now()).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}</span></div>
+      <div class="sumscore" role="img" aria-label="Score ${total} out of ${MAX_TOTAL}"><b id="big">0</b><span>/ ${MAX_TOTAL}</span></div>
+      <div class="sumdest">${dest.name.toUpperCase()}</div>
+      <div class="journey" aria-label="Reached ${dest.name}, ${DESTINATIONS.indexOf(dest) + 1} of 8 destinations">
+        <div class="jline"><i id="summeter"></i></div>
+        ${DESTINATIONS.map((x, i) => `<span class="jstop ${total >= x.min ? 'on' : ''} ${x.id === dest.id ? 'here' : ''}" style="left:${(i / 7) * 100}%" title="${x.name}"></span>`).join('')}
+        <img class="jship" id="jship" src="${shipIcon}" alt="" style="left:0%">
+      </div>
+      <div class="jends"><span>LIFTOFF</span><span>INFINITY</span></div>
+      <div class="bars" aria-label="Points per question">${recs.map((x, i) => {
+        const t = tierOf(x.rc.points, x.rc.normalizedGuess !== null);
+        return `<div class="bar t-${t}"><b>${x.rc.points}</b><span class="col"><i style="height:${Math.max(4, x.rc.points)}%;animation-delay:${300 + i * 80}ms"></i></span><small>Q${i + 1}</small></div>`;
+      }).join('')}</div>
+      <div class="row"><button class="btn" id="share">Share</button><button class="btn ghost" id="copy">Copy Result</button></div>
+      <div class="err" id="copied" role="status" style="color:var(--muted);text-align:center"></div>
+    </section>
+    <section class="answers">
+      <h3 class="bdtitle">Your answers</h3>
+      <ol class="breakdown">${recs.map(({ rc, q }, i) => {
+        const t = tierOf(rc.points, rc.normalizedGuess !== null);
+        return `<li class="qrow tier-${t}" style="animation-delay:${120 + i * 45}ms">
+          <span class="qn">${String(i + 1).padStart(2, '0')}</span>
+          <div class="qbody">
+            <p class="qp">${h(q.prompt)}</p>
+            <div class="qnums"><span><small>You</small><b class="g">${rc.normalizedGuess === null ? '—' : fmt(rc.normalizedGuess)}</b></span><span><small>Answer</small><b>${fmt(rc.actualAnswer)}</b><em>${h(rc.unitLabel)}</em></span>
+            <a class="qsrc" href="${h(rc.source.url)}" target="_blank" rel="noopener">${h(rc.source.publisher)} ↗</a></div>
+          </div>
+          <div class="qpts"><b>${rc.points}</b><small>${rc.normalizedGuess === null ? 'No answer' : rc.accuracyLabel}</small></div>
+          <span class="qline"><i style="width:${rc.points}%"></i></span>
+        </li>`;
+      }).join('')}</ol>
+    </section>
+    <button class="link homebtn" data-go="home">Back to Home</button>
+    </div>`;
+  bindNav();
+  play.final(total);
+  say(`Final score ${total} out of ${MAX_TOTAL}. Destination ${dest.name}.`);
+  const big = document.getElementById('big')!, meter = document.getElementById('summeter')!;
+  const stop = (DESTINATIONS.indexOf(dest) / 7) * 100;
+  requestAnimationFrame(() => { meter.style.width = `${stop}%`; (document.getElementById('jship') as HTMLElement).style.left = `${stop}%` });
+  if (scene.reducedMotion) big.textContent = String(total);
+  else { const t0 = performance.now(); const step = (t: number) => { const k = Math.min(1, (t - t0) / 1600); big.textContent = String(Math.round(total * (1 - (1 - k) ** 3))); if (k < 1) requestAnimationFrame(step); else big.classList.add('pulse') }; requestAnimationFrame(step) }
+  const copied = document.getElementById('copied')!;
+  const copy = async () => { try { await navigator.clipboard.writeText(share); copied.textContent = 'Copied.' } catch { copied.innerHTML = `<textarea readonly style="width:100%;background:none;color:inherit;border:0" onclick="this.select()">${h(share)}</textarea>` } };
+  document.getElementById('copy')!.onclick = copy;
+  document.getElementById('share')!.onclick = () => (navigator.share ? navigator.share({ text: share }).catch(() => {}) : copy());
+}
+
+// ---------- Secondary ----------
+function panel(title: string, body: string) {
+  clearInterval(timerId);
+  app.innerHTML = `${hud('')}<div class="spacer"></div><section class="dock panel fade-in"><h2 tabindex="-1" id="ph">${title}</h2>${body}<div class="row"><button class="btn ghost" data-go="home">Back</button></div></section><div class="spacer"></div>`;
+  bindNav(); document.getElementById('ph')!.focus();
+}
+function how() {
+  panel('How to Play', `<ol style="line-height:1.7;padding-left:20px;margin:0 0 8px"><li><b>Estimate</b> — type a number in the unit shown.</li><li><b>Lock In</b> — you have 30 seconds per question.</li><li><b>Travel</b> — the closer you are, the farther your ship flies. Up to 100 points each, 700 total.</li></ol>
+  <p class="src">Closeness is proportional: guessing half or double the answer scores the same (59).</p><p class="src">Way Off · Ballpark · Close · Sharp · Dead On · <b style="color:var(--gold)">Bullseye</b> (100). Hit a Bullseye and your ship turns gold.</p>`);
+}
+function stats() {
+  const s = auth.stats();
+  panel('Statistics', s.played ? `<div class="stats"><div><b>${s.played}</b><small>Played</small></div><div><b>${s.mean}</b><small>Average</small></div><div><b>${s.best}</b><small>Best</small></div><div><b>${s.streak}</b><small>Streak</small></div><div><b>${s.bestStreak}</b><small>Best streak</small></div></div>`
+    : `<p class="fact">No completed challenges yet. Play today’s to start your record.</p>`);
+}
+function settings() {
+  const wasPlaying = attempt && attempt.state === 'active';
+  panel('Settings', `<label class="opt">Sound effects <input type="checkbox" id="snd" ${sfx.enabled ? 'checked' : ''}></label><label class="opt">Reduced motion <input type="checkbox" id="rm" ${scene.reducedMotion ? 'checked' : ''}></label>
+    <p class="src">${wasPlaying ? 'Your timer keeps running while this is open. ' : ''}Music arrives with the audio pass.</p>
+    <button class="link" id="reset" style="color:var(--bad)">Reset local data…</button>`);
+  (document.getElementById('rm') as HTMLInputElement).onchange = e => { prefs.reducedMotion = (e.target as HTMLInputElement).checked; localStorage.setItem('statistica:prefs', JSON.stringify(prefs)); applyPrefs() };
+  (document.getElementById('snd') as HTMLInputElement).onchange = e => { prefs.sound = sfx.enabled = (e.target as HTMLInputElement).checked; localStorage.setItem('statistica:prefs', JSON.stringify(prefs)) };
+  document.getElementById('reset')!.onclick = () => { if (confirm('Erase all local progress and statistics on this device?')) { Object.keys(localStorage).filter(k => k.startsWith('statistica:')).forEach(k => localStorage.removeItem(k)); location.reload() } };
+  if (wasPlaying) app.querySelector<HTMLElement>('[data-go="home"]')!.onclick = () => roundView();
+}
+
+function alertErr(e: unknown) {
+  const msg = e instanceof Error ? e.message : 'Something went wrong.';
+  app.insertAdjacentHTML('beforeend', `<p class="err" role="alert" style="text-align:center">${h(msg)}</p>`);
+}
+
+/** Play one round to land near a target award (demo only). */
+function demoRound(pts: number) {
+  const a = attempt!; auth.beginRound(a);
+  const q = BANK.find(x => x.revisionId === a.rounds[a.currentIndex].revisionId)!;
+  if (pts <= 0) return auth.resolveTimeout(a);
+  const f = 10 ** q.decimalPlaces, A = q.canonicalAnswer, r = (pts / 100) ** (4 / 3);
+  // try low/high guesses at the question's precision; keep whichever scores closest to the target
+  let g = A, best = Infinity;
+  for (const base of [A * r, A / r]) for (let k = -3; k <= 3; k++) {
+    const c = Math.min(q.inputMax, Math.max(q.inputMin, Math.round(base * f + k) / f));
+    if (c <= 0) continue;
+    const d = Math.abs(scoreGuess(c, A, q.decimalPlaces) - pts);
+    if (d < best) { best = d; g = c }
+  }
+  return auth.lockAnswer(a, `demo-${a.currentIndex}`, g.toLocaleString('en-US', { useGrouping: false, maximumFractionDigits: q.decimalPlaces }));
+}
+function demoGame(total: number) {
+  const given = params.get('scores')?.split(',').map(Number);
+  // a realistic spread around the target total rather than seven identical scores
+  const shape = [1.35, 0.35, 1.15, 1.25, 1.3, 0.25, 1.05], sum = shape.reduce((x, y) => x + y, 0);
+  const per = given?.length === 7 ? given : shape.map(w => Math.max(0, Math.min(100, Math.round((total * w) / sum))));
+  attempt = auth.startOrResume();
+  per.forEach((p, i) => { demoRound(p); if (i < 6) auth.next(attempt!) });
+}
+function runDemo(kind: string) {
+  const total = Number(params.get('total') ?? 520), pts = Number(params.get('pts') ?? 92), at = Number(params.get('at') ?? 0);
+  switch (kind) {
+    case 'how': return how();
+    case 'settings': return settings();
+    case 'stats': demoGame(total); attempt = null; return stats();
+    case 'stats-empty': return stats();
+    case 'question': {
+      attempt = auth.startOrResume();
+      for (let i = 0; i < at; i++) { demoRound(85); auth.next(attempt) }
+      scene.setTotal(attempt.totalPoints); return roundView();
+    }
+    case 'reveal': {
+      attempt = auth.startOrResume();
+      for (let i = 0; i < at; i++) { demoRound(Number(params.get('prev') ?? 80)); auth.next(attempt) }
+      scene.setTotal(attempt.totalPoints); scene.golden = params.has('golden');
+      return reveal(demoRound(pts));
+    }
+    case 'results': demoGame(total); scene.golden = attempt!.rounds.some(r => r.receipt?.points === 100); return results();
+    case 'home-resume': attempt = auth.startOrResume(); auth.beginRound(attempt); attempt = null; return home();
+    case 'home-done': demoGame(total); attempt = null; return home();
+    default: return home();
+  }
+}
+if (demo) runDemo(demo); else home();
+
+// Dev aid: ?region=0-7 previews a destination's art.
+const dbg = import.meta.env.DEV ? new URLSearchParams(location.search).get('region') : null;
+if (dbg !== null) scene.setTotal(Number(dbg) * 100);

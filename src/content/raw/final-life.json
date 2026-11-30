@@ -1,0 +1,852 @@
+[
+ {
+  "id": "fl-newborn-head",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "A newborn baby's head is what percentage of its total body length?",
+  "answer": 25,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Human body",
+   "url": "https://www.britannica.com/science/human-body"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-hand-bones",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the bones in an adult's body are in the two hands, wrists included?",
+  "answer": 26,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Human skeleton",
+   "url": "https://www.britannica.com/science/human-skeleton"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fl-skin-weight",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of an adult's body weight is skin?",
+  "answer": 15,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Skin",
+   "url": "https://www.britannica.com/science/skin"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-molars",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a full set of adult teeth are molars, wisdom teeth included?",
+  "answer": 37.5,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Tooth",
+   "url": "https://www.britannica.com/science/tooth"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fl-incisors",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a full set of adult teeth are incisors?",
+  "answer": 25,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Tooth",
+   "url": "https://www.britannica.com/science/tooth"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fl-water-from-food",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the water an adult takes in each day comes from food rather than drinks?",
+  "answer": 20,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NHS",
+   "title": "Water, drinks and your health",
+   "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-toddler-height",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "A two-year-old child has reached what percentage of their adult height?",
+  "answer": 50,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Human growth",
+   "url": "https://www.britannica.com/science/human-growth"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-hair-protein",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "What percentage of a human hair is protein?",
+  "answer": 91,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Hair",
+   "url": "https://www.britannica.com/science/hair-integument"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-skull-bones",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the bones in an adult's body are in the skull?",
+  "answer": 11,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Human skeleton",
+   "url": "https://www.britannica.com/science/human-skeleton"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-thigh-bone-height",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "A person's thigh bone is what percentage of their height?",
+  "answer": 26,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Human skeleton",
+   "url": "https://www.britannica.com/science/human-skeleton"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-cat-sleep",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the day does a typical adult house cat spend asleep?",
+  "answer": 62,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Cat",
+   "url": "https://www.britannica.com/animal/cat"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-dog-sleep",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the day does a typical adult dog spend asleep?",
+  "answer": 54,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Dog",
+   "url": "https://www.britannica.com/animal/dog"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-elephant-eating",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the day does an elephant spend eating?",
+  "answer": 67,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "San Diego Zoo",
+   "title": "Elephant",
+   "url": "https://animals.sandiegozoo.org/animals/elephant"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-dolphin-brain-sleep",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What percentage of a dolphin's brain sleeps at any one time?",
+  "answer": 50,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Dolphin",
+   "url": "https://www.britannica.com/animal/dolphin-mammal"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-beetle-share",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "What percentage of all known animal species are beetles?",
+  "answer": 25,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Beetle",
+   "url": "https://www.britannica.com/animal/beetle"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-octopus-arm-neurons",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "What percentage of an octopus's neurons are in its arms?",
+  "answer": 66,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Octopus",
+   "url": "https://www.britannica.com/animal/octopus"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-cow-milk-share",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the world's milk comes from cows?",
+  "answer": 81,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Cattle",
+   "url": "https://www.britannica.com/animal/cattle"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-egg-yolk",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a chicken egg's weight, shell excluded, is yolk?",
+  "answer": 34,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Egg",
+   "url": "https://www.britannica.com/science/egg-reproductive-body"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-coastal-people",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the world's people live within 100 km of the coast?",
+  "answer": 40,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Ocean",
+   "url": "https://www.britannica.com/science/ocean"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-farmed-seafood",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the fish and shellfish people eat comes from farms rather than the wild?",
+  "answer": 51,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Fish",
+   "url": "https://www.britannica.com/animal/fish"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-sea-trade",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the world's traded goods, by volume, travel by sea?",
+  "answer": 80,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Ocean",
+   "url": "https://www.britannica.com/science/ocean"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-southern-hemisphere-ocean",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the Southern Hemisphere is covered by ocean?",
+  "answer": 81,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Ocean",
+   "url": "https://www.britannica.com/science/ocean"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fl-farmland-share",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the world's land is used for farming and grazing?",
+  "answer": 37,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Agriculture",
+   "url": "https://www.britannica.com/topic/agriculture"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-tropical-forests",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the world's forests are tropical?",
+  "answer": 45,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Forest",
+   "url": "https://www.britannica.com/science/forest"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-coffee-brazil",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the world's coffee is grown in Brazil?",
+  "answer": 35,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Coffee",
+   "url": "https://www.britannica.com/plant/coffee-plant"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-rice-asia",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the world's rice is grown in Asia?",
+  "answer": 90,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Rice",
+   "url": "https://www.britannica.com/plant/rice"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-freshwater-fish",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "What percentage of fish species live in fresh water?",
+  "answer": 41,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Fish",
+   "url": "https://www.britannica.com/animal/fish"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-backbone-species",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "What percentage of animal species have a backbone?",
+  "answer": 5,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Vertebrate",
+   "url": "https://www.britannica.com/animal/vertebrate"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-hen-laying-days",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "On what percentage of days does a laying hen lay an egg?",
+  "answer": 80,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Chicken",
+   "url": "https://www.britannica.com/animal/chicken"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-horse-forelegs",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a horse's weight is carried by its front legs?",
+  "answer": 60,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Horse",
+   "url": "https://www.britannica.com/animal/horse"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-small-intestine",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "How long is an adult's small intestine, in feet?",
+  "answer": 22,
+  "unit": "feet",
+  "decimals": 0,
+  "source": {
+   "publisher": "NIH (NIDDK)",
+   "title": "Your Digestive System & How it Works",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fl-hair-growth",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "How many inches does scalp hair grow in a month?",
+  "answer": 0.5,
+  "unit": "inches",
+  "decimals": 1,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Hair",
+   "url": "https://www.britannica.com/science/hair-integument"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-newborn-bones",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "How many bones does a newborn baby have?",
+  "answer": 300,
+  "unit": "bones",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Human skeleton",
+   "url": "https://www.britannica.com/science/human-skeleton"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-newborn-length",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "How long is an average newborn baby, in centimetres?",
+  "answer": 50,
+  "unit": "cm",
+  "decimals": 0,
+  "source": {
+   "publisher": "NHS",
+   "title": "Your baby's development",
+   "url": "https://www.nhs.uk/conditions/baby/babys-development/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-heart-weight",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "How much does an adult human heart weigh, in grams?",
+  "answer": 300,
+  "unit": "g",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Heart",
+   "url": "https://www.britannica.com/science/heart"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-cat-teeth",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "How many teeth does an adult cat have?",
+  "answer": 30,
+  "unit": "teeth",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Cat",
+   "url": "https://www.britannica.com/animal/cat"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fl-cat-whiskers",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "How many whiskers does a typical cat have in total?",
+  "answer": 24,
+  "unit": "whiskers",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Cat",
+   "url": "https://www.britannica.com/animal/cat"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-cat-lifespan",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "How many years does a typical pet cat live?",
+  "answer": 15,
+  "unit": "years",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Cat",
+   "url": "https://www.britannica.com/animal/cat"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-hamster-lifespan",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "How many years does a pet hamster typically live?",
+  "answer": 2,
+  "unit": "years",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Hamster",
+   "url": "https://www.britannica.com/animal/hamster"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-horse-weight",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "How much does an adult horse weigh, in kilograms?",
+  "answer": 500,
+  "unit": "kg",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Horse",
+   "url": "https://www.britannica.com/animal/horse"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-horse-pregnancy",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "How many months is a horse pregnant?",
+  "answer": 11,
+  "unit": "months",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Horse",
+   "url": "https://www.britannica.com/animal/horse"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fl-pig-pregnancy",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "How many days is a pig pregnant?",
+  "answer": 114,
+  "unit": "days",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Pig",
+   "url": "https://www.britannica.com/animal/pig"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fl-cow-milk-daily",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "How many litres of milk does a dairy cow give in a day?",
+  "answer": 28,
+  "unit": "litres",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Cattle",
+   "url": "https://www.britannica.com/animal/cattle"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-elephant-food",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "How many kilograms of food does an adult elephant eat in a day?",
+  "answer": 150,
+  "unit": "kg",
+  "decimals": 0,
+  "source": {
+   "publisher": "San Diego Zoo",
+   "title": "Elephant",
+   "url": "https://animals.sandiegozoo.org/animals/elephant"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-giraffe-tongue",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "How long is a giraffe's tongue, in centimetres?",
+  "answer": 45,
+  "unit": "cm",
+  "decimals": 0,
+  "source": {
+   "publisher": "San Diego Zoo",
+   "title": "Giraffe",
+   "url": "https://animals.sandiegozoo.org/animals/giraffe"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fl-starfish-arms",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "How many arms does a typical starfish have?",
+  "answer": 5,
+  "unit": "arms",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Starfish",
+   "url": "https://www.britannica.com/animal/starfish"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fl-great-white-length",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "How long can a great white shark grow, in metres?",
+  "answer": 6,
+  "unit": "m",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Great white shark",
+   "url": "https://www.britannica.com/animal/great-white-shark"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-falcon-dive",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "How fast can a peregrine falcon dive, in miles per hour?",
+  "answer": 240,
+  "unit": "mph",
+  "decimals": 0,
+  "source": {
+   "publisher": "National Geographic",
+   "title": "Peregrine falcon",
+   "url": "https://www.nationalgeographic.com/animals/birds/facts/peregrine-falcon"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-strawberry-seeds",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "How many seeds are on the outside of a strawberry?",
+  "answer": 200,
+  "unit": "seeds",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Strawberry",
+   "url": "https://www.britannica.com/plant/strawberry"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fl-bamboo-growth",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "How many centimetres can the fastest-growing bamboo grow in a single day?",
+  "answer": 90,
+  "unit": "cm",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Bamboo",
+   "url": "https://www.britannica.com/plant/bamboo"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ }
+]

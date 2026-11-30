@@ -1,0 +1,852 @@
+[
+  {
+    "id": "te-whole-milk-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "What percentage of whole milk is water?",
+    "answer": 88,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA FoodData Central",
+      "title": "Milk, whole",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-honey-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "challenging",
+    "prompt": "What percentage of honey is water?",
+    "answer": 17,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA FoodData Central",
+      "title": "Honey",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-butter-fat",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of butter is fat?",
+    "answer": 81,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA FoodData Central",
+      "title": "Butter, salted",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-cooked-rice-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of cooked white rice is water?",
+    "answer": 68,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA FoodData Central",
+      "title": "Rice, white, long-grain, cooked",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "te-raw-egg-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a raw egg, without the shell, is water?",
+    "answer": 76,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA FoodData Central",
+      "title": "Egg, whole, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "te-peanut-fat",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a raw peanut's weight is fat?",
+    "answer": 49,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA FoodData Central",
+      "title": "Peanuts, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-coconut-fat",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "challenging",
+    "prompt": "What percentage of fresh coconut meat is fat?",
+    "answer": 33.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "USDA FoodData Central",
+      "title": "Nuts, coconut meat, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "te-salt-sodium",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "challenging",
+    "prompt": "What percentage of table salt's weight is sodium?",
+    "answer": 39.3,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Sodium chloride",
+      "url": "https://www.britannica.com/science/sodium-chloride"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-nickel-nickel",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a US nickel is actually nickel?",
+    "answer": 25,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "United States Mint",
+      "title": "Coin specifications",
+      "url": "https://www.usmint.gov/learn/coin-and-medal-programs/coin-specifications"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-quarter-copper",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "challenging",
+    "prompt": "What percentage of a US quarter is copper?",
+    "answer": 91.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "United States Mint",
+      "title": "Coin specifications",
+      "url": "https://www.usmint.gov/learn/coin-and-medal-programs/coin-specifications"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-14k-gold",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "moderate",
+    "prompt": "What percentage of 14-carat gold is pure gold?",
+    "answer": 58.3,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Karat",
+      "url": "https://www.britannica.com/science/karat"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-four-dice-six",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the time do four rolls of a die include at least one six?",
+    "answer": 51.8,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wolfram MathWorld",
+      "title": "Dice",
+      "url": "https://mathworld.wolfram.com/Dice.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-water-freezing-expansion",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "moderate",
+    "prompt": "By what percentage does water expand in volume when it freezes into ice?",
+    "answer": 9,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Geological Survey",
+      "title": "Water density",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/water-density"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-sudoku-min-clues",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "challenging",
+    "prompt": "What percentage of a Sudoku grid's squares must be filled in, at the very least, for the puzzle to have only one solution?",
+    "answer": 21,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "arXiv (McGuire, Tugemann, Civario)",
+      "title": "There is no 16-clue Sudoku",
+      "url": "https://arxiv.org/abs/1201.0749"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-monopoly-properties",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the 40 spaces on a Monopoly board are properties you can buy?",
+    "answer": 70,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Monopoly",
+      "url": "https://www.britannica.com/topic/Monopoly-game"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-deck-face-cards",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the cards in a standard 52-card deck are jacks, queens or kings?",
+    "answer": 23.1,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Playing card",
+      "url": "https://www.britannica.com/topic/playing-card"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-two-dice-seven",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "accessible",
+    "prompt": "What percentage of rolls of two dice add up to seven?",
+    "answer": 16.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wolfram MathWorld",
+      "title": "Dice",
+      "url": "https://mathworld.wolfram.com/Dice.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-birthday-23",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "challenging",
+    "prompt": "In a room of 23 people, what is the percentage chance that at least two share a birthday?",
+    "answer": 50.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wolfram MathWorld",
+      "title": "Birthday Problem",
+      "url": "https://mathworld.wolfram.com/BirthdayProblem.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-three-flips-head",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "accessible",
+    "prompt": "What is the percentage chance of at least one head in three coin flips?",
+    "answer": 87.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wolfram MathWorld",
+      "title": "Coin Tossing",
+      "url": "https://mathworld.wolfram.com/CoinTossing.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-dollar-cotton",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a US dollar bill's paper is cotton?",
+    "answer": 75,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Federal Reserve",
+      "title": "Currency FAQs",
+      "url": "https://www.federalreserve.gov/faqs/currency_12773.htm"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-pound-of-kilogram",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "accessible",
+    "prompt": "A pound is what percentage of a kilogram?",
+    "answer": 45.4,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "NIST",
+      "title": "Special Publication 811: Guide for the Use of the International System of Units",
+      "url": "https://www.nist.gov/pml/special-publication-811"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-alphabet-vowels",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the letters of the English alphabet are the vowels a, e, i, o and u?",
+    "answer": 19.2,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Alphabet",
+      "url": "https://www.britannica.com/topic/alphabet-writing"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-letter-t-frequency",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the letters in typical English text are the letter 't'?",
+    "answer": 9.1,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Cornell University Department of Mathematics",
+      "title": "Frequency table for English letters",
+      "url": "https://pi.math.cornell.edu/~mec/2003-2004/cryptography/subs/frequencies.html"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "te-scrabble-vowels",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the 100 tiles in English Scrabble are the vowels a, e, i, o and u?",
+    "answer": 42,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Hasbro",
+      "title": "Scrabble rules and tile distribution",
+      "url": "https://scrabble.hasbro.com/en-us/rules"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-piano-black-keys",
+    "kind": "stat",
+    "category": "Arts",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the keys on a standard piano are black?",
+    "answer": 40.9,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Piano",
+      "url": "https://www.britannica.com/art/piano"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-japan-flag-disc",
+    "kind": "stat",
+    "category": "Arts",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the Japanese flag's area is taken up by the red disc?",
+    "answer": 18.8,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Flag of Japan",
+      "url": "https://www.britannica.com/topic/flag-of-Japan"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "te-us-flag-red-stripes",
+    "kind": "stat",
+    "category": "History",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the stripes on the US flag are red?",
+    "answer": 53.8,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Flag of the United States of America",
+      "url": "https://www.britannica.com/topic/flag-of-the-United-States-of-America"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-henry-viii-beheaded",
+    "kind": "stat",
+    "category": "History",
+    "difficulty": "accessible",
+    "prompt": "What percentage of Henry VIII's six wives were beheaded?",
+    "answer": 33.3,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Henry VIII",
+      "url": "https://www.britannica.com/biography/Henry-VIII-king-of-England"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-ancient-wonders-standing",
+    "kind": "stat",
+    "category": "History",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the Seven Wonders of the Ancient World still stand today?",
+    "answer": 14.3,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Seven Wonders of the World",
+      "url": "https://www.britannica.com/topic/Seven-Wonders-of-the-World"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-original-colonies",
+    "kind": "stat",
+    "category": "History",
+    "difficulty": "moderate",
+    "prompt": "What percentage of today's 50 US states were among the original Thirteen Colonies?",
+    "answer": 26,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Thirteen Colonies",
+      "url": "https://www.britannica.com/topic/Thirteen-Colonies"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-titanic-lifeboat-capacity",
+    "kind": "stat",
+    "category": "Transport",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the people aboard the Titanic could have fitted in its lifeboats?",
+    "answer": 53,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Titanic",
+      "url": "https://www.britannica.com/topic/Titanic"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "te-km-of-mile",
+    "kind": "stat",
+    "category": "Transport",
+    "difficulty": "moderate",
+    "prompt": "A kilometre is what percentage of a mile?",
+    "answer": 62.1,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "NIST",
+      "title": "Special Publication 811: Guide for the Use of the International System of Units",
+      "url": "https://www.nist.gov/pml/special-publication-811"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-tennis-service-line",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a tennis court's length is the distance from the net to the service line?",
+    "answer": 26.9,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "International Tennis Federation",
+      "title": "Rules of Tennis",
+      "url": "https://www.itftennis.com/en/about-us/governance/rules-and-regulations/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-tennis-singles-width",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "challenging",
+    "prompt": "What percentage of a tennis court's doubles width is its singles width?",
+    "answer": 75,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "International Tennis Federation",
+      "title": "Rules of Tennis",
+      "url": "https://www.itftennis.com/en/about-us/governance/rules-and-regulations/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-goal-height-width",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a football (soccer) goal's width is its height?",
+    "answer": 33.3,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "IFAB",
+      "title": "Laws of the Game",
+      "url": "https://www.theifab.com/laws-of-the-game-documents/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-soccer-ball-pentagons",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the panels on a classic 32-panel football (soccer ball) are pentagons?",
+    "answer": 37.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wolfram MathWorld",
+      "title": "Truncated Icosahedron",
+      "url": "https://mathworld.wolfram.com/TruncatedIcosahedron.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-nba-key-length",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "challenging",
+    "prompt": "What percentage of an NBA court's length is the distance from the baseline to the free-throw line?",
+    "answer": 20.2,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "NBA",
+      "title": "Official NBA Rulebook",
+      "url": "https://official.nba.com/rulebook/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "te-nfl-endzones",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "moderate",
+    "prompt": "What percentage of an American football field's total length, end zones included, is the two end zones?",
+    "answer": 16.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "American football",
+      "url": "https://www.britannica.com/sports/American-football"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-empire-state-roof",
+    "kind": "stat",
+    "category": "Architecture",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the Empire State Building's full height, antenna included, is the height of its roof?",
+    "answer": 86,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Empire State Building",
+      "url": "https://www.britannica.com/topic/Empire-State-Building"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-eiffel-top-platform",
+    "kind": "stat",
+    "category": "Architecture",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the Eiffel Tower's total height is the level of its top public platform?",
+    "answer": 84,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Eiffel Tower (SETE)",
+      "title": "Key figures",
+      "url": "https://www.toureiffel.paris/en/the-monument/key-figures"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "te-leap-years-400",
+    "kind": "scale",
+    "category": "Everyday Life",
+    "difficulty": "moderate",
+    "prompt": "How many leap years are there in every 400 years of the Gregorian calendar?",
+    "answer": 97,
+    "unit": "leap years",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Leap year",
+      "url": "https://www.britannica.com/science/leap-year-calendar"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-domino-pips",
+    "kind": "scale",
+    "category": "Everyday Life",
+    "difficulty": "challenging",
+    "prompt": "How many dots are there in total on a standard double-six domino set?",
+    "answer": 168,
+    "unit": "dots",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Dominoes",
+      "url": "https://www.britannica.com/topic/dominoes"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-scrabble-squares",
+    "kind": "scale",
+    "category": "Everyday Life",
+    "difficulty": "moderate",
+    "prompt": "How many squares are on a Scrabble board?",
+    "answer": 225,
+    "unit": "squares",
+    "decimals": 0,
+    "source": {
+      "publisher": "Hasbro",
+      "title": "Scrabble rules",
+      "url": "https://scrabble.hasbro.com/en-us/rules"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-teaspoons-in-cup",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "How many US teaspoons are in a US cup?",
+    "answer": 48,
+    "unit": "teaspoons",
+    "decimals": 0,
+    "source": {
+      "publisher": "NIST",
+      "title": "Special Publication 811: Guide for the Use of the International System of Units",
+      "url": "https://www.nist.gov/pml/special-publication-811"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-cricket-pitch",
+    "kind": "scale",
+    "category": "Sports",
+    "difficulty": "accessible",
+    "prompt": "How long is a cricket pitch, in yards?",
+    "answer": 22,
+    "unit": "yards",
+    "decimals": 0,
+    "source": {
+      "publisher": "Marylebone Cricket Club",
+      "title": "Laws of Cricket",
+      "url": "https://www.lords.org/mcc/the-laws-of-cricket"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-standard-gauge",
+    "kind": "scale",
+    "category": "Transport",
+    "difficulty": "challenging",
+    "prompt": "How wide is standard-gauge railway track, in millimetres?",
+    "answer": 1435,
+    "unit": "mm",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Standard gauge",
+      "url": "https://www.britannica.com/technology/standard-gauge"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-interstate-lane-width",
+    "kind": "scale",
+    "category": "Transport",
+    "difficulty": "accessible",
+    "prompt": "How wide is a lane on a US interstate highway, in feet?",
+    "answer": 12,
+    "unit": "feet",
+    "decimals": 0,
+    "source": {
+      "publisher": "Federal Highway Administration",
+      "title": "Lane width",
+      "url": "https://safety.fhwa.dot.gov/geometric/pubs/mitigationstrategies/chapter3/3_lanewidth.cfm"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-shakespeare-sonnets",
+    "kind": "scale",
+    "category": "Arts",
+    "difficulty": "moderate",
+    "prompt": "How many sonnets did Shakespeare publish in his 1609 Sonnets collection?",
+    "answer": 154,
+    "unit": "sonnets",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "William Shakespeare",
+      "url": "https://www.britannica.com/biography/William-Shakespeare"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-russian-alphabet",
+    "kind": "scale",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "How many letters are in the modern Russian alphabet?",
+    "answer": 33,
+    "unit": "letters",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Cyrillic alphabet",
+      "url": "https://www.britannica.com/topic/Cyrillic-alphabet"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "te-hadrians-wall",
+    "kind": "scale",
+    "category": "History",
+    "difficulty": "moderate",
+    "prompt": "How long is Hadrian's Wall in northern England, in miles?",
+    "answer": 73,
+    "unit": "miles",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Hadrian's Wall",
+      "url": "https://www.britannica.com/topic/Hadrians-Wall"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  }
+]

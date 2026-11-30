@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rift concepts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    body { margin: 0; background: #06041a; color: #f2f5ff; font-family: Inter, system-ui, sans-serif; }
+    header { padding: 22px 24px 6px; }
+    h1 { font: 700 22px 'Pixelify Sans'; letter-spacing: .08em; margin: 0 0 4px; color: #c4f4ff; }
+    header p { margin: 0; color: #9aa3cf; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 16px; padding: 16px 24px 32px; }
+    figure { margin: 0; background: #0e0a28; border: 2px solid rgba(196,244,255,.12); }
+    canvas { display: block; width: 100%; aspect-ratio: 16 / 10; }
+    figcaption { padding: 12px 14px 14px; }
+    figcaption b { font: 700 16px 'Pixelify Sans'; letter-spacing: .1em; color: #ffd27a; }
+    figcaption span { display: block; font-size: 13px; color: #c9c2ee; margin-top: 4px; line-height: 1.45; }
+  </style>
+</head>
+<body>
+  <header><h1>THE RIFT · TWO DIRECTIONS</h1><p>Both animated over the real Infinity background, with your ship for scale.</p></header>
+  <div class="grid">
+    <figure><canvas id="R1"></canvas><figcaption><b>1 · SHATTERED</b><span>Space has cracked open like glass. A tall, jagged opening pours prismatic light; glowing fractures spread from it, and broken pieces of the starfield drift away, still showing the space they came from.</span></figcaption></figure>
+    <figure><canvas id="R2"></canvas><figcaption><b>2 · THE EYE</b><span>A tilted, eye-shaped opening with a slowly turning rainbow vortex inside, as if something beyond is looking back. Energy tendrils curl around the rim and fragments of space orbit it.</span></figcaption></figure>
+  </div>
+  <script type="module" src="/src/rifts.ts"></script>
+</body>
+</html>

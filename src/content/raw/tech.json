@@ -1,0 +1,1192 @@
+[
+ {
+  "id": "tec-ps5-us-launch-price",
+  "kind": "scale",
+  "category": "Gaming",
+  "difficulty": "accessible",
+  "prompt": "What was the US launch price, in US dollars, of the disc-drive PlayStation 5 in 2020?",
+  "answer": 499.99,
+  "unit": "USD",
+  "decimals": 2,
+  "source": {
+   "publisher": "Sony Interactive Entertainment",
+   "title": "PlayStation 5 launch pricing",
+   "url": "https://www.playstation.com/en-us/ps5/"
+  },
+  "referenceYear": 2020,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-switch2-us-launch-price",
+  "kind": "scale",
+  "category": "Gaming",
+  "difficulty": "moderate",
+  "prompt": "What was the US launch price, in US dollars, of the standalone Nintendo Switch 2 in 2025?",
+  "answer": 449.99,
+  "unit": "USD",
+  "decimals": 2,
+  "source": {
+   "publisher": "Nintendo",
+   "title": "Nintendo Switch 2",
+   "url": "https://www.nintendo.com/us/gaming-systems/switch-2/"
+  },
+  "referenceYear": 2025,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-minecraft-copies-sold",
+  "kind": "scale",
+  "category": "Gaming",
+  "difficulty": "moderate",
+  "prompt": "As of October 2023, roughly how many copies of Minecraft had been sold worldwide, in millions?",
+  "answer": 300,
+  "unit": "million copies",
+  "decimals": 0,
+  "source": {
+   "publisher": "Mojang Studios",
+   "title": "Minecraft 300 million copies sold",
+   "url": "https://www.minecraft.net/"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-wii-sports-copies",
+  "kind": "scale",
+  "category": "Gaming",
+  "difficulty": "challenging",
+  "prompt": "How many copies of Wii Sports had been sold worldwide, in millions, according to Nintendo's lifetime figures?",
+  "answer": 82.9,
+  "unit": "million copies",
+  "decimals": 1,
+  "source": {
+   "publisher": "Nintendo",
+   "title": "Top selling title sales units: Wii",
+   "url": "https://www.nintendo.co.jp/ir/en/finance/software/wii.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-ps2-units-sold",
+  "kind": "scale",
+  "category": "Gaming",
+  "difficulty": "challenging",
+  "prompt": "Approximately how many PlayStation 2 consoles were sold worldwide over its lifetime, in millions?",
+  "answer": 155,
+  "unit": "million consoles",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "PlayStation 2 (citing Sony figures)",
+   "url": "https://en.wikipedia.org/wiki/PlayStation_2"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-titanic-runtime",
+  "kind": "scale",
+  "category": "Entertainment",
+  "difficulty": "accessible",
+  "prompt": "How long is the theatrical cut of the 1997 film Titanic, in minutes?",
+  "answer": 194,
+  "unit": "minutes",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Titanic (1997 film)",
+   "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-barbie-worldwide-gross",
+  "kind": "scale",
+  "category": "Entertainment",
+  "difficulty": "moderate",
+  "prompt": "What was the worldwide box office gross of the 2023 film Barbie, in billions of US dollars?",
+  "answer": 1.45,
+  "unit": "billion USD",
+  "decimals": 2,
+  "source": {
+   "publisher": "Box Office Mojo",
+   "title": "Barbie (2023)",
+   "url": "https://www.boxofficemojo.com/title/tt1517268/"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-spotify-premium-subs-2023",
+  "kind": "scale",
+  "category": "Entertainment",
+  "difficulty": "moderate",
+  "prompt": "How many paying premium subscribers did Spotify report at the end of 2023, in millions?",
+  "answer": 236,
+  "unit": "million subscribers",
+  "decimals": 0,
+  "source": {
+   "publisher": "Spotify",
+   "title": "Q4 2023 financial results",
+   "url": "https://investors.spotify.com/financials/default.aspx"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-netflix-subscribers-2023",
+  "kind": "scale",
+  "category": "Entertainment",
+  "difficulty": "moderate",
+  "prompt": "How many paid memberships did Netflix report worldwide at the end of 2023, in millions?",
+  "answer": 260,
+  "unit": "million memberships",
+  "decimals": 0,
+  "source": {
+   "publisher": "Netflix",
+   "title": "Q4 2023 shareholder letter",
+   "url": "https://ir.netflix.net/financials/quarterly-earnings/default.aspx"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-iphone-2007-launch-price",
+  "kind": "scale",
+  "category": "Technology",
+  "difficulty": "accessible",
+  "prompt": "What was the US launch price, in US dollars, of the original 4GB iPhone in 2007?",
+  "answer": 499,
+  "unit": "USD",
+  "decimals": 0,
+  "source": {
+   "publisher": "Apple",
+   "title": "Apple Reinvents the Phone with iPhone",
+   "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
+  },
+  "referenceYear": 2007,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-original-ipod-storage",
+  "kind": "scale",
+  "category": "Technology",
+  "difficulty": "moderate",
+  "prompt": "How much storage, in gigabytes, did the original iPod have when it launched in 2001?",
+  "answer": 5,
+  "unit": "GB",
+  "decimals": 0,
+  "source": {
+   "publisher": "Apple",
+   "title": "Apple Presents iPod",
+   "url": "https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-intel-4004-transistors",
+  "kind": "scale",
+  "category": "Technology",
+  "difficulty": "challenging",
+  "prompt": "How many transistors did Intel's 4004 microprocessor, released in 1971, contain?",
+  "answer": 2300,
+  "unit": "transistors",
+  "decimals": 0,
+  "source": {
+   "publisher": "Intel",
+   "title": "Intel 4004 microprocessor",
+   "url": "https://en.wikipedia.org/wiki/Intel_4004"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-google-searches-per-year-2025",
+  "kind": "scale",
+  "category": "Technology",
+  "difficulty": "moderate",
+  "prompt": "In 2025, Google said it handles roughly how many trillion searches per year?",
+  "answer": 5,
+  "unit": "trillion searches",
+  "decimals": 0,
+  "source": {
+   "publisher": "Google",
+   "title": "How Google Search works",
+   "url": "https://blog.google/products/search/"
+  },
+  "referenceYear": 2025,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-bolt-100m-record",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "accessible",
+  "prompt": "What is the men's 100 metres world record, set by Usain Bolt in 2009, in seconds?",
+  "answer": 9.58,
+  "unit": "seconds",
+  "decimals": 2,
+  "source": {
+   "publisher": "World Athletics",
+   "title": "Men's 100 metres all-time list",
+   "url": "https://worldathletics.org/records/all-time-toplists/sprints/100-metres/outdoor/men/senior"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-fifa-pitch-length",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "accessible",
+  "prompt": "What is the commonly recommended length of a professional football pitch for international matches, in metres?",
+  "answer": 105,
+  "unit": "metres",
+  "decimals": 0,
+  "source": {
+   "publisher": "IFAB",
+   "title": "Laws of the Game: The Field of Play",
+   "url": "https://www.theifab.com/laws/latest/the-field-of-play/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-basketball-hoop-height",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "accessible",
+  "prompt": "How high above the floor is a regulation NBA basketball hoop, in feet?",
+  "answer": 10,
+  "unit": "feet",
+  "decimals": 0,
+  "source": {
+   "publisher": "NBA",
+   "title": "Official NBA Rulebook",
+   "url": "https://official.nba.com/rulebook/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-marathon-distance-km",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "accessible",
+  "prompt": "How long is an Olympic marathon, in kilometres, rounded to one decimal place?",
+  "answer": 42.2,
+  "unit": "km",
+  "decimals": 1,
+  "source": {
+   "publisher": "World Athletics",
+   "title": "Marathon event rules",
+   "url": "https://worldathletics.org/disciplines/road-running/marathon"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-isner-mahut-duration",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "challenging",
+  "prompt": "How long did the 2010 Wimbledon first-round match between John Isner and Nicolas Mahut last in total, in minutes?",
+  "answer": 665,
+  "unit": "minutes",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Isner-Mahut match",
+   "url": "https://en.wikipedia.org/wiki/Isner%E2%80%93Mahut_match"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-paris-2024-events",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "How many medal events were contested at the Paris 2024 Summer Olympics?",
+  "answer": 329,
+  "unit": "events",
+  "decimals": 0,
+  "source": {
+   "publisher": "IOC",
+   "title": "Paris 2024 Olympic Games",
+   "url": "https://olympics.com/en/paris-2024"
+  },
+  "referenceYear": 2024,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-world-cup-2022-goals",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "challenging",
+  "prompt": "How many goals were scored in total across the 64 matches of the 2022 FIFA World Cup in Qatar?",
+  "answer": 172,
+  "unit": "goals",
+  "decimals": 0,
+  "source": {
+   "publisher": "FIFA",
+   "title": "FIFA World Cup Qatar 2022",
+   "url": "https://www.fifa.com/en/tournaments/mens/worldcup/qatar2022"
+  },
+  "referenceYear": 2022,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-super-bowl-lviii-viewers",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "Roughly how many average US viewers watched Super Bowl LVIII in February 2024, in millions?",
+  "answer": 123,
+  "unit": "million viewers",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Super Bowl LVIII (citing Nielsen/CBS)",
+   "url": "https://en.wikipedia.org/wiki/Super_Bowl_LVIII"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-messi-ballon-dor-count",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "accessible",
+  "prompt": "As of 2024, how many Ballon d'Or awards had Lionel Messi won?",
+  "answer": 8,
+  "unit": "awards",
+  "decimals": 0,
+  "source": {
+   "publisher": "France Football / Wikipedia",
+   "title": "Ballon d'Or",
+   "url": "https://en.wikipedia.org/wiki/Ballon_d%27Or"
+  },
+  "referenceYear": 2024,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-phelps-olympic-medals",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "How many Olympic medals did swimmer Michael Phelps win in total across his career?",
+  "answer": 28,
+  "unit": "medals",
+  "decimals": 0,
+  "source": {
+   "publisher": "IOC",
+   "title": "Michael Phelps profile",
+   "url": "https://olympics.com/en/athletes/michael-phelps"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-narendra-modi-stadium-capacity",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "What is the seating capacity of the Narendra Modi Stadium in Ahmedabad, the world's largest cricket stadium, in thousands?",
+  "answer": 132,
+  "unit": "thousand seats",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Narendra Modi Stadium",
+   "url": "https://en.wikipedia.org/wiki/Narendra_Modi_Stadium"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-lara-test-record",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "What is the highest individual score in a Test cricket innings, made by Brian Lara in 2004, in runs?",
+  "answer": 400,
+  "unit": "runs",
+  "decimals": 0,
+  "source": {
+   "publisher": "ESPNcricinfo",
+   "title": "Brian Lara profile",
+   "url": "https://www.espncricinfo.com/players/brian-lara-52337"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-beatles-hot-100-number-ones",
+  "kind": "scale",
+  "category": "Entertainment",
+  "difficulty": "moderate",
+  "prompt": "How many Billboard Hot 100 number-one singles did The Beatles have?",
+  "answer": 20,
+  "unit": "songs",
+  "decimals": 0,
+  "source": {
+   "publisher": "Billboard",
+   "title": "The Beatles chart history",
+   "url": "https://www.billboard.com/artists/the-beatles/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-oppenheimer-oscars",
+  "kind": "scale",
+  "category": "Entertainment",
+  "difficulty": "accessible",
+  "prompt": "How many Academy Awards did the film Oppenheimer win at the 2024 ceremony?",
+  "answer": 7,
+  "unit": "Oscars",
+  "decimals": 0,
+  "source": {
+   "publisher": "Academy of Motion Picture Arts and Sciences",
+   "title": "The 96th Academy Awards",
+   "url": "https://www.oscars.org/oscars/ceremonies/2024"
+  },
+  "referenceYear": 2024,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-bohemian-rhapsody-length",
+  "kind": "scale",
+  "category": "Entertainment",
+  "difficulty": "moderate",
+  "prompt": "How long is Queen's studio recording of Bohemian Rhapsody, in seconds?",
+  "answer": 355,
+  "unit": "seconds",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Bohemian Rhapsody",
+   "url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-lp-record-rpm",
+  "kind": "scale",
+  "category": "Entertainment",
+  "difficulty": "accessible",
+  "prompt": "At roughly what speed does a standard vinyl LP record spin, in revolutions per minute, rounded to one decimal place?",
+  "answer": 33.3,
+  "unit": "rpm",
+  "decimals": 1,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "LP record",
+   "url": "https://en.wikipedia.org/wiki/LP_record"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-macintosh-1984-price",
+  "kind": "scale",
+  "category": "Technology",
+  "difficulty": "challenging",
+  "prompt": "What was the US launch price, in US dollars, of the original Apple Macintosh in 1984?",
+  "answer": 2495,
+  "unit": "USD",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Macintosh 128K",
+   "url": "https://en.wikipedia.org/wiki/Macintosh_128K"
+  },
+  "referenceYear": 1984,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-game-boy-us-launch-price",
+  "kind": "scale",
+  "category": "Gaming",
+  "difficulty": "challenging",
+  "prompt": "What was the US launch price, in US dollars, of the original Nintendo Game Boy in 1989?",
+  "answer": 89.99,
+  "unit": "USD",
+  "decimals": 2,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Game Boy",
+   "url": "https://en.wikipedia.org/wiki/Game_Boy"
+  },
+  "referenceYear": 1989,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-super-mario-bros-nes-sales",
+  "kind": "scale",
+  "category": "Gaming",
+  "difficulty": "challenging",
+  "prompt": "How many copies of the original Super Mario Bros. for the NES were sold worldwide, in millions, per Nintendo's lifetime figures?",
+  "answer": 40.24,
+  "unit": "million copies",
+  "decimals": 2,
+  "source": {
+   "publisher": "Nintendo",
+   "title": "Top selling title sales units: Famicom/NES",
+   "url": "https://www.nintendo.co.jp/ir/en/finance/software/fc.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-golf-hole-diameter",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "What is the diameter of a golf hole under the Rules of Golf, in inches?",
+  "answer": 4.25,
+  "unit": "inches",
+  "decimals": 2,
+  "source": {
+   "publisher": "R&A / USGA",
+   "title": "Rules of Golf",
+   "url": "https://www.randa.org/TheRulesOfGolf"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-mlb-pitching-distance",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "How far is the pitching rubber from home plate in Major League Baseball, in feet?",
+  "answer": 60.5,
+  "unit": "feet",
+  "decimals": 1,
+  "source": {
+   "publisher": "MLB",
+   "title": "Official Baseball Rules",
+   "url": "https://www.mlb.com/glossary/rules"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-nba-three-point-distance",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "How far is the NBA three-point line from the basket at its deepest point, in feet?",
+  "answer": 23.75,
+  "unit": "feet",
+  "decimals": 2,
+  "source": {
+   "publisher": "NBA",
+   "title": "Official NBA Rulebook",
+   "url": "https://official.nba.com/rulebook/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-mobile-web-traffic-2023",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "accessible",
+  "prompt": "What percentage of global web traffic came from mobile phones in 2023?",
+  "answer": 58,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "StatCounter Global Stats",
+   "title": "Desktop vs mobile vs tablet market share",
+   "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-android-share-2023",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the worldwide mobile operating system market did Android have in 2023?",
+  "answer": 71,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "StatCounter Global Stats",
+   "title": "Mobile operating system market share worldwide",
+   "url": "https://gs.statcounter.com/os-market-share/mobile/worldwide"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-chrome-browser-share-2023",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "accessible",
+  "prompt": "What percentage of global web browser usage did Google Chrome have in 2023?",
+  "answer": 64,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "StatCounter Global Stats",
+   "title": "Browser market share worldwide",
+   "url": "https://gs.statcounter.com/browser-market-share"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-pew-youtube-2023",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "accessible",
+  "prompt": "What percentage of US adults said they used YouTube in Pew Research Center's 2023 survey?",
+  "answer": 83,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Pew Research Center",
+   "title": "Social Media Fact Sheet",
+   "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-pew-facebook-2023",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "accessible",
+  "prompt": "What percentage of US adults said they used Facebook in Pew Research Center's 2023 survey?",
+  "answer": 68,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Pew Research Center",
+   "title": "Social Media Fact Sheet",
+   "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-pew-smartphone-2023",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "accessible",
+  "prompt": "What percentage of US adults owned a smartphone in Pew Research Center's 2023 survey?",
+  "answer": 90,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Pew Research Center",
+   "title": "Mobile Fact Sheet",
+   "url": "https://www.pewresearch.org/internet/fact-sheet/mobile/"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-paris-2024-women-athletes",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "accessible",
+  "prompt": "What percentage of athletes at the Paris 2024 Olympic Games were women?",
+  "answer": 50,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "IOC",
+   "title": "Gender equality at the Olympic Games",
+   "url": "https://olympics.com/ioc/gender-equality"
+  },
+  "referenceYear": 2024,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-google-search-share-2023",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "accessible",
+  "prompt": "What percentage of worldwide search engine market share did Google have in 2023?",
+  "answer": 91,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "StatCounter Global Stats",
+   "title": "Search engine market share worldwide",
+   "url": "https://gs.statcounter.com/search-engine-market-share"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-curry-ft-pct",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "accessible",
+  "prompt": "As of 2024, what was Stephen Curry's NBA regular-season career free-throw percentage?",
+  "answer": 91,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Basketball-Reference",
+   "title": "Stephen Curry career stats",
+   "url": "https://www.basketball-reference.com/players/c/curryst01.html"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-shaq-ft-pct",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "accessible",
+  "prompt": "What was Shaquille O'Neal's NBA regular-season career free-throw percentage, to one decimal place?",
+  "answer": 52.7,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Basketball-Reference",
+   "title": "Shaquille O'Neal career stats",
+   "url": "https://www.basketball-reference.com/players/o/onealsh01.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-google-new-queries",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "accessible",
+  "prompt": "According to Google, roughly what percentage of its daily searches are ones it has never seen before?",
+  "answer": 15,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Google",
+   "title": "How Search works",
+   "url": "https://www.google.com/search/howsearchworks/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-wordpress-sites",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "moderate",
+  "prompt": "What percentage of all websites used WordPress as their content management system in 2024?",
+  "answer": 43,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "W3Techs",
+   "title": "Usage statistics of WordPress",
+   "url": "https://w3techs.com/technologies/details/cm-wordpress"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-pew-chatgpt-2025",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "moderate",
+  "prompt": "What percentage of US adults said they had ever used ChatGPT in Pew Research Center's 2025 survey?",
+  "answer": 34,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Pew Research Center",
+   "title": "34% of U.S. adults have used ChatGPT",
+   "url": "https://www.pewresearch.org/short-reads/2025/06/25/34-of-us-adults-have-used-chatgpt-about-double-the-share-in-2023/"
+  },
+  "referenceYear": 2025,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-ifpi-streaming-share-2023",
+  "kind": "stat",
+  "category": "Entertainment",
+  "difficulty": "moderate",
+  "prompt": "What percentage of global recorded music revenue came from streaming in 2023?",
+  "answer": 67,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "IFPI",
+   "title": "Global Music Report 2024",
+   "url": "https://www.ifpi.org/resources/"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-english-web-content",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "moderate",
+  "prompt": "What percentage of websites with a known content language used English in 2024?",
+  "answer": 49,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "W3Techs",
+   "title": "Usage statistics of content languages",
+   "url": "https://w3techs.com/technologies/overview/content_language"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-esa-women-gamers-2023",
+  "kind": "stat",
+  "category": "Gaming",
+  "difficulty": "moderate",
+  "prompt": "What percentage of US video game players were women in 2023?",
+  "answer": 46,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Entertainment Software Association",
+   "title": "Essential Facts About the US Video Game Industry",
+   "url": "https://www.theesa.com/resources/essential-facts-about-the-us-video-game-industry/"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-nielsen-streaming-share-2025",
+  "kind": "stat",
+  "category": "Entertainment",
+  "difficulty": "moderate",
+  "prompt": "What percentage of US television viewing time went to streaming in May 2025, per Nielsen's The Gauge?",
+  "answer": 44.8,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Nielsen",
+   "title": "The Gauge",
+   "url": "https://www.nielsen.com/data-center/the-gauge/"
+  },
+  "referenceYear": 2025,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-federer-win-pct",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "What was Roger Federer's career match win percentage on the ATP Tour?",
+  "answer": 82,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "ATP Tour",
+   "title": "Roger Federer player stats",
+   "url": "https://www.atptour.com/en/players/roger-federer/f324/player-stats"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-mayweather-ko-pct",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "Floyd Mayweather Jr. retired at 50-0 as a professional boxer. What percentage of those wins came by knockout?",
+  "answer": 54,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "BoxRec",
+   "title": "Floyd Mayweather Jr.",
+   "url": "https://boxrec.com/wiki/index.php/Floyd_Mayweather_Jr."
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-brady-completion-pct",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "What was Tom Brady's career NFL regular-season pass completion percentage, to one decimal place?",
+  "answer": 64.3,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Pro Football Reference",
+   "title": "Tom Brady career stats",
+   "url": "https://www.pro-football-reference.com/players/B/BradTo00.htm"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-apple-iphone-revenue-share",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "moderate",
+  "prompt": "What percentage of Apple's total revenue came from iPhone sales in fiscal year 2023?",
+  "answer": 52,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Apple",
+   "title": "Form 10-K, fiscal 2023",
+   "url": "https://investor.apple.com/sec-filings/"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-alphabet-ads-share",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "moderate",
+  "prompt": "What percentage of Alphabet's total revenue came from Google advertising in 2023?",
+  "answer": 77,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Alphabet",
+   "title": "Form 10-K, 2023",
+   "url": "https://abc.xyz/investor/"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-pew-instagram-2023",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "moderate",
+  "prompt": "What percentage of US adults said they used Instagram in Pew Research Center's 2023 survey?",
+  "answer": 47,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Pew Research Center",
+   "title": "Social Media Fact Sheet",
+   "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-pew-teens-video-games",
+  "kind": "stat",
+  "category": "Gaming",
+  "difficulty": "moderate",
+  "prompt": "What percentage of US teens said they play video games, according to Pew Research Center's 2024 survey?",
+  "answer": 85,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Pew Research Center",
+   "title": "Teens and video games",
+   "url": "https://www.pewresearch.org/internet/2024/05/09/teens-and-video-games-today/"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-pew-whatsapp-2023",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "moderate",
+  "prompt": "What percentage of US adults said they used WhatsApp in Pew Research Center's 2023 survey?",
+  "answer": 29,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Pew Research Center",
+   "title": "Social Media Fact Sheet",
+   "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-jordan-fg-pct",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "What was Michael Jordan's NBA regular-season career field-goal percentage, to one decimal place?",
+  "answer": 49.7,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Basketball-Reference",
+   "title": "Michael Jordan career stats",
+   "url": "https://www.basketball-reference.com/players/j/jordami01.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-pew-tiktok-2023",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "challenging",
+  "prompt": "What percentage of US adults said they used TikTok in Pew Research Center's 2023 survey?",
+  "answer": 33,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Pew Research Center",
+   "title": "Social Media Fact Sheet",
+   "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-bitcoin-mined-2024",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "challenging",
+  "prompt": "By the end of 2024, roughly what percentage of bitcoin's 21 million maximum supply had been mined?",
+  "answer": 94,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Blockchain.com",
+   "title": "Total circulating bitcoin",
+   "url": "https://www.blockchain.com/explorer/charts/total-bitcoins"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-newzoo-mobile-share-2023",
+  "kind": "stat",
+  "category": "Gaming",
+  "difficulty": "challenging",
+  "prompt": "What percentage of global games market revenue came from mobile games in 2023?",
+  "answer": 49,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Newzoo",
+   "title": "Global Games Market Report 2023",
+   "url": "https://newzoo.com/resources/trend-reports/newzoo-global-games-market-report-2023-free-version"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-windows-desktop-share-2023",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "challenging",
+  "prompt": "What percentage of desktop operating systems worldwide ran Windows in 2023?",
+  "answer": 72,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "StatCounter Global Stats",
+   "title": "Desktop operating system market share worldwide",
+   "url": "https://gs.statcounter.com/os-market-share/desktop/worldwide"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-itu-ldc-internet-2024",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "challenging",
+  "prompt": "According to the ITU, what percentage of people in the world's least developed countries used the internet in 2024?",
+  "answer": 35,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "International Telecommunication Union",
+   "title": "Facts and Figures 2024",
+   "url": "https://www.itu.int/itu-d/reports/statistics/facts-figures-2024/"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "tec-spotify-premium-share-2023",
+  "kind": "stat",
+  "category": "Entertainment",
+  "difficulty": "challenging",
+  "prompt": "At the end of 2023, what percentage of Spotify's monthly active users were paying premium subscribers?",
+  "answer": 39,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Spotify",
+   "title": "Q4 2023 financial results",
+   "url": "https://investors.spotify.com/financials/default.aspx"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-aws-revenue-share-2023",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "challenging",
+  "prompt": "What percentage of Amazon's total net sales in 2023 came from Amazon Web Services?",
+  "answer": 16,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Amazon",
+   "title": "2023 Annual Report",
+   "url": "https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-nvidia-datacenter-share-fy2024",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "challenging",
+  "prompt": "What percentage of Nvidia's total revenue in fiscal year 2024 (ended January 2024) came from its Data Center segment?",
+  "answer": 78,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Nvidia",
+   "title": "Fiscal 2024 financial results",
+   "url": "https://investor.nvidia.com/financial-info/financial-reports/default.aspx"
+  },
+  "referenceYear": 2024,
+  "confidence": "high"
+ },
+ {
+  "id": "tec-aws-cloud-share-2023",
+  "kind": "stat",
+  "category": "Technology",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the global cloud infrastructure services market did Amazon Web Services hold in 2023?",
+  "answer": 31,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Synergy Research Group",
+   "title": "Cloud market share",
+   "url": "https://www.srgresearch.com/articles"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ }
+]

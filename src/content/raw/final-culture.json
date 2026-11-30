@@ -1,0 +1,852 @@
+[
+ {
+  "id": "fc-titanic-died-pct",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the people aboard the Titanic died in the sinking?",
+  "answer": 67,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Titanic",
+   "url": "https://www.britannica.com/topic/Titanic"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-titanic-lifeboat-cap",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "challenging",
+  "prompt": "The Titanic's lifeboats could hold what percentage of the 2,224 people aboard?",
+  "answer": 53,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Titanic",
+   "url": "https://www.britannica.com/topic/Titanic"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fc-titanic-third-class-survive",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the Titanic's third-class passengers survived?",
+  "answer": 25,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopedia Titanica",
+   "title": "Titanic Survivors and Victims",
+   "url": "https://www.encyclopedia-titanica.org/titanic-statistics/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fc-titanic-crew-share",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the 2,224 people aboard the Titanic were crew?",
+  "answer": 40,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Titanic",
+   "url": "https://www.britannica.com/topic/Titanic"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fc-goalkeeper-share",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "accessible",
+  "prompt": "What percentage of a soccer team's 11 players on the pitch is the goalkeeper?",
+  "answer": 9.1,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "IFAB",
+   "title": "Laws of the Game",
+   "url": "https://www.theifab.com/laws-of-the-game/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-epl-relegated",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "accessible",
+  "prompt": "What percentage of Premier League clubs are relegated at the end of each season?",
+  "answer": 15,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Premier League",
+   "title": "Premier League",
+   "url": "https://www.premierleague.com/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-paris-women-athletes",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "accessible",
+  "prompt": "What percentage of athletes at the Paris 2024 Olympics were women?",
+  "answer": 50,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "IOC",
+   "title": "Paris 2024 Olympic Games",
+   "url": "https://olympics.com/ioc/paris-2024"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-moon-walkers-share",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "accessible",
+  "prompt": "Of the 24 people who have travelled to the Moon, what percentage walked on its surface?",
+  "answer": 50,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NASA",
+   "title": "Apollo Program",
+   "url": "https://www.nasa.gov/apollo/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-pitch-width-pct",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "accessible",
+  "prompt": "On a 105-metre-long international soccer pitch, the 68-metre width is what percentage of the length?",
+  "answer": 65,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "IFAB",
+   "title": "Laws of the Game",
+   "url": "https://www.theifab.com/laws-of-the-game/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-magellan-ships-returned",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "accessible",
+  "prompt": "Of the five ships that set out with Magellan in 1519, what percentage made it home?",
+  "answer": 20,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Ferdinand Magellan",
+   "url": "https://www.britannica.com/biography/Ferdinand-Magellan"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-titanic-vs-eiffel",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "accessible",
+  "prompt": "The Titanic was what percentage as long as the Eiffel Tower, with antennas, is tall?",
+  "answer": 81.5,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Titanic",
+   "url": "https://www.britannica.com/topic/Titanic"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fc-eiffel-vs-burj",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "accessible",
+  "prompt": "The Eiffel Tower, with antennas, is what percentage as tall as the Burj Khalifa?",
+  "answer": 39.9,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Burj Khalifa",
+   "url": "https://www.britannica.com/topic/Burj-Khalifa"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-statue-vs-eiffel",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "accessible",
+  "prompt": "The Statue of Liberty, from pedestal base to torch, is what percentage as tall as the Eiffel Tower with antennas?",
+  "answer": 28.2,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Statue of Liberty",
+   "url": "https://www.britannica.com/topic/Statue-of-Liberty"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-burj-vs-everest",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "accessible",
+  "prompt": "The Burj Khalifa is what percentage as tall as Mount Everest?",
+  "answer": 9.4,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Burj Khalifa",
+   "url": "https://www.britannica.com/topic/Burj-Khalifa"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-roman-empire-land",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "challenging",
+  "prompt": "At its peak, what percentage of Earth's land area did the Roman Empire cover?",
+  "answer": 3.4,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Roman Empire",
+   "url": "https://www.britannica.com/place/Roman-Empire"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fc-pyramid-height-lost",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "challenging",
+  "prompt": "What percentage of its original height has the Great Pyramid of Giza lost over the centuries?",
+  "answer": 5.5,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Pyramids of Giza",
+   "url": "https://www.britannica.com/topic/Pyramids-of-Giza"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fc-mongol-empire-land",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "challenging",
+  "prompt": "At its peak, what percentage of Earth's land area did the Mongol Empire cover?",
+  "answer": 16,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Mongol Empire",
+   "url": "https://www.britannica.com/place/Mongol-Empire"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fc-golf-ball-vs-hole",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "challenging",
+  "prompt": "A golf ball is what percentage as wide as the hole it is aimed at?",
+  "answer": 40,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "R&A",
+   "title": "Rules of Golf",
+   "url": "https://www.randa.org/en/rog/the-rules-of-golf"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-soccer-ball-pentagons",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the 32 panels on a classic black-and-white soccer ball are black pentagons?",
+  "answer": 37.5,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Football (soccer)",
+   "url": "https://www.britannica.com/sports/football-soccer"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-hoop-ball-width",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "A basketball is what percentage as wide as the hoop's 18-inch rim?",
+  "answer": 52,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NBA",
+   "title": "Official NBA Rulebook",
+   "url": "https://official.nba.com/rulebook/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-apollo-landing-success",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "moderate",
+  "prompt": "Of the seven Apollo missions that set out to land on the Moon, what percentage landed?",
+  "answer": 85.7,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "NASA",
+   "title": "Apollo Program",
+   "url": "https://www.nasa.gov/apollo/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-pompeii-excavated",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the ancient city of Pompeii has been excavated?",
+  "answer": 67,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Pompeii",
+   "url": "https://www.britannica.com/place/Pompeii"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fc-wc-qualifiers",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "What percentage of FIFA's 211 member nations played at the 2022 men's World Cup?",
+  "answer": 15.2,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "FIFA",
+   "title": "FIFA World Cup Qatar 2022",
+   "url": "https://www.fifa.com/en/tournaments/mens/worldcup/qatar2022"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-empire-vs-burj",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "moderate",
+  "prompt": "The Empire State Building, with its antenna, is what percentage as tall as the Burj Khalifa?",
+  "answer": 53.5,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Empire State Building",
+   "url": "https://www.britannica.com/topic/Empire-State-Building"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-pyramid-vs-eiffel",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "moderate",
+  "prompt": "The Great Pyramid of Giza, at its original height, was what percentage as tall as the Eiffel Tower with antennas?",
+  "answer": 44.4,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Pyramids of Giza",
+   "url": "https://www.britannica.com/topic/Pyramids-of-Giza"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-pyramid-vs-burj",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "moderate",
+  "prompt": "The Great Pyramid of Giza, at its original height, was what percentage as tall as the Burj Khalifa?",
+  "answer": 17.7,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Pyramids of Giza",
+   "url": "https://www.britannica.com/topic/Pyramids-of-Giza"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-wall-vs-equator",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "moderate",
+  "prompt": "The Great Wall of China's length is what percentage of Earth's circumference at the equator?",
+  "answer": 52.9,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Great Wall of China",
+   "url": "https://www.britannica.com/topic/Great-Wall-of-China"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-statue-vs-pyramid",
+  "kind": "stat",
+  "category": "History",
+  "difficulty": "moderate",
+  "prompt": "The Statue of Liberty, from pedestal base to torch, is what percentage as tall as the Great Pyramid's original height?",
+  "answer": 63.4,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Statue of Liberty",
+   "url": "https://www.britannica.com/topic/Statue-of-Liberty"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-nfl-playoff-share",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "What percentage of NFL teams make the playoffs each season?",
+  "answer": 43.8,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "National Football League",
+   "url": "https://www.britannica.com/topic/National-Football-League"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-mlb-playoff-share",
+  "kind": "stat",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "What percentage of Major League Baseball teams make the playoffs each season?",
+  "answer": 40,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Major League Baseball",
+   "url": "https://www.britannica.com/topic/Major-League-Baseball"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-soccer-match-length",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "accessible",
+  "prompt": "How long is a regulation soccer match, not counting stoppage time, in minutes?",
+  "answer": 90,
+  "unit": "minutes",
+  "decimals": 0,
+  "source": {
+   "publisher": "IFAB",
+   "title": "Laws of the Game",
+   "url": "https://www.theifab.com/laws-of-the-game/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-baseball-innings",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "accessible",
+  "prompt": "How many innings are in a standard Major League Baseball game?",
+  "answer": 9,
+  "unit": "innings",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Baseball",
+   "url": "https://www.britannica.com/sports/baseball"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-paris-athletes",
+  "kind": "scale",
+  "category": "Sports",
+  "difficulty": "moderate",
+  "prompt": "How many athletes competed at the Paris 2024 Olympics?",
+  "answer": 10500,
+  "unit": "athletes",
+  "decimals": 0,
+  "source": {
+   "publisher": "IOC",
+   "title": "Paris 2024 Olympic Games",
+   "url": "https://olympics.com/ioc/paris-2024"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fc-bohemian-rhapsody-length",
+  "kind": "scale",
+  "category": "Entertainment",
+  "difficulty": "moderate",
+  "prompt": "How long is Queen's song Bohemian Rhapsody, in minutes?",
+  "answer": 5.9,
+  "unit": "minutes",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Bohemian Rhapsody",
+   "url": "https://www.britannica.com/topic/Bohemian-Rhapsody"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-godfather-length",
+  "kind": "scale",
+  "category": "Entertainment",
+  "difficulty": "moderate",
+  "prompt": "How long is the 1972 film The Godfather, in minutes?",
+  "answer": 175,
+  "unit": "minutes",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "The Godfather",
+   "url": "https://www.britannica.com/topic/The-Godfather-film"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-rotk-length",
+  "kind": "scale",
+  "category": "Entertainment",
+  "difficulty": "challenging",
+  "prompt": "How long is the theatrical version of The Lord of the Rings: The Return of the King, in minutes?",
+  "answer": 201,
+  "unit": "minutes",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "The Lord of the Rings: The Return of the King",
+   "url": "https://www.britannica.com/topic/The-Lord-of-the-Rings-The-Return-of-the-King"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-titanic-length",
+  "kind": "scale",
+  "category": "History",
+  "difficulty": "moderate",
+  "prompt": "How long was the Titanic, in metres?",
+  "answer": 269,
+  "unit": "metres",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Titanic",
+   "url": "https://www.britannica.com/topic/Titanic"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-titanic-sinking-time",
+  "kind": "scale",
+  "category": "History",
+  "difficulty": "challenging",
+  "prompt": "How many minutes did the Titanic take to sink after striking the iceberg?",
+  "answer": 160,
+  "unit": "minutes",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Titanic",
+   "url": "https://www.britannica.com/topic/Titanic"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fc-saturn-v-height",
+  "kind": "scale",
+  "category": "History",
+  "difficulty": "moderate",
+  "prompt": "How tall was the Saturn V rocket that took Apollo astronauts to the Moon, in metres?",
+  "answer": 111,
+  "unit": "metres",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Saturn rocket",
+   "url": "https://www.britannica.com/technology/Saturn-rocket"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-apollo-11-duration",
+  "kind": "scale",
+  "category": "History",
+  "difficulty": "challenging",
+  "prompt": "How many days did the Apollo 11 mission last from launch to splashdown?",
+  "answer": 8.1,
+  "unit": "days",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Apollo 11",
+   "url": "https://www.britannica.com/topic/Apollo-11"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-colosseum-capacity",
+  "kind": "scale",
+  "category": "History",
+  "difficulty": "moderate",
+  "prompt": "How many spectators could the Roman Colosseum hold?",
+  "answer": 50000,
+  "unit": "spectators",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Colosseum",
+   "url": "https://www.britannica.com/topic/Colosseum"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fc-berlin-wall-years",
+  "kind": "scale",
+  "category": "History",
+  "difficulty": "moderate",
+  "prompt": "For how many years did the Berlin Wall divide the city?",
+  "answer": 28,
+  "unit": "years",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Berlin Wall",
+   "url": "https://www.britannica.com/topic/Berlin-Wall"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-caesar-stab-wounds",
+  "kind": "scale",
+  "category": "History",
+  "difficulty": "challenging",
+  "prompt": "How many times was Julius Caesar stabbed when he was assassinated?",
+  "answer": 23,
+  "unit": "stab wounds",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Julius Caesar",
+   "url": "https://www.britannica.com/biography/Julius-Caesar"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fc-woodstock-crowd",
+  "kind": "scale",
+  "category": "Entertainment",
+  "difficulty": "moderate",
+  "prompt": "How many people attended the 1969 Woodstock music festival?",
+  "answer": 400000,
+  "unit": "people",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Woodstock",
+   "url": "https://www.britannica.com/topic/Woodstock-music-festival-1969"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fc-terracotta-army",
+  "kind": "scale",
+  "category": "History",
+  "difficulty": "challenging",
+  "prompt": "How many soldiers are in China's Terracotta Army?",
+  "answer": 8000,
+  "unit": "soldiers",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Terra-cotta Army",
+   "url": "https://www.britannica.com/topic/terra-cotta-army"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fc-roman-legion-size",
+  "kind": "scale",
+  "category": "History",
+  "difficulty": "moderate",
+  "prompt": "How many soldiers were in a Roman legion?",
+  "answer": 5000,
+  "unit": "soldiers",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Legion",
+   "url": "https://www.britannica.com/topic/legion-ancient-Rome"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fc-pokemon-original",
+  "kind": "scale",
+  "category": "Gaming",
+  "difficulty": "accessible",
+  "prompt": "How many Pokemon were in the original Pokemon Red and Blue games?",
+  "answer": 151,
+  "unit": "Pokemon",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Pokemon",
+   "url": "https://www.britannica.com/topic/Pokemon"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-fortnite-players",
+  "kind": "scale",
+  "category": "Gaming",
+  "difficulty": "accessible",
+  "prompt": "How many players start each Fortnite Battle Royale match?",
+  "answer": 100,
+  "unit": "players",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Fortnite",
+   "url": "https://www.britannica.com/topic/Fortnite"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-minecraft-day",
+  "kind": "scale",
+  "category": "Gaming",
+  "difficulty": "accessible",
+  "prompt": "How long is one full day-and-night cycle in Minecraft, in real-world minutes?",
+  "answer": 20,
+  "unit": "minutes",
+  "decimals": 0,
+  "source": {
+   "publisher": "Minecraft Wiki",
+   "title": "Daylight cycle",
+   "url": "https://minecraft.wiki/w/Daylight_cycle"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fc-mario-levels",
+  "kind": "scale",
+  "category": "Gaming",
+  "difficulty": "challenging",
+  "prompt": "How many levels are in the original Super Mario Bros.?",
+  "answer": 32,
+  "unit": "levels",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Super Mario Bros.",
+   "url": "https://www.britannica.com/topic/Super-Mario-Bros"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,1192 @@
+[
+ {
+  "id": "hea-heartbeats-per-day",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "About how many times does an average adult heart beat in one day?",
+  "answer": 100000,
+  "unit": "beats",
+  "decimals": 0,
+  "source": {
+   "publisher": "Cleveland Clinic",
+   "title": "Heart: Anatomy & Function",
+   "url": "https://my.clevelandclinic.org/health/body/21704-heart"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-small-intestine-length",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "About how long is the small intestine of an average adult, in metres?",
+  "answer": 6,
+  "unit": "metres",
+  "decimals": 0,
+  "source": {
+   "publisher": "NIDDK",
+   "title": "Your Digestive System & How it Works",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-blood-vessel-length",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "If laid end to end, about how long would all the blood vessels in an adult body be, in kilometres?",
+  "answer": 96000,
+  "unit": "kilometres",
+  "decimals": 0,
+  "source": {
+   "publisher": "Cleveland Clinic",
+   "title": "Blood Vessels",
+   "url": "https://my.clevelandclinic.org/health/body/21640-blood-vessels"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-skin-surface-area",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "About how large is the total skin surface area of an average adult, in square metres?",
+  "answer": 1.7,
+  "unit": "square metres",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Human skin",
+   "url": "https://www.britannica.com/science/human-skin"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-blood-pumped-per-day",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "About how many litres of blood does an adult heart pump around the body in one day?",
+  "answer": 7500,
+  "unit": "litres",
+  "decimals": 0,
+  "source": {
+   "publisher": "Texas Heart Institute",
+   "title": "Heart Facts",
+   "url": "https://www.texasheart.org/heart-health/heart-information-center/topics/heart-facts/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-who-activity-minutes",
+  "kind": "scale",
+  "category": "Health",
+  "difficulty": "accessible",
+  "prompt": "The WHO recommends adults do at least how many minutes of moderate-intensity aerobic activity per week?",
+  "answer": 150,
+  "unit": "minutes",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Physical activity fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-brain-weight",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "How much does an average adult human brain weigh, in kilograms?",
+  "answer": 1.4,
+  "unit": "kilograms",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Human brain",
+   "url": "https://www.britannica.com/science/human-brain"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-brain-neurons",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "About how many neurons does the average adult human brain contain, in billions?",
+  "answer": 86,
+  "unit": "billion neurons",
+  "decimals": 0,
+  "source": {
+   "publisher": "Journal of Comparative Neurology",
+   "title": "Equal numbers of neuronal and nonneuronal cells make up the human brain (Azevedo et al., 2009)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19226510/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-red-blood-cells-per-second",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "About how many red blood cells does an adult body make every second, in millions?",
+  "answer": 2,
+  "unit": "million cells",
+  "decimals": 0,
+  "source": {
+   "publisher": "Cleveland Clinic",
+   "title": "Red Blood Cells",
+   "url": "https://my.clevelandclinic.org/health/body/23232-red-blood-cells"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-dutch-male-height",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "In 2021, what was the average height of adult men in the Netherlands, in centimetres?",
+  "answer": 183,
+  "unit": "centimetres",
+  "decimals": 0,
+  "source": {
+   "publisher": "Statistics Netherlands (CBS)",
+   "title": "Height of the Dutch population",
+   "url": "https://www.cbs.nl/en-gb"
+  },
+  "referenceYear": 2021,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-world-life-expectancy",
+  "kind": "scale",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "What was the average life expectancy at birth worldwide (both sexes) in 2024, in years?",
+  "answer": 73,
+  "unit": "years",
+  "decimals": 0,
+  "source": {
+   "publisher": "United Nations",
+   "title": "World Population Prospects 2024",
+   "url": "https://population.un.org/wpp/"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-japan-life-expectancy",
+  "kind": "scale",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "What was the average life expectancy at birth in Japan (both sexes) in 2023, in years?",
+  "answer": 84,
+  "unit": "years",
+  "decimals": 0,
+  "source": {
+   "publisher": "Japan Ministry of Health, Labour and Welfare",
+   "title": "Abridged Life Tables for Japan 2023",
+   "url": "https://www.mhlw.go.jp/english/"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-world-population",
+  "kind": "scale",
+  "category": "Health",
+  "difficulty": "accessible",
+  "prompt": "What was the world population in 2025, in billions?",
+  "answer": 8.2,
+  "unit": "billion people",
+  "decimals": 1,
+  "source": {
+   "publisher": "United Nations",
+   "title": "World Population Prospects 2024",
+   "url": "https://population.un.org/wpp/"
+  },
+  "referenceYear": 2025,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-world-median-age",
+  "kind": "scale",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "What was the median age of the world population in 2024, in years?",
+  "answer": 30,
+  "unit": "years",
+  "decimals": 0,
+  "source": {
+   "publisher": "United Nations",
+   "title": "World Population Prospects 2024",
+   "url": "https://population.un.org/wpp/"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-world-fertility-rate",
+  "kind": "scale",
+  "category": "Health",
+  "difficulty": "challenging",
+  "prompt": "What was the average number of births per woman worldwide in 2024?",
+  "answer": 2.25,
+  "unit": "births per woman",
+  "decimals": 2,
+  "source": {
+   "publisher": "United Nations",
+   "title": "World Population Prospects 2024",
+   "url": "https://population.un.org/wpp/"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-bolt-100m-record",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "As of 2026, what is the men's 100 metres world record, in seconds?",
+  "answer": 9.58,
+  "unit": "seconds",
+  "decimals": 2,
+  "source": {
+   "publisher": "World Athletics",
+   "title": "Men's 100 metres all-time list",
+   "url": "https://worldathletics.org/records/all-time-toplists/sprints/100-metres/outdoor/men/senior"
+  },
+  "referenceYear": 2026,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-max-heart-rate-40",
+  "kind": "scale",
+  "category": "Health",
+  "difficulty": "accessible",
+  "prompt": "Using the standard age-based estimate, what is the maximum heart rate of a 40-year-old, in beats per minute?",
+  "answer": 180,
+  "unit": "beats per minute",
+  "decimals": 0,
+  "source": {
+   "publisher": "American Heart Association",
+   "title": "Target Heart Rates Chart",
+   "url": "https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-daily-calories-man",
+  "kind": "scale",
+  "category": "Health",
+  "difficulty": "accessible",
+  "prompt": "The NHS guideline for an average adult man is about how many calories (kcal) per day?",
+  "answer": 2500,
+  "unit": "kcal",
+  "decimals": 0,
+  "source": {
+   "publisher": "NHS",
+   "title": "Understanding calories",
+   "url": "https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-dna-length-per-cell",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "If stretched out, about how long is the DNA inside a single human cell, in metres?",
+  "answer": 2,
+  "unit": "metres",
+  "decimals": 0,
+  "source": {
+   "publisher": "National Human Genome Research Institute",
+   "title": "Deoxyribonucleic acid (DNA)",
+   "url": "https://www.genome.gov/genetics-glossary/Deoxyribonucleic-Acid"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-human-cell-count",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "About how many cells make up a typical adult human body, in trillions?",
+  "answer": 30,
+  "unit": "trillion cells",
+  "decimals": 0,
+  "source": {
+   "publisher": "PLOS Biology",
+   "title": "Revised estimates for the number of human and bacteria cells in the body (Sender et al., 2016)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27541692/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-total-lung-capacity",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "About how much air can the lungs of an average adult man hold at full capacity, in litres?",
+  "answer": 6,
+  "unit": "litres",
+  "decimals": 0,
+  "source": {
+   "publisher": "StatPearls (NCBI Bookshelf)",
+   "title": "Physiology, Lung Capacity",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK541029/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-scalp-hair-count",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "About how many hairs are on a typical adult human scalp?",
+  "answer": 100000,
+  "unit": "hairs",
+  "decimals": 0,
+  "source": {
+   "publisher": "American Academy of Dermatology",
+   "title": "Hair loss: shedding",
+   "url": "https://www.aad.org/public/diseases/hair-loss/insider/shedding"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-hair-growth-rate",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "About how fast does scalp hair grow on average, in centimetres per month?",
+  "answer": 1.25,
+  "unit": "cm per month",
+  "decimals": 2,
+  "source": {
+   "publisher": "American Academy of Dermatology",
+   "title": "Hair care and growth",
+   "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-fingernail-growth",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "About how much does an adult fingernail grow per month, in millimetres?",
+  "answer": 3,
+  "unit": "mm per month",
+  "decimals": 0,
+  "source": {
+   "publisher": "American Academy of Dermatology",
+   "title": "Nail care secrets",
+   "url": "https://www.aad.org/public/everyday-care/nail-care-secrets"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-breath-hold-record",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "Guinness records the longest voluntary breath hold (after breathing pure oxygen) at about how many minutes?",
+  "answer": 24.6,
+  "unit": "minutes",
+  "decimals": 1,
+  "source": {
+   "publisher": "Guinness World Records",
+   "title": "Longest time breath held voluntarily (male)",
+   "url": "https://www.guinnessworldrecords.com/world-records/longest-time-breath-held-voluntarily-(male)"
+  },
+  "referenceYear": 2026,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-bolt-top-speed",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "At his fastest during the 2009 world-record 100 m, Usain Bolt reached about how many kilometres per hour?",
+  "answer": 44.7,
+  "unit": "km/h",
+  "decimals": 1,
+  "source": {
+   "publisher": "World Athletics / IAAF",
+   "title": "Biomechanics report, 100 m men, Berlin 2009",
+   "url": "https://worldathletics.org/"
+  },
+  "referenceYear": 2009,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-oldest-person-age",
+  "kind": "scale",
+  "category": "Health",
+  "difficulty": "accessible",
+  "prompt": "How old, in years, was Jeanne Calment, the longest-lived person with a verified age?",
+  "answer": 122,
+  "unit": "years",
+  "decimals": 0,
+  "source": {
+   "publisher": "Guinness World Records",
+   "title": "Oldest person ever",
+   "url": "https://www.guinnessworldrecords.com/world-records/oldest-person-ever"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-blinks-per-minute",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "On average, about how many times does an adult blink per minute?",
+  "answer": 15,
+  "unit": "blinks",
+  "decimals": 0,
+  "source": {
+   "publisher": "American Optometric Association",
+   "title": "Dry eye and blinking",
+   "url": "https://www.aoa.org/healthy-eyes/eye-and-vision-conditions/dry-eye"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-global-daily-steps",
+  "kind": "scale",
+  "category": "Health",
+  "difficulty": "challenging",
+  "prompt": "A 2017 smartphone study across 111 countries found the global average was about how many steps per day?",
+  "answer": 4961,
+  "unit": "steps",
+  "decimals": 0,
+  "source": {
+   "publisher": "Nature",
+   "title": "Large-scale physical activity data reveal worldwide activity inequality (Althoff et al., 2017)",
+   "url": "https://www.nature.com/articles/nature23018"
+  },
+  "referenceYear": 2017,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-normal-systolic-bp",
+  "kind": "scale",
+  "category": "Health",
+  "difficulty": "accessible",
+  "prompt": "A normal adult systolic blood pressure (the top number) is below how many mmHg?",
+  "answer": 120,
+  "unit": "mmHg",
+  "decimals": 0,
+  "source": {
+   "publisher": "American Heart Association",
+   "title": "Understanding blood pressure readings",
+   "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-newborn-birth-weight",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What is the average birth weight of a full-term baby worldwide, in kilograms?",
+  "answer": 3.3,
+  "unit": "kilograms",
+  "decimals": 1,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Low birth weight (nutrition landscape information)",
+   "url": "https://www.who.int/data/nutrition/nlis/info/low-birth-weight"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-lung-alveoli-count",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "About how many alveoli (tiny air sacs) are in the two lungs of an adult, in millions?",
+  "answer": 480,
+  "unit": "million alveoli",
+  "decimals": 0,
+  "source": {
+   "publisher": "Ochs et al., American Journal of Respiratory and Critical Care Medicine",
+   "title": "The number of alveoli in the human lung (2004)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Ochs+number+of+alveoli+in+the+human+lung"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-recommended-sleep-hours",
+  "kind": "scale",
+  "category": "Health",
+  "difficulty": "accessible",
+  "prompt": "At least how many hours of sleep per night do health authorities recommend for adults?",
+  "answer": 7,
+  "unit": "hours",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Centers for Disease Control and Prevention",
+   "title": "About Sleep",
+   "url": "https://www.cdc.gov/sleep/about/index.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-tallest-man-height",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "How tall was Robert Wadlow, the tallest person in recorded history, in centimetres?",
+  "answer": 272,
+  "unit": "centimetres",
+  "decimals": 0,
+  "source": {
+   "publisher": "Guinness World Records",
+   "title": "Tallest man ever",
+   "url": "https://www.guinnessworldrecords.com/world-records/tallest-man-ever"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-who-salt-limit",
+  "kind": "scale",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "The WHO recommends adults eat less than how many grams of salt per day?",
+  "answer": 5,
+  "unit": "grams",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Salt reduction fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/salt-reduction"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-colour-blind-men",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "What percentage of men of Northern European descent have red-green colour blindness?",
+  "answer": 8,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "National Eye Institute",
+   "title": "Color blindness",
+   "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-brain-energy-share",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "What percentage of an adult's resting energy use is consumed by the brain?",
+  "answer": 20,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "PNAS",
+   "title": "Appraising the brain's energy budget (Raichle & Gusnard, 2002)",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.172399499"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-brain-body-weight-share",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "What percentage of an average adult's body weight is the brain?",
+  "answer": 2,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Human brain",
+   "url": "https://www.britannica.com/science/human-brain"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-world-urban-share",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "In 2023, what percentage of the world's population lived in urban areas?",
+  "answer": 58,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Bank",
+   "title": "Urban population (% of total population)",
+   "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-adults-overweight",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "accessible",
+  "prompt": "In 2022, what percentage of adults worldwide were overweight (BMI 25 or more, including obesity)?",
+  "answer": 43,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Obesity and overweight fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight"
+  },
+  "referenceYear": 2022,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-world-over-65",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "In 2024, what percentage of the world's population was aged 65 or over?",
+  "answer": 10,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "United Nations",
+   "title": "World Population Prospects 2024",
+   "url": "https://population.un.org/wpp/"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-world-under-15",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "accessible",
+  "prompt": "In 2024, what percentage of the world's population was under 15 years old?",
+  "answer": 25,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "United Nations",
+   "title": "World Population Prospects 2024",
+   "url": "https://population.un.org/wpp/"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-male-births-share",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "accessible",
+  "prompt": "Worldwide, about what percentage of babies are born male?",
+  "answer": 51,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "CIA World Factbook",
+   "title": "Sex ratio at birth",
+   "url": "https://www.cia.gov/the-world-factbook/field/sex-ratio/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-adults-inactive",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "In 2022, what percentage of adults worldwide did not meet WHO physical activity recommendations?",
+  "answer": 31,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Physical activity fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+  },
+  "referenceYear": 2022,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-us-rh-positive",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "In the United States, about what percentage of people have Rh-positive blood (the '+' in A+, O+ and so on)?",
+  "answer": 84,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "American Red Cross",
+   "title": "Blood types",
+   "url": "https://www.redcrossblood.org/donate-blood/blood-types.html"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-skeletal-muscle-share",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "What percentage of an average adult man's body mass is skeletal muscle?",
+  "answer": 38,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Journal of Applied Physiology",
+   "title": "Skeletal muscle mass and distribution in 468 men and women (Janssen et al., 2000)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10904038/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-adults-hypertension",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "accessible",
+  "prompt": "What percentage of adults aged 30-79 worldwide have high blood pressure?",
+  "answer": 33,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Hypertension fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-adults-diabetes",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "In 2024, what percentage of adults aged 20-79 worldwide were living with diabetes?",
+  "answer": 11,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "International Diabetes Federation",
+   "title": "IDF Diabetes Atlas, 11th edition",
+   "url": "https://diabetesatlas.org/"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-tobacco-users",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "accessible",
+  "prompt": "In 2022, what percentage of people aged 15+ worldwide used tobacco?",
+  "answer": 21,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Tobacco fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/tobacco"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-preterm-births",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "What percentage of babies worldwide are born preterm (before 37 weeks)?",
+  "answer": 10,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Preterm birth fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/preterm-birth"
+  },
+  "referenceYear": 2020,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-caesarean-share",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "In 2018, what percentage of births worldwide were by caesarean section?",
+  "answer": 21,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Caesarean section rates continue to rise",
+   "url": "https://www.who.int/news/item/16-06-2021-caesarean-section-rates-continue-to-rise-amid-growing-inequalities-in-access"
+  },
+  "referenceYear": 2018,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-us-short-sleep",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "In 2022, what percentage of US adults reported sleeping fewer than 7 hours per night?",
+  "answer": 36,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Centers for Disease Control and Prevention",
+   "title": "Sleep facts and stats (adults)",
+   "url": "https://www.cdc.gov/sleep/data-research/facts-stats/adults-sleep-facts-and-stats.html"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-adult-literacy",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "What percentage of adults worldwide (aged 15+) can read and write?",
+  "answer": 87,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "UNESCO Institute for Statistics",
+   "title": "Literacy data",
+   "url": "https://uis.unesco.org/"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-body-oxygen-mass",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "By mass, what percentage of the human body is the element oxygen?",
+  "answer": 65,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Composition of the human body",
+   "url": "https://en.wikipedia.org/wiki/Composition_of_the_human_body"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-cardiac-output-brain",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "At rest, what percentage of the heart's output goes to the brain?",
+  "answer": 15,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Cerebral circulation",
+   "url": "https://en.wikipedia.org/wiki/Cerebral_circulation"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-free-sugar-limit",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "The WHO advises keeping free sugars below what percentage of an adult's daily energy intake?",
+  "answer": 10,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Healthy diet fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-asia-population-share",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "accessible",
+  "prompt": "In 2024, what percentage of the world's population lived in Asia?",
+  "answer": 59,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "United Nations",
+   "title": "World Population Prospects 2024",
+   "url": "https://population.un.org/wpp/"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-adult-cavities",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "challenging",
+  "prompt": "What percentage of US adults aged 20-64 have had at least one cavity in their permanent teeth?",
+  "answer": 92,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "National Institute of Dental and Craniofacial Research",
+   "title": "Dental caries in adults (20 to 64)",
+   "url": "https://www.nidcr.nih.gov/research/data-statistics/dental-caries/adults"
+  },
+  "referenceYear": 2016,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-dtp3-coverage",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "In 2023, what percentage of children worldwide received three doses of the DTP vaccine?",
+  "answer": 84,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Immunization coverage fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/immunization-coverage"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-safe-drinking-water",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "In 2022, what percentage of the world's population used a safely managed drinking water service?",
+  "answer": 73,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "WHO/UNICEF Joint Monitoring Programme",
+   "title": "Progress on household drinking water, sanitation and hygiene",
+   "url": "https://washdata.org/"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-lactose-malabsorption",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the world's adult population has lactose malabsorption?",
+  "answer": 68,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "The Lancet Gastroenterology & Hepatology",
+   "title": "Global prevalence of lactose malabsorption (Storhaug et al., 2017)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28404095/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-everest-oxygen-pressure",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "challenging",
+  "prompt": "Compared with sea level, what percentage of air pressure (and so oxygen available per breath) is there at the summit of Mount Everest?",
+  "answer": 33,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Effects of high altitude on humans",
+   "url": "https://en.wikipedia.org/wiki/Effects_of_high_altitude_on_humans"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-adults-obese",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "In 2022, what percentage of adults worldwide were living with obesity?",
+  "answer": 16,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Obesity and overweight fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight"
+  },
+  "referenceYear": 2022,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-adolescent-inactivity",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "challenging",
+  "prompt": "What percentage of adolescents aged 11-17 worldwide do not meet WHO physical activity recommendations?",
+  "answer": 81,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Physical activity fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+  },
+  "referenceYear": 2016,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-hearing-loss-share",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the world's population lives with some degree of hearing loss?",
+  "answer": 20,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Deafness and hearing loss fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss"
+  },
+  "referenceYear": 2021,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-exclusive-breastfeeding",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "What percentage of infants under 6 months old worldwide are exclusively breastfed?",
+  "answer": 48,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Infant and young child feeding fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-blood-body-weight",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "Roughly what percentage of an average adult's body weight is blood?",
+  "answer": 7,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Blood",
+   "url": "https://www.britannica.com/science/blood-biochemistry"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-us-adult-obesity",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "accessible",
+  "prompt": "In 2021-2023, what percentage of US adults had obesity?",
+  "answer": 40,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Centers for Disease Control and Prevention",
+   "title": "Adult Obesity Facts",
+   "url": "https://www.cdc.gov/obesity/php/data-research/adult-obesity-facts.html"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "hea-us-twin-births",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "challenging",
+  "prompt": "In 2022, what percentage of births in the US were twins?",
+  "answer": 3,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Centers for Disease Control and Prevention (NCHS)",
+   "title": "Multiple births FastStats",
+   "url": "https://www.cdc.gov/nchs/fastats/multiple.htm"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "hea-japan-over-65",
+  "kind": "stat",
+  "category": "Health",
+  "difficulty": "moderate",
+  "prompt": "In 2024, what percentage of Japan's population was aged 65 or over?",
+  "answer": 29,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Statistics Bureau of Japan",
+   "title": "Population estimates / Statistical Handbook",
+   "url": "https://www.stat.go.jp/english/data/topics/"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,852 @@
+[
+ {
+  "id": "ah-weekend-share",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the days in a week are Saturday or Sunday?",
+  "answer": 28.6,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Week",
+   "url": "https://www.britannica.com/science/week"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-months-31",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the 12 months of the year have 31 days?",
+  "answer": 58.3,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Calendar",
+   "url": "https://www.britannica.com/science/calendar"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-sleep-8h",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "If you sleep 8 hours a night, what percentage of each day do you spend asleep?",
+  "answer": 33.3,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Day",
+   "url": "https://www.britannica.com/science/day"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-hour-of-day",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "What percentage of a day is one hour?",
+  "answer": 4.2,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Day",
+   "url": "https://www.britannica.com/science/day"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-coins-sum",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "What percentage of a US dollar is a penny, nickel, dime and quarter added together?",
+  "answer": 41,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "U.S. Mint",
+   "title": "Coin specifications",
+   "url": "https://www.usmint.gov/learn/coin-and-medal-programs/coin-specifications"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-keypad-digits",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the keys on a standard phone keypad are number keys?",
+  "answer": 83.3,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "ITU",
+   "title": "Recommendation E.161 (telephone keypad)",
+   "url": "https://www.itu.int/rec/T-REC-E.161"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-area-code",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the digits in a 10-digit US phone number are the area code?",
+  "answer": 30,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "North American Numbering Plan Administrator",
+   "title": "About the NANP",
+   "url": "https://www.nationalnanpa.com/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-two-week-vacation",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "What percentage of a 365-day year is a two-week vacation?",
+  "answer": 3.8,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Calendar",
+   "url": "https://www.britannica.com/science/calendar"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-school-day",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "What percentage of a 24-hour day is a 7-hour school day?",
+  "answer": 29.2,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Day",
+   "url": "https://www.britannica.com/science/day"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-pint-gallon",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "What percentage of a US gallon is one pint?",
+  "answer": 12.5,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "NIST",
+   "title": "Appendix B: Conversion factors (SP 811)",
+   "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-inch-foot",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a foot is one inch?",
+  "answer": 8.3,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "NIST",
+   "title": "Appendix B: Conversion factors (SP 811)",
+   "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-february-year",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a 365-day year is the month of February?",
+  "answer": 7.7,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Calendar",
+   "url": "https://www.britannica.com/science/calendar"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-carrot-water",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a raw carrot's weight is water?",
+  "answer": 88,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-orange-water",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a raw orange's weight is water?",
+  "answer": 87,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-e10-ethanol",
+  "kind": "stat",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "What percentage of regular E10 pump gasoline is ethanol?",
+  "answer": 10,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "U.S. Department of Energy",
+   "title": "Ethanol Fuel Basics",
+   "url": "https://afdc.energy.gov/fuels/ethanol-fuel-basics"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-work-week",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a week's hours does a 40-hour work week take up?",
+  "answer": 23.8,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Week",
+   "url": "https://www.britannica.com/science/week"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-beer-abv",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage alcohol by volume is a typical beer?",
+  "answer": 5,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NIAAA",
+   "title": "What is a standard drink?",
+   "url": "https://www.niaaa.nih.gov/alcohols-effects-health/what-standard-drink"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-wine-abv",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage alcohol by volume is a typical glass of table wine?",
+  "answer": 12,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NIAAA",
+   "title": "What is a standard drink?",
+   "url": "https://www.niaaa.nih.gov/alcohols-effects-health/what-standard-drink"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-spirits-abv",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage alcohol by volume is a typical bottle of vodka or whiskey?",
+  "answer": 40,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NIAAA",
+   "title": "What is a standard drink?",
+   "url": "https://www.niaaa.nih.gov/alcohols-effects-health/what-standard-drink"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-julaug-year",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a 365-day year is July and August together?",
+  "answer": 17,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Calendar",
+   "url": "https://www.britannica.com/science/calendar"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-lap-mile",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a mile is one lap of a 400-metre running track?",
+  "answer": 24.9,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "NIST",
+   "title": "Appendix B: Conversion factors (SP 811)",
+   "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-cola-water",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a can of regular cola is water?",
+  "answer": 89,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-sanitizer-alcohol",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "At least what percentage alcohol should hand sanitizer contain to work well?",
+  "answer": 60,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "CDC",
+   "title": "Hand Hygiene Frequently Asked Questions",
+   "url": "https://www.cdc.gov/clean-hands/faq/index.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-summer-days",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a 365-day year are the days in June, July and August?",
+  "answer": 25.2,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Calendar",
+   "url": "https://www.britannica.com/science/calendar"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-december-year",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a 365-day year is the month of December?",
+  "answer": 8.5,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Calendar",
+   "url": "https://www.britannica.com/science/calendar"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-grape-water",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "What percentage of a raw grape's weight is water?",
+  "answer": 81,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ah-rice-water",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "What percentage of cooked white rice's weight is water?",
+  "answer": 68,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-bulb-light",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the energy used by an old-style incandescent light bulb becomes light?",
+  "answer": 10,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "U.S. Department of Energy",
+   "title": "Guide to Energy-Efficient Lighting",
+   "url": "https://www.energy.gov/sites/prod/files/guide_to_energy_efficient_lighting.pdf"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ah-salt-sodium",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "What percentage of table salt's weight is sodium?",
+  "answer": 39.3,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Sodium chloride",
+   "url": "https://www.britannica.com/science/sodium-chloride"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-avocado-water",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "What percentage of a raw avocado's weight is water?",
+  "answer": 73,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-banknote-cotton",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "What percentage of US paper money is cotton?",
+  "answer": 75,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Bureau of Engraving and Printing",
+   "title": "How Money Is Made",
+   "url": "https://www.bep.gov/currency/how-money-is-made"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-indoor-humidity",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "Keeping indoor relative humidity below what percentage helps prevent mold at home?",
+  "answer": 60,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "U.S. EPA",
+   "title": "A Brief Guide to Mold, Moisture, and Your Home",
+   "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-seconds-day",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "How many seconds are in a day?",
+  "answer": 86400,
+  "unit": "seconds",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Day",
+   "url": "https://www.britannica.com/science/day"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-hours-year",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "How many hours are in a 365-day year?",
+  "answer": 8760,
+  "unit": "hours",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Calendar",
+   "url": "https://www.britannica.com/science/calendar"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-feet-mile",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "accessible",
+  "prompt": "How many feet are in a mile?",
+  "answer": 5280,
+  "unit": "feet",
+  "decimals": 0,
+  "source": {
+   "publisher": "NIST",
+   "title": "Appendix B: Conversion factors (SP 811)",
+   "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-uk-motorway",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "accessible",
+  "prompt": "What is the national speed limit for cars on UK motorways, in mph?",
+  "answer": 70,
+  "unit": "mph",
+  "decimals": 0,
+  "source": {
+   "publisher": "GOV.UK",
+   "title": "Speed limits",
+   "url": "https://www.gov.uk/speed-limits"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-100kmh-mph",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "A speed limit of 100 km/h is how many miles per hour?",
+  "answer": 62,
+  "unit": "mph",
+  "decimals": 0,
+  "source": {
+   "publisher": "NIST",
+   "title": "Appendix B: Conversion factors (SP 811)",
+   "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-gallon-litres",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "How many litres are in one US gallon?",
+  "answer": 3.8,
+  "unit": "litres",
+  "decimals": 1,
+  "source": {
+   "publisher": "NIST",
+   "title": "Appendix B: Conversion factors (SP 811)",
+   "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-octane-regular",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "What octane rating does regular gasoline have at most US pumps?",
+  "answer": 87,
+  "unit": "octane",
+  "decimals": 0,
+  "source": {
+   "publisher": "U.S. Energy Information Administration",
+   "title": "Octane in depth",
+   "url": "https://www.eia.gov/energyexplained/gasoline/octane-in-depth.php"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-tsa-liquids",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "What is the largest container of liquid, in millilitres, allowed in a carry-on bag at US airport security?",
+  "answer": 100,
+  "unit": "mL",
+  "decimals": 0,
+  "source": {
+   "publisher": "TSA",
+   "title": "3-1-1 liquids rule",
+   "url": "https://www.tsa.gov/travel/security-screening/liquids-rule"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-fridge-temp",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What is the warmest temperature, in degrees Fahrenheit, a fridge should be kept at?",
+  "answer": 40,
+  "unit": "°F",
+  "decimals": 0,
+  "source": {
+   "publisher": "U.S. FDA",
+   "title": "Refrigerator Thermometers: Cold Facts About Food Safety",
+   "url": "https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-handwash-secs",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "For how many seconds should you scrub your hands with soap?",
+  "answer": 20,
+  "unit": "seconds",
+  "decimals": 0,
+  "source": {
+   "publisher": "CDC",
+   "title": "Hand Hygiene Frequently Asked Questions",
+   "url": "https://www.cdc.gov/clean-hands/faq/index.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-smoke-alarm-life",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "After how many years should a home smoke alarm be replaced?",
+  "answer": 10,
+  "unit": "years",
+  "decimals": 0,
+  "source": {
+   "publisher": "NFPA",
+   "title": "Smoke alarms",
+   "url": "https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-toilet-gpf",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "How many gallons of water per flush is the US federal maximum for a toilet?",
+  "answer": 1.6,
+  "unit": "gallons",
+  "decimals": 1,
+  "source": {
+   "publisher": "U.S. EPA",
+   "title": "WaterSense: Residential Toilets",
+   "url": "https://www.epa.gov/watersense/residential-toilets"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-aa-volts",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "How many volts is a standard AA battery?",
+  "answer": 1.5,
+  "unit": "volts",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Dry cell",
+   "url": "https://www.britannica.com/technology/dry-cell"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ah-nickel-grams",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "How much does a US nickel weigh, in grams?",
+  "answer": 5,
+  "unit": "grams",
+  "decimals": 0,
+  "source": {
+   "publisher": "U.S. Mint",
+   "title": "Coin specifications",
+   "url": "https://www.usmint.gov/learn/coin-and-medal-programs/coin-specifications"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-card-width",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "How wide is a standard credit card, in millimetres?",
+  "answer": 85.6,
+  "unit": "mm",
+  "decimals": 1,
+  "source": {
+   "publisher": "ISO",
+   "title": "ISO/IEC 7810:2019 Identification cards",
+   "url": "https://www.iso.org/standard/70483.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-quarter-width",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "How wide is a US quarter, in millimetres?",
+  "answer": 24.3,
+  "unit": "mm",
+  "decimals": 1,
+  "source": {
+   "publisher": "U.S. Mint",
+   "title": "Coin specifications",
+   "url": "https://www.usmint.gov/learn/coin-and-medal-programs/coin-specifications"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-hurricane-mph",
+  "kind": "scale",
+  "category": "Everyday Life",
+  "difficulty": "challenging",
+  "prompt": "At what wind speed in mph does a storm become a hurricane?",
+  "answer": 74,
+  "unit": "mph",
+  "decimals": 0,
+  "source": {
+   "publisher": "NOAA National Hurricane Center",
+   "title": "Saffir-Simpson Hurricane Wind Scale",
+   "url": "https://www.nhc.noaa.gov/aboutsshws.php"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ah-stop-sign-sides",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "accessible",
+  "prompt": "How many sides does a stop sign have?",
+  "answer": 8,
+  "unit": "sides",
+  "decimals": 0,
+  "source": {
+   "publisher": "FHWA",
+   "title": "Manual on Uniform Traffic Control Devices, Part 2B",
+   "url": "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2b.htm"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ }
+]

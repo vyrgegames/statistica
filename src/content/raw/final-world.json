@@ -1,0 +1,852 @@
+[
+ {
+  "id": "fw-sunlit",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "accessible",
+  "prompt": "What percentage of Earth's surface is in daylight at any given moment?",
+  "answer": 50,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Earth",
+   "url": "https://www.britannica.com/place/Earth"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-cloud-cover",
+  "kind": "stat",
+  "category": "Science",
+  "difficulty": "accessible",
+  "prompt": "What percentage of Earth's surface is covered by clouds at any given time?",
+  "answer": 67,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NASA Earth Observatory",
+   "title": "Cloudy Earth",
+   "url": "https://earthobservatory.nasa.gov/images/85843/cloudy-earth"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-jupiter-hydrogen",
+  "kind": "stat",
+  "category": "Space",
+  "difficulty": "accessible",
+  "prompt": "What percentage of Jupiter's atmosphere is hydrogen?",
+  "answer": 90,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NASA",
+   "title": "Jupiter Facts",
+   "url": "https://science.nasa.gov/jupiter/facts/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-sun-hydrogen",
+  "kind": "stat",
+  "category": "Space",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the Sun's mass is hydrogen?",
+  "answer": 73,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NASA",
+   "title": "Sun Facts",
+   "url": "https://science.nasa.gov/sun/facts/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-pluto-vs-moon",
+  "kind": "stat",
+  "category": "Space",
+  "difficulty": "accessible",
+  "prompt": "Pluto's diameter is what percentage of the Moon's?",
+  "answer": 68,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NASA",
+   "title": "Pluto Facts",
+   "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-land-ice",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "accessible",
+  "prompt": "What percentage of Earth's land is covered by glaciers and ice sheets?",
+  "answer": 10,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NSIDC",
+   "title": "Glaciers",
+   "url": "https://nsidc.org/learn/parts-cryosphere/glaciers"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-russia-in-asia",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "accessible",
+  "prompt": "What percentage of Russia's land area is in Asia?",
+  "answer": 77,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Siberia",
+   "url": "https://www.britannica.com/place/Siberia"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-ring-fire-volcanoes",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the world's active volcanoes are in the Ring of Fire?",
+  "answer": 75,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "National Geographic",
+   "title": "Ring of Fire",
+   "url": "https://education.nationalgeographic.org/resource/ring-fire/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-ring-fire-quakes",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the world's earthquakes happen in the Ring of Fire?",
+  "answer": 90,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "National Geographic",
+   "title": "Ring of Fire",
+   "url": "https://education.nationalgeographic.org/resource/ring-fire/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-seoul-share",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "moderate",
+  "prompt": "What percentage of South Korea's people live in the Seoul area?",
+  "answer": 50,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Seoul",
+   "url": "https://www.britannica.com/place/Seoul"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-mercury-diameter",
+  "kind": "stat",
+  "category": "Space",
+  "difficulty": "accessible",
+  "prompt": "Mercury's diameter is what percentage of Earth's?",
+  "answer": 38,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NASA",
+   "title": "Mercury Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-africa-pop",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the world's people live in Africa?",
+  "answer": 18,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "United Nations",
+   "title": "World Population Prospects",
+   "url": "https://population.un.org/wpp/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-sahara-of-africa",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "moderate",
+  "prompt": "What percentage of Africa's land area is the Sahara Desert?",
+  "answer": 30,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Sahara",
+   "url": "https://www.britannica.com/place/Sahara-desert-Africa"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-iceland-glaciers",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "moderate",
+  "prompt": "What percentage of Iceland is covered by glaciers?",
+  "answer": 11,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Iceland",
+   "url": "https://www.britannica.com/place/Iceland"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-north-hemisphere-pop",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the world's people live in the Northern Hemisphere?",
+  "answer": 90,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Northern Hemisphere",
+   "url": "https://www.britannica.com/place/Northern-Hemisphere"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-finland-forest",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "moderate",
+  "prompt": "What percentage of Finland's land is covered by forest?",
+  "answer": 75,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Finland",
+   "url": "https://www.britannica.com/place/Finland"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-earth-albedo",
+  "kind": "stat",
+  "category": "Science",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the sunlight that hits Earth is reflected back into space?",
+  "answer": 30,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NASA Earth Observatory",
+   "title": "Earth's Energy Budget",
+   "url": "https://earthobservatory.nasa.gov/features/EnergyBalance"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-tokyo-share",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "moderate",
+  "prompt": "What percentage of Japan's people live in the Tokyo area?",
+  "answer": 30,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Tokyo",
+   "url": "https://www.britannica.com/place/Tokyo"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-indonesia-pop",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the world's people live in Indonesia?",
+  "answer": 3.4,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "United Nations",
+   "title": "World Population Prospects",
+   "url": "https://population.un.org/wpp/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-venus-gravity",
+  "kind": "stat",
+  "category": "Space",
+  "difficulty": "moderate",
+  "prompt": "Gravity on the surface of Venus is what percentage of gravity on Earth?",
+  "answer": 90,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NASA",
+   "title": "Venus Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-nyc-water",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "moderate",
+  "prompt": "What percentage of New York City's total area is water?",
+  "answer": 36,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "New York City",
+   "url": "https://www.britannica.com/place/New-York-City"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-sun-helium",
+  "kind": "stat",
+  "category": "Space",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the Sun's mass is helium?",
+  "answer": 25,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NASA",
+   "title": "Sun Facts",
+   "url": "https://science.nasa.gov/sun/facts/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-land-north",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "moderate",
+  "prompt": "What percentage of Earth's land is in the Northern Hemisphere?",
+  "answer": 68,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Northern Hemisphere",
+   "url": "https://www.britannica.com/place/Northern-Hemisphere"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-europe-land",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "challenging",
+  "prompt": "What percentage of Earth's land area is Europe?",
+  "answer": 7,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Europe",
+   "url": "https://www.britannica.com/place/Europe"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-core-mass",
+  "kind": "stat",
+  "category": "Science",
+  "difficulty": "challenging",
+  "prompt": "What percentage of Earth's mass is its core?",
+  "answer": 33,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Earth: Core",
+   "url": "https://www.britannica.com/place/Earth/The-core"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-rain-over-ocean",
+  "kind": "stat",
+  "category": "Science",
+  "difficulty": "challenging",
+  "prompt": "What percentage of Earth's rain and snow falls into the oceans?",
+  "answer": 78,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USGS",
+   "title": "The Water Cycle",
+   "url": "https://www.usgs.gov/water-science-school/science/water-cycle"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-great-lakes-water",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "challenging",
+  "prompt": "The Great Lakes hold what percentage of the world's surface fresh water?",
+  "answer": 21,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US EPA",
+   "title": "Great Lakes Facts and Figures",
+   "url": "https://www.epa.gov/greatlakes/great-lakes-facts-and-figures"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-north-america-land",
+  "kind": "stat",
+  "category": "Geography",
+  "difficulty": "challenging",
+  "prompt": "What percentage of Earth's land area is North America?",
+  "answer": 16.6,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Britannica",
+   "title": "North America",
+   "url": "https://www.britannica.com/place/North-America"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-crust-oxygen",
+  "kind": "stat",
+  "category": "Science",
+  "difficulty": "challenging",
+  "prompt": "What percentage of Earth's crust, by mass, is oxygen?",
+  "answer": 46,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Earth: Chemical composition",
+   "url": "https://www.britannica.com/place/Earth/Chemical-composition"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-mars-volume",
+  "kind": "stat",
+  "category": "Space",
+  "difficulty": "challenging",
+  "prompt": "Mars's volume is what percentage of Earth's?",
+  "answer": 15,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NASA",
+   "title": "Mars Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-coldest-temp",
+  "kind": "scale",
+  "category": "Geography",
+  "difficulty": "moderate",
+  "prompt": "How many degrees below zero Celsius was the coldest temperature ever recorded on Earth?",
+  "answer": 89.2,
+  "unit": "°C below zero",
+  "decimals": 1,
+  "source": {
+   "publisher": "NASA",
+   "title": "Earth's coldest temperature",
+   "url": "https://earthobservatory.nasa.gov/images/51217/coldest-place-on-earth"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-k2-height",
+  "kind": "scale",
+  "category": "Geography",
+  "difficulty": "challenging",
+  "prompt": "How high is K2, the world's second-highest mountain, in metres?",
+  "answer": 8611,
+  "unit": "metres",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "K2",
+   "url": "https://www.britannica.com/place/K2-mountain"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-dead-sea-depth",
+  "kind": "scale",
+  "category": "Geography",
+  "difficulty": "challenging",
+  "prompt": "How far below sea level is the shore of the Dead Sea, in metres?",
+  "answer": 430,
+  "unit": "metres",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Dead Sea",
+   "url": "https://www.britannica.com/place/Dead-Sea"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-canada-pop",
+  "kind": "scale",
+  "category": "Geography",
+  "difficulty": "moderate",
+  "prompt": "How many people live in Canada, in millions?",
+  "answer": 41,
+  "unit": "million people",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Canada",
+   "url": "https://www.britannica.com/place/Canada"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-mars-day",
+  "kind": "scale",
+  "category": "Space",
+  "difficulty": "moderate",
+  "prompt": "How many hours is one day on Mars?",
+  "answer": 24.6,
+  "unit": "hours",
+  "decimals": 1,
+  "source": {
+   "publisher": "NASA",
+   "title": "Mars Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-earth-diameter",
+  "kind": "scale",
+  "category": "Space",
+  "difficulty": "accessible",
+  "prompt": "How wide is Earth, pole to pole, in kilometres?",
+  "answer": 12714,
+  "unit": "km",
+  "decimals": 0,
+  "source": {
+   "publisher": "NASA",
+   "title": "Earth Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-venus-temp",
+  "kind": "scale",
+  "category": "Space",
+  "difficulty": "moderate",
+  "prompt": "How hot is the surface of Venus, in °C?",
+  "answer": 464,
+  "unit": "°C",
+  "decimals": 0,
+  "source": {
+   "publisher": "NASA",
+   "title": "Venus Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-apollo11-length",
+  "kind": "scale",
+  "category": "Space",
+  "difficulty": "moderate",
+  "prompt": "How many days did the Apollo 11 Moon mission last, from launch to splashdown?",
+  "answer": 8,
+  "unit": "days",
+  "decimals": 0,
+  "source": {
+   "publisher": "NASA",
+   "title": "Apollo 11 Mission",
+   "url": "https://www.nasa.gov/mission/apollo-11/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-wind-record",
+  "kind": "scale",
+  "category": "Science",
+  "difficulty": "challenging",
+  "prompt": "What is the fastest wind gust ever recorded on Earth's surface, in km/h?",
+  "answer": 408,
+  "unit": "km/h",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Meteorological Organization",
+   "title": "Weather and Climate Extremes Archive",
+   "url": "https://wmo.int/weather-and-climate-extremes-archive"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-eiffel-steps",
+  "kind": "scale",
+  "category": "Geography",
+  "difficulty": "challenging",
+  "prompt": "How many steps are there to the top of the Eiffel Tower?",
+  "answer": 1665,
+  "unit": "steps",
+  "decimals": 0,
+  "source": {
+   "publisher": "Eiffel Tower official site",
+   "title": "Facts about the Eiffel Tower",
+   "url": "https://www.toureiffel.paris/en"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-cn-tower",
+  "kind": "scale",
+  "category": "Geography",
+  "difficulty": "accessible",
+  "prompt": "How tall is the CN Tower in Toronto, in metres?",
+  "answer": 553,
+  "unit": "metres",
+  "decimals": 0,
+  "source": {
+   "publisher": "CN Tower",
+   "title": "Facts and Figures",
+   "url": "https://www.cntower.ca/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-washington-monument",
+  "kind": "scale",
+  "category": "Geography",
+  "difficulty": "moderate",
+  "prompt": "How tall is the Washington Monument, in metres?",
+  "answer": 169,
+  "unit": "metres",
+  "decimals": 0,
+  "source": {
+   "publisher": "National Park Service",
+   "title": "Washington Monument",
+   "url": "https://www.nps.gov/wamo/index.htm"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-baikal-depth",
+  "kind": "scale",
+  "category": "Geography",
+  "difficulty": "challenging",
+  "prompt": "How deep is Lake Baikal in Russia, the world's deepest lake, in metres?",
+  "answer": 1642,
+  "unit": "metres",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Lake Baikal",
+   "url": "https://www.britannica.com/place/Lake-Baikal"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-nyc-london",
+  "kind": "scale",
+  "category": "Geography",
+  "difficulty": "accessible",
+  "prompt": "What is the shortest flying distance from New York to London, in kilometres?",
+  "answer": 5570,
+  "unit": "km",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "London",
+   "url": "https://www.britannica.com/place/London"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-russia-timezones",
+  "kind": "scale",
+  "category": "Geography",
+  "difficulty": "accessible",
+  "prompt": "How many time zones does Russia have?",
+  "answer": 11,
+  "unit": "time zones",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Russia",
+   "url": "https://www.britannica.com/place/Russia"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-un-members",
+  "kind": "scale",
+  "category": "Geography",
+  "difficulty": "accessible",
+  "prompt": "How many member countries does the United Nations have?",
+  "answer": 193,
+  "unit": "countries",
+  "decimals": 0,
+  "source": {
+   "publisher": "United Nations",
+   "title": "Member States",
+   "url": "https://www.un.org/en/about-us/member-states"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-milky-way-width",
+  "kind": "scale",
+  "category": "Space",
+  "difficulty": "moderate",
+  "prompt": "How wide is the Milky Way galaxy, in light-years?",
+  "answer": 100000,
+  "unit": "light-years",
+  "decimals": 0,
+  "source": {
+   "publisher": "NASA",
+   "title": "Milky Way",
+   "url": "https://science.nasa.gov/universe/galaxies/milky-way/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "fw-moon-light",
+  "kind": "scale",
+  "category": "Space",
+  "difficulty": "accessible",
+  "prompt": "How many seconds does light take to travel from the Moon to Earth?",
+  "answer": 1.3,
+  "unit": "seconds",
+  "decimals": 1,
+  "source": {
+   "publisher": "NASA",
+   "title": "Moon Facts",
+   "url": "https://science.nasa.gov/moon/facts/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-mercury-year",
+  "kind": "scale",
+  "category": "Space",
+  "difficulty": "moderate",
+  "prompt": "How many Earth days does Mercury take to orbit the Sun once?",
+  "answer": 88,
+  "unit": "days",
+  "decimals": 0,
+  "source": {
+   "publisher": "NASA",
+   "title": "Mercury Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "fw-jupiter-day",
+  "kind": "scale",
+  "category": "Space",
+  "difficulty": "moderate",
+  "prompt": "How many hours is one day on Jupiter?",
+  "answer": 9.9,
+  "unit": "hours",
+  "decimals": 1,
+  "source": {
+   "publisher": "NASA",
+   "title": "Jupiter Facts",
+   "url": "https://science.nasa.gov/jupiter/facts/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "sci-moon-distance",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "accessible",
+    "prompt": "What is the average distance from Earth to the Moon, in km?",
+    "answer": 384400,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-sunlight-travel-time",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "accessible",
+    "prompt": "How many minutes does sunlight take to reach Earth, on average?",
+    "answer": 8.3,
+    "unit": "minutes",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Sun Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-venus-day",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "How many Earth days does Venus take to rotate once on its axis (sidereal rotation period)?",
+    "answer": 243,
+    "unit": "days",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Venus Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-mars-year",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "accessible",
+    "prompt": "How many Earth days does Mars take to orbit the Sun once?",
+    "answer": 687,
+    "unit": "days",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Mars Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-jupiter-diameter",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "What is Jupiter's equatorial diameter, in km?",
+    "answer": 142984,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Jupiter Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-everest-height",
+    "kind": "scale",
+    "category": "Science",
+    "difficulty": "accessible",
+    "prompt": "How tall is Mount Everest above sea level, in metres, per the 2020 China-Nepal survey?",
+    "answer": 8849,
+    "unit": "m",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Mount Everest",
+      "url": "https://www.britannica.com/place/Mount-Everest"
+    },
+    "referenceYear": 2020,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-challenger-deep",
+    "kind": "scale",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "About how deep is Challenger Deep, the deepest known point in the ocean, in metres?",
+    "answer": 10935,
+    "unit": "m",
+    "decimals": 0,
+    "source": {
+      "publisher": "NOAA",
+      "title": "Ocean Exploration: Mariana Trench",
+      "url": "https://oceanexplorer.noaa.gov/facts/deepest-part.html"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "sci-speed-of-sound",
+    "kind": "scale",
+    "category": "Science",
+    "difficulty": "accessible",
+    "prompt": "What is the speed of sound in dry air at 20 °C, in metres per second?",
+    "answer": 343,
+    "unit": "m/s",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Speed of sound",
+      "url": "https://www.britannica.com/science/speed-of-sound"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-sun-surface-temp",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "What is the Sun's effective surface (photosphere) temperature, in kelvin?",
+    "answer": 5772,
+    "unit": "K",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Sun Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-venus-surface-temp",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "What is the average surface temperature of Venus, in °C?",
+    "answer": 464,
+    "unit": "°C",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Venus Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-earth-circumference",
+    "kind": "scale",
+    "category": "Science",
+    "difficulty": "accessible",
+    "prompt": "What is Earth's circumference around the equator, in km?",
+    "answer": 40075,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-saturn-moons",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "How many confirmed moons does Saturn have, as of 2025?",
+    "answer": 274,
+    "unit": "moons",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Saturn Moons",
+      "url": "https://science.nasa.gov/saturn/moons/"
+    },
+    "referenceYear": 2025,
+    "confidence": "medium"
+  },
+  {
+    "id": "sci-earth-in-moon-masses",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "How many Moons would it take to equal the mass of Earth?",
+    "answer": 81.3,
+    "unit": "Moons",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-sun-diameter-earths",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "How many Earths, side by side across the diameter, would span the Sun?",
+    "answer": 109,
+    "unit": "Earths",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Sun Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-proxima-distance",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "How far away is Proxima Centauri, the nearest star to the Sun, in light-years?",
+    "answer": 4.24,
+    "unit": "light-years",
+    "decimals": 2,
+    "source": {
+      "publisher": "NASA",
+      "title": "Proxima Centauri b",
+      "url": "https://science.nasa.gov/exoplanet-catalog/proxima-centauri-b/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-earth-escape-velocity",
+    "kind": "scale",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "What speed does a rocket need to escape Earth's gravity from the surface, in km/s?",
+    "answer": 11.2,
+    "unit": "km/s",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-mars-sol",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "How long is a solar day on Mars (one sunrise to the next), in Earth hours?",
+    "answer": 24.7,
+    "unit": "hours",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Mars Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-earth-age",
+    "kind": "scale",
+    "category": "Science",
+    "difficulty": "accessible",
+    "prompt": "How old is Earth, in billions of years?",
+    "answer": 4.54,
+    "unit": "billion years",
+    "decimals": 2,
+    "source": {
+      "publisher": "USGS",
+      "title": "Age of the Earth",
+      "url": "https://pubs.usgs.gov/gip/geotime/age.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-speed-of-light",
+    "kind": "scale",
+    "category": "Science",
+    "difficulty": "accessible",
+    "prompt": "What is the speed of light in a vacuum, in km per second?",
+    "answer": 299792,
+    "unit": "km/s",
+    "decimals": 0,
+    "source": {
+      "publisher": "NIST",
+      "title": "Speed of light in vacuum",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-confirmed-exoplanets",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "How many confirmed exoplanets are in NASA's Exoplanet Archive, as of late 2025?",
+    "answer": 6000,
+    "unit": "planets",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Exoplanet Discoveries",
+      "url": "https://science.nasa.gov/exoplanets/"
+    },
+    "referenceYear": 2025,
+    "confidence": "medium"
+  },
+  {
+    "id": "sci-hottest-temp",
+    "kind": "scale",
+    "category": "Science",
+    "difficulty": "accessible",
+    "prompt": "What is the hottest air temperature ever reliably recorded on Earth (Death Valley, 1913), in °C?",
+    "answer": 56.7,
+    "unit": "°C",
+    "decimals": 1,
+    "source": {
+      "publisher": "WMO",
+      "title": "World Meteorological Organization Weather and Climate Extremes Archive",
+      "url": "https://wmo.asu.edu/content/world-meteorological-organization-global-weather-climate-extremes-archive"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-jupiter-day",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "How many hours does Jupiter take to rotate once?",
+    "answer": 9.9,
+    "unit": "hours",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Jupiter Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-iron-melting",
+    "kind": "scale",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "At what temperature does pure iron melt, in °C?",
+    "answer": 1538,
+    "unit": "°C",
+    "decimals": 0,
+    "source": {
+      "publisher": "NIST",
+      "title": "NIST Chemistry WebBook: Iron",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7439896"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-elements-count",
+    "kind": "scale",
+    "category": "Science",
+    "difficulty": "accessible",
+    "prompt": "How many elements are on the periodic table?",
+    "answer": 118,
+    "unit": "elements",
+    "decimals": 0,
+    "source": {
+      "publisher": "IUPAC",
+      "title": "Periodic Table of Elements",
+      "url": "https://iupac.org/what-we-do/periodic-table-of-elements/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-equator-rotation-speed",
+    "kind": "scale",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "How fast does a point on Earth's equator move due to Earth's rotation, in km per hour?",
+    "answer": 1674,
+    "unit": "km/h",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-earth-orbital-speed",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "What is Earth's average orbital speed around the Sun, in km per second?",
+    "answer": 29.8,
+    "unit": "km/s",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-jwst-mirror",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "What is the diameter of the James Webb Space Telescope's primary mirror, in metres?",
+    "answer": 6.5,
+    "unit": "m",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Webb Telescope Mirrors",
+      "url": "https://science.nasa.gov/mission/webb/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-pluto-diameter",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "What is Pluto's diameter, in km?",
+    "answer": 2377,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Pluto Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-ocean-mean-depth",
+    "kind": "scale",
+    "category": "Science",
+    "difficulty": "challenging",
+    "prompt": "What is the average depth of the world's oceans, in metres?",
+    "answer": 3700,
+    "unit": "m",
+    "decimals": 0,
+    "source": {
+      "publisher": "NOAA",
+      "title": "Ocean Exploration Facts",
+      "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "sci-light-year-km",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "accessible",
+    "prompt": "How far does light travel in one year, in trillions of km?",
+    "answer": 9.46,
+    "unit": "trillion km",
+    "decimals": 2,
+    "source": {
+      "publisher": "NASA",
+      "title": "Light-year",
+      "url": "https://science.nasa.gov/universe/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-moonlight-delay",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "accessible",
+    "prompt": "How many seconds does light take to travel from the Moon to Earth (average distance)?",
+    "answer": 1.28,
+    "unit": "seconds",
+    "decimals": 2,
+    "source": {
+      "publisher": "NASA",
+      "title": "Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-moonwalkers",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "accessible",
+    "prompt": "How many people have walked on the Moon?",
+    "answer": 12,
+    "unit": "people",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Apollo Program Overview",
+      "url": "https://www.nasa.gov/apollo/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-cmb-temperature",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "What is the temperature of the cosmic microwave background, in kelvin?",
+    "answer": 2.73,
+    "unit": "K",
+    "decimals": 2,
+    "source": {
+      "publisher": "NASA",
+      "title": "Cosmic Microwave Background (WMAP)",
+      "url": "https://map.gsfc.nasa.gov/universe/bb_tests_cmb.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-mercury-year",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "accessible",
+    "prompt": "How many Earth days does Mercury take to orbit the Sun?",
+    "answer": 88,
+    "unit": "days",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Mercury Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-neptune-year",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "How many Earth years does Neptune take to orbit the Sun once?",
+    "answer": 165,
+    "unit": "years",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Neptune Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-atmo-oxygen",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "accessible",
+    "prompt": "What percentage of Earth's dry atmosphere is oxygen, by volume?",
+    "answer": 21,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-atmo-nitrogen",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "accessible",
+    "prompt": "What percentage of Earth's dry atmosphere is nitrogen, by volume?",
+    "answer": 78,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-ocean-cover",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "accessible",
+    "prompt": "What percentage of Earth's surface is covered by ocean?",
+    "answer": 71,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NOAA",
+      "title": "How much water is in the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-moon-gravity",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "accessible",
+    "prompt": "Moon surface gravity is what percentage of Earth's?",
+    "answer": 16.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-mars-size",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "accessible",
+    "prompt": "Mars's diameter is what percentage of Earth's?",
+    "answer": 53,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Mars Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-moon-size",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "accessible",
+    "prompt": "The Moon's diameter is what percentage of Earth's?",
+    "answer": 27,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-earth-albedo",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "accessible",
+    "prompt": "What percentage of incoming sunlight does Earth reflect back to space (albedo)?",
+    "answer": 30,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Earth Energy Budget",
+      "url": "https://science.nasa.gov/earth/climate-change/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "sci-antarctica-ice",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the world's ice is held in Antarctica?",
+    "answer": 90,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NSIDC",
+      "title": "Quick Facts on Ice Sheets",
+      "url": "https://nsidc.org/learn/parts-cryosphere/ice-sheets/quick-facts-ice-sheets"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-freshwater-share",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "What percentage of all water on Earth is fresh water?",
+    "answer": 2.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "USGS",
+      "title": "How much water is there on Earth?",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "sci-glacier-freshwater",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Earth's fresh water is locked in glaciers and ice caps?",
+    "answer": 69,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USGS",
+      "title": "Where is Earth's water?",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-sun-hydrogen",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the Sun's mass is hydrogen?",
+    "answer": 73,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Sun Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-sun-helium",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the Sun's mass is helium?",
+    "answer": 25,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Sun Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-dark-energy",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the universe's total energy content is dark energy?",
+    "answer": 68,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Dark Energy, Dark Matter",
+      "url": "https://science.nasa.gov/universe/dark-energy-dark-matter/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-dark-matter",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the universe's total energy content is dark matter?",
+    "answer": 27,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Dark Energy, Dark Matter",
+      "url": "https://science.nasa.gov/universe/dark-energy-dark-matter/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-ordinary-matter",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the universe's total energy content is ordinary matter (atoms)?",
+    "answer": 5,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Dark Energy, Dark Matter",
+      "url": "https://science.nasa.gov/universe/dark-energy-dark-matter/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-crust-oxygen",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Earth's crust, by mass, is oxygen?",
+    "answer": 46,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USGS",
+      "title": "Abundance of elements in Earth's crust",
+      "url": "https://pubs.usgs.gov/publication/fs087"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-crust-silicon",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "challenging",
+    "prompt": "What percentage of Earth's crust, by mass, is silicon?",
+    "answer": 28,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USGS",
+      "title": "Abundance of elements in Earth's crust",
+      "url": "https://pubs.usgs.gov/publication/fs087"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-crust-aluminium",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "challenging",
+    "prompt": "What percentage of Earth's crust, by mass, is aluminium?",
+    "answer": 8,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USGS",
+      "title": "Abundance of elements in Earth's crust",
+      "url": "https://pubs.usgs.gov/publication/fs087"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-core-mass",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "challenging",
+    "prompt": "What percentage of Earth's mass is in its core?",
+    "answer": 32,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Earth: The core",
+      "url": "https://www.britannica.com/place/Earth/The-core"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "sci-moon-visible",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "Over time, what percentage of the Moon's surface can be seen from Earth (counting libration)?",
+    "answer": 59,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Moon Facts",
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-mars-co2",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Mars's atmosphere is carbon dioxide?",
+    "answer": 95,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Mars Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-water-oxygen-mass",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the mass of a water molecule (H2O) is oxygen?",
+    "answer": 88.8,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "NIST",
+      "title": "NIST Chemistry WebBook: Water",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-moon-albedo",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "The Moon's geometric albedo: what percentage of sunlight does its surface reflect?",
+    "answer": 12,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "sci-seawater-salinity",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "What is the average salinity of seawater, as a percentage of its mass?",
+    "answer": 3.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "NOAA",
+      "title": "Why is the ocean salty?",
+      "url": "https://oceanservice.noaa.gov/facts/whysalty.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-mars-gravity",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "Mars's surface gravity is what percentage of Earth's?",
+    "answer": 38,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Mars Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-jupiter-planet-mass",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "Jupiter holds what percentage of the combined mass of all eight planets?",
+    "answer": 71,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "sci-mantle-volume",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "challenging",
+    "prompt": "What percentage of Earth's volume is mantle?",
+    "answer": 84,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Earth: The mantle",
+      "url": "https://www.britannica.com/place/Earth/The-mantle"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "sci-pacific-share",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "The Pacific Ocean covers what percentage of Earth's total surface area?",
+    "answer": 32,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NOAA",
+      "title": "Pacific Ocean",
+      "url": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-universe-hydrogen",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "What percentage of all atoms in the universe are hydrogen?",
+    "answer": 92,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Big Bang Nucleosynthesis",
+      "url": "https://map.gsfc.nasa.gov/universe/bb_theory.html"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "sci-troposphere-mass",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the atmosphere's mass lies in the troposphere, the lowest layer?",
+    "answer": 75,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Earth's Atmosphere Layers",
+      "url": "https://science.nasa.gov/earth/earths-atmosphere/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "sci-venus-size",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "Venus's diameter is what percentage of Earth's?",
+    "answer": 95,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Venus Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-jupiter-hydrogen",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Jupiter's atmosphere is hydrogen, by volume?",
+    "answer": 90,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Jupiter Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "sci-land-ice",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Earth's land area is covered by glaciers and ice sheets?",
+    "answer": 10,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NSIDC",
+      "title": "Quick Facts on Ice Sheets",
+      "url": "https://nsidc.org/learn/parts-cryosphere/ice-sheets/quick-facts-ice-sheets"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "sci-moon-mass-share",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "The Moon's mass is what percentage of Earth's mass?",
+    "answer": 1.2,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "sci-jupiter-vs-sun",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "Jupiter's diameter is what percentage of the Sun's diameter?",
+    "answer": 10,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  }
+]

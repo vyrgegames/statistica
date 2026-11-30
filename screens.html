@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Statistica · screen survey</title>
+  <link href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #07051a; color: #e6e2ff; font: 14px Inter, system-ui, sans-serif; display: grid; grid-template-columns: 250px 1fr; height: 100vh; overflow: hidden; }
+    nav { overflow: auto; padding: 16px 10px 24px; border-right: 1px solid rgba(196,244,255,.12); background: #0b0824; }
+    h1 { font: 26px 'Jersey 15'; letter-spacing: .08em; color: #c4f4ff; margin: 0 8px 4px; }
+    nav p { color: #9aa3cf; margin: 0 8px 12px; font-size: 12px; line-height: 1.4; }
+    h2 { font: 18px 'Jersey 15'; letter-spacing: .12em; color: #ffd27a; margin: 16px 8px 4px; }
+    button { display: block; width: 100%; text-align: left; background: none; border: 0; color: #e6e2ff; font: inherit; padding: 7px 10px; cursor: pointer; border-radius: 6px; }
+    button:hover { background: rgba(196,244,255,.08); }
+    button.on { background: rgba(66,191,228,.2); color: #fff; }
+    button small { color: #9aa3cf; margin-left: 4px; }
+    main { overflow: auto; padding: 18px 22px; }
+    .bar { display: flex; align-items: baseline; gap: 14px; margin-bottom: 12px; }
+    .bar b { font: 24px 'Jersey 15'; letter-spacing: .08em; }
+    .bar span { color: #9aa3cf; }
+    .bar a { color: #42bfe4; margin-left: auto; }
+    .frames { display: flex; gap: 22px; align-items: flex-start; flex-wrap: wrap; }
+    .dev { display: flex; flex-direction: column; gap: 6px; }
+    .dev label { color: #9aa3cf; font-size: 12px; letter-spacing: .08em; }
+    .phone { width: 390px; height: 844px; border: 10px solid #1c1838; border-radius: 38px; overflow: hidden; background: #000; }
+    .desk { width: 1280px; height: 800px; transform: scale(.62); transform-origin: top left; border: 6px solid #1c1838; border-radius: 10px; overflow: hidden; }
+    .deskwrap { width: calc(1280px * .62); height: calc(800px * .62); }
+    iframe { border: 0; width: 100%; height: 100%; display: block; }
+  </style>
+</head>
+<body>
+  <nav id="nav"><h1>SCREEN SURVEY</h1><p>Every screen, live, from throwaway demo data. Your real game is never touched. Animations replay each time you open one.</p></nav>
+  <main>
+    <div class="bar"><b id="title"></b><span id="desc"></span><a id="open" target="_blank">open full size ↗</a></div>
+    <div class="frames">
+      <div class="dev"><label>PHONE · 390×844</label><div class="phone"><iframe id="phone"></iframe></div></div>
+      <div class="dev"><label>DESKTOP · 1280×800</label><div class="deskwrap"><div class="desk"><iframe id="desk"></iframe></div></div></div>
+    </div>
+  </main>
+  <script>
+    const S = [
+      ['Home', [
+        ['New day', 'demo=home', 'First visit of the day: Play Daily Challenge.'],
+        ['Mid-game', 'demo=home-resume', 'A challenge in progress: Resume.'],
+        ['Finished', 'demo=home-done&total=560', 'Already played today: View Results.'],
+      ]],
+      ['Secondary', [
+        ['How to Play', 'demo=how', ''],
+        ['Statistics', 'demo=stats&total=540', 'After one completed game.'],
+        ['Statistics (empty)', 'demo=stats-empty', 'Before any games.'],
+        ['Settings', 'demo=settings', ''],
+      ]],
+      ['Question', [
+        ['Question 1', 'demo=question', 'Timer starts when it appears.'],
+        ['Question 5', 'demo=question&at=4', 'Later in the run, further along.'],
+      ]],
+      ['Reveal · by accuracy', [
+        ['Bullseye (100)', 'demo=reveal&pts=100', 'Golden hyperdrive.'],
+        ['Dead On (97)', 'demo=reveal&pts=97', ''],
+        ['Sharp (90)', 'demo=reveal&pts=90', ''],
+        ['Close (75)', 'demo=reveal&pts=75', ''],
+        ['Ballpark (50)', 'demo=reveal&pts=50', ''],
+        ['Way Off (15)', 'demo=reveal&pts=15', 'Shake + sputter.'],
+        ['No answer (0)', 'demo=reveal&pts=0', 'Timer ran out.'],
+        ['New destination', 'demo=reveal&pts=90&at=1&prev=60', 'Crossing into Ring Runner mid-game.'],
+        ['Last question', 'demo=reveal&pts=85&at=6&prev=80', 'Button becomes View Results.'],
+      ]],
+      ['Results · by final score', [
+        ['Liftoff (60)', 'demo=results&total=60', ''],
+        ['Moonshot (150)', 'demo=results&total=150', ''],
+        ['Ring Runner (250)', 'demo=results&total=250', ''],
+        ['Starborn (350)', 'demo=results&total=350', ''],
+        ['Far Beyond (450)', 'demo=results&total=450', ''],
+        ['Cosmic Odyssey (540)', 'demo=results&total=540', ''],
+        ['Event Horizon (650)', 'demo=results&total=650', ''],
+        ['Infinity (700)', 'demo=results&total=700', 'Perfect game.'],
+      ]],
+    ];
+    const nav = document.getElementById('nav'); let first;
+    for (const [group, items] of S) {
+      nav.insertAdjacentHTML('beforeend', `<h2>${group.toUpperCase()}</h2>`);
+      for (const [name, q, desc] of items) {
+        const b = document.createElement('button'); b.textContent = name; nav.append(b);
+        b.onclick = () => { document.querySelectorAll('nav button').forEach(x => x.classList.remove('on')); b.classList.add('on'); show(name, q, desc) };
+        first ??= b;
+      }
+    }
+    function show(name, q, desc) {
+      const url = `/?${q}`;
+      document.getElementById('title').textContent = name; document.getElementById('desc').textContent = desc;
+      document.getElementById('open').href = url;
+      document.getElementById('phone').src = url; document.getElementById('desk').src = url;
+    }
+    first.click();
+  </script>
+</body>
+</html>

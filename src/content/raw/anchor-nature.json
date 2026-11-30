@@ -1,0 +1,852 @@
+[
+  {
+    "id": "an-strawberry-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a strawberry's weight is water?",
+    "answer": 91,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Strawberries, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-orange-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a orange's weight is water?",
+    "answer": 87,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Oranges, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-carrot-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a carrot's weight is water?",
+    "answer": 88,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Carrots, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-onion-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a onion's weight is water?",
+    "answer": 89,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Onions, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-pineapple-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a pineapple's weight is water?",
+    "answer": 86,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Pineapple, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-spinach-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a spinach leaf's weight is water?",
+    "answer": 91,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Spinach, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-peach-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a peach's weight is water?",
+    "answer": 89,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Peaches, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-pumpkin-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a pumpkin's weight is water?",
+    "answer": 92,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Pumpkin, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-grapes-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a grape's weight is water?",
+    "answer": 81,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Grapes, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-blueberry-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a blueberry's weight is water?",
+    "answer": 84,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Blueberries, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-mango-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a mango's weight is water?",
+    "answer": 83,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Mango, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-pear-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a pear's weight is water?",
+    "answer": 84,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Pears, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-peas-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a green pea's weight is water?",
+    "answer": 79,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Peas, green, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-avocado-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a avocado's weight is water?",
+    "answer": 73,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Avocados, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-sweet-potato-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "challenging",
+    "prompt": "What percentage of a sweet potato's weight is water?",
+    "answer": 77,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Sweet potato, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-sweet-corn-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "challenging",
+    "prompt": "What percentage of a corn kernel's weight is water?",
+    "answer": 76,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Corn, sweet, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-garlic-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "challenging",
+    "prompt": "What percentage of a garlic bulb's weight is water?",
+    "answer": 59,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Garlic, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-egg-white-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "What percentage of raw egg white is water?",
+    "answer": 88,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Egg, white, raw, fresh",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-egg-yolk-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "challenging",
+    "prompt": "What percentage of raw egg yolk is water?",
+    "answer": 52,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Egg, yolk, raw, fresh",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-chicken-breast-water",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "What percentage of raw chicken breast meat is water?",
+    "answer": 75,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Chicken, broilers or fryers, breast, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "an-avocado-fat",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "What percentage of an avocado's weight is fat?",
+    "answer": 15,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Avocados, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-peanut-fat",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a raw peanut's weight is fat?",
+    "answer": 49,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Peanuts, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-walnut-fat",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "challenging",
+    "prompt": "What percentage of a walnut's weight is fat?",
+    "answer": 65,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Nuts, walnuts, English",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-coconut-fat",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "challenging",
+    "prompt": "What percentage of fresh coconut meat is fat?",
+    "answer": 33,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Nuts, coconut meat, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-potato-carbs",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "challenging",
+    "prompt": "What percentage of a raw potato's weight is carbohydrate?",
+    "answer": 17,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Potatoes, raw, flesh and skin",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-banana-carbs",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a banana's weight is carbohydrate?",
+    "answer": 23,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Bananas, raw",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-banana-peel",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a whole banana's weight is the peel?",
+    "answer": 36,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA",
+      "title": "FoodData Central: Bananas, raw (refuse)",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "an-indian-ocean-share",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Earth's surface does the Indian Ocean cover?",
+    "answer": 14,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Britannica",
+      "title": "Indian Ocean",
+      "url": "https://www.britannica.com/place/Indian-Ocean"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-cloud-cover",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "On average, what percentage of Earth's surface is covered by clouds?",
+    "answer": 67,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA Earth Observatory",
+      "title": "Cloudy Earth",
+      "url": "https://earthobservatory.nasa.gov/images/85843/cloudy-earth"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-reef-marine-life",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "Coral reefs are home to what percentage of all marine species?",
+    "answer": 25,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NOAA",
+      "title": "Why are coral reefs important?",
+      "url": "https://oceanservice.noaa.gov/facts/coralreef.html"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "an-rainforest-land",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "challenging",
+    "prompt": "What percentage of Earth's land is covered by rainforest?",
+    "answer": 6,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "National Geographic",
+      "title": "Rain Forest",
+      "url": "https://education.nationalgeographic.org/resource/rain-forest/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "an-cow-milk-share",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the world's milk comes from cows?",
+    "answer": 81,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "FAO",
+      "title": "Dairy Production and Products: Production",
+      "url": "https://www.fao.org/dairy-production-products/production/en/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "an-octopus-hearts",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "How many hearts does an octopus have?",
+    "answer": 3,
+    "unit": "hearts",
+    "decimals": 0,
+    "source": {
+      "publisher": "Britannica",
+      "title": "Octopus",
+      "url": "https://www.britannica.com/animal/octopus-cephalopod"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-cow-stomachs",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "How many stomach compartments does a cow have?",
+    "answer": 4,
+    "unit": "compartments",
+    "decimals": 0,
+    "source": {
+      "publisher": "Britannica",
+      "title": "Ruminant",
+      "url": "https://www.britannica.com/animal/ruminant"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-cow-pregnancy",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "How many months is a cow pregnant?",
+    "answer": 9,
+    "unit": "months",
+    "decimals": 0,
+    "source": {
+      "publisher": "Britannica",
+      "title": "Cattle",
+      "url": "https://www.britannica.com/animal/cattle"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-tide-interval",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "How many hours pass between one high tide and the next?",
+    "answer": 12.4,
+    "unit": "hours",
+    "decimals": 1,
+    "source": {
+      "publisher": "NOAA",
+      "title": "Tides and Water Levels",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_tides/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-giraffe-neck-bones",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "How many neck bones does a giraffe have?",
+    "answer": 7,
+    "unit": "bones",
+    "decimals": 0,
+    "source": {
+      "publisher": "San Diego Zoo",
+      "title": "Giraffe",
+      "url": "https://animals.sandiegozoo.org/animals/giraffe"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-thunder-mile",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "How many seconds does thunder take to travel one mile?",
+    "answer": 5,
+    "unit": "seconds",
+    "decimals": 0,
+    "source": {
+      "publisher": "National Weather Service",
+      "title": "Lightning Safety",
+      "url": "https://www.weather.gov/safety/lightning"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-egg-hatch",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "How many days does it take a chicken egg to hatch?",
+    "answer": 21,
+    "unit": "days",
+    "decimals": 0,
+    "source": {
+      "publisher": "Britannica",
+      "title": "Chicken",
+      "url": "https://www.britannica.com/animal/chicken"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-dog-pregnancy",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "How many days is a dog pregnant?",
+    "answer": 63,
+    "unit": "days",
+    "decimals": 0,
+    "source": {
+      "publisher": "American Kennel Club",
+      "title": "Dog Breeding",
+      "url": "https://www.akc.org/expert-advice/dog-breeding/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-giraffe-pregnancy",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "How many months is a giraffe pregnant?",
+    "answer": 15,
+    "unit": "months",
+    "decimals": 0,
+    "source": {
+      "publisher": "San Diego Zoo",
+      "title": "Giraffe",
+      "url": "https://animals.sandiegozoo.org/animals/giraffe"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-giraffe-speed",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "How fast can a giraffe run, in miles per hour?",
+    "answer": 35,
+    "unit": "mph",
+    "decimals": 0,
+    "source": {
+      "publisher": "San Diego Zoo",
+      "title": "Giraffe",
+      "url": "https://animals.sandiegozoo.org/animals/giraffe"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-dog-teeth",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "How many teeth does an adult dog have?",
+    "answer": 42,
+    "unit": "teeth",
+    "decimals": 0,
+    "source": {
+      "publisher": "American Kennel Club",
+      "title": "Dog Health",
+      "url": "https://www.akc.org/expert-advice/health/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-greyhound-speed",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "How fast can a greyhound run, in miles per hour?",
+    "answer": 45,
+    "unit": "mph",
+    "decimals": 0,
+    "source": {
+      "publisher": "American Kennel Club",
+      "title": "Greyhound",
+      "url": "https://www.akc.org/dog-breeds/greyhound/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "an-tallest-tree",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "How tall is the world's tallest tree, a coast redwood, in metres?",
+    "answer": 116,
+    "unit": "m",
+    "decimals": 0,
+    "source": {
+      "publisher": "National Park Service",
+      "title": "Redwood National and State Parks",
+      "url": "https://www.nps.gov/redw/index.htm"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-hurricane-wind",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "What is the lowest wind speed of a hurricane, in miles per hour?",
+    "answer": 74,
+    "unit": "mph",
+    "decimals": 0,
+    "source": {
+      "publisher": "NOAA National Hurricane Center",
+      "title": "Saffir-Simpson Hurricane Wind Scale",
+      "url": "https://www.nhc.noaa.gov/aboutsshws.php"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-newborn-giraffe",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "challenging",
+    "prompt": "How tall is a newborn giraffe, in metres?",
+    "answer": 1.8,
+    "unit": "m",
+    "decimals": 1,
+    "source": {
+      "publisher": "San Diego Zoo",
+      "title": "Giraffe",
+      "url": "https://animals.sandiegozoo.org/animals/giraffe"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-snow-to-water",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "challenging",
+    "prompt": "On average, how many inches of fresh snow melt down to one inch of water?",
+    "answer": 10,
+    "unit": "inches",
+    "decimals": 0,
+    "source": {
+      "publisher": "NSIDC",
+      "title": "Science of Snow",
+      "url": "https://nsidc.org/learn/parts-cryosphere/snow/science-snow"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "an-earth-tilt",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "challenging",
+    "prompt": "By how many degrees is Earth's axis tilted?",
+    "answer": 23.4,
+    "unit": "°",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Earth Facts",
+      "url": "https://science.nasa.gov/earth/facts/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "an-emperor-penguin-height",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "challenging",
+    "prompt": "How tall is an adult emperor penguin, in centimetres?",
+    "answer": 114,
+    "unit": "cm",
+    "decimals": 0,
+    "source": {
+      "publisher": "National Geographic",
+      "title": "Emperor Penguin",
+      "url": "https://www.nationalgeographic.com/animals/birds/facts/emperor-penguin"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  }
+]

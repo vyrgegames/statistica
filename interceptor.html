@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="UTF-8"><title>Interceptor</title>
+<style>body{margin:0;background:#06041a;color:#c9c2ee;font:14px Inter,system-ui}canvas{display:block;width:100%;image-rendering:pixelated}p{padding:8px 16px;margin:0}</style></head>
+<body><p>After (v2, left) · Before (v1, right) — red and gold, close-up</p><canvas id="c"></canvas><script type="module">
+import { INTERCEPTOR_V1, DESIGNS, forge, RED, GOLD } from '/src/game/shipforge.ts';
+const c = document.getElementById('c'); c.width = 100; c.height = 52; const g = c.getContext('2d'); g.imageSmoothingEnabled = false;
+g.fillStyle = '#0b0824'; g.fillRect(0,0,100,52);
+const v2 = DESIGNS[0];
+g.drawImage(forge(v2, RED), 2, 2); g.drawImage(forge(INTERCEPTOR_V1, RED), 52, 2);
+g.drawImage(forge(v2, GOLD), 2, 28);
+</script></body></html>

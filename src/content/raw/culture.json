@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "cul-pyramid-giza-height",
+    "kind": "scale",
+    "category": "Architecture",
+    "difficulty": "accessible",
+    "prompt": "What was the original height of the Great Pyramid of Giza, when completed, in metres?",
+    "answer": 146.6,
+    "unit": "metres",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Pyramid of Khufu",
+      "url": "https://www.britannica.com/topic/Pyramid-of-Khufu"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-burj-khalifa-height",
+    "kind": "scale",
+    "category": "Architecture",
+    "difficulty": "accessible",
+    "prompt": "How tall is the Burj Khalifa in Dubai, to its architectural top, in metres?",
+    "answer": 828,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Burj Khalifa",
+      "url": "https://www.britannica.com/topic/Burj-Khalifa"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-statue-liberty-height",
+    "kind": "scale",
+    "category": "Architecture",
+    "difficulty": "accessible",
+    "prompt": "How tall is the Statue of Liberty from ground level (base of pedestal) to the tip of the torch, in metres?",
+    "answer": 93,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "US National Park Service",
+      "title": "Statue of Liberty National Monument",
+      "url": "https://www.nps.gov/stli/learn/historyculture/index.htm"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-taj-mahal-height",
+    "kind": "scale",
+    "category": "Architecture",
+    "difficulty": "accessible",
+    "prompt": "How tall is the Taj Mahal in Agra, from ground level to the top of its finial, in metres?",
+    "answer": 73,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Taj Mahal",
+      "url": "https://en.wikipedia.org/wiki/Taj_Mahal"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-cologne-cathedral-years",
+    "kind": "scale",
+    "category": "Architecture",
+    "difficulty": "moderate",
+    "prompt": "Cologne Cathedral was begun in 1248 and declared complete in 1880. How many years did construction span?",
+    "answer": 632,
+    "unit": "years",
+    "decimals": 0,
+    "source": {
+      "publisher": "UNESCO World Heritage Centre",
+      "title": "Cologne Cathedral",
+      "url": "https://whc.unesco.org/en/list/292"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-pantheon-dome-diameter",
+    "kind": "scale",
+    "category": "Architecture",
+    "difficulty": "moderate",
+    "prompt": "What is the interior diameter of the dome of the Pantheon in Rome, in metres?",
+    "answer": 43.3,
+    "unit": "metres",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Pantheon, Rome",
+      "url": "https://www.britannica.com/topic/Pantheon-building-Rome-Italy"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-machu-picchu-elevation",
+    "kind": "scale",
+    "category": "Architecture",
+    "difficulty": "moderate",
+    "prompt": "At roughly what elevation above sea level does the Inca site of Machu Picchu sit, in metres?",
+    "answer": 2430,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "UNESCO World Heritage Centre",
+      "title": "Historic Sanctuary of Machu Picchu",
+      "url": "https://whc.unesco.org/en/list/274"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-sydney-opera-house-years",
+    "kind": "scale",
+    "category": "Architecture",
+    "difficulty": "moderate",
+    "prompt": "Construction of the Sydney Opera House began in 1959 and it opened in 1973. How many years did the build take?",
+    "answer": 14,
+    "unit": "years",
+    "decimals": 0,
+    "source": {
+      "publisher": "UNESCO World Heritage Centre",
+      "title": "Sydney Opera House",
+      "url": "https://whc.unesco.org/en/list/166"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-forbidden-city-area",
+    "kind": "scale",
+    "category": "Architecture",
+    "difficulty": "challenging",
+    "prompt": "What is the total area of the Forbidden City palace complex in Beijing, in hectares?",
+    "answer": 72,
+    "unit": "hectares",
+    "decimals": 0,
+    "source": {
+      "publisher": "UNESCO World Heritage Centre",
+      "title": "Imperial Palaces of the Ming and Qing Dynasties in Beijing",
+      "url": "https://whc.unesco.org/en/list/439"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-pisa-tower-build-years",
+    "kind": "scale",
+    "category": "Architecture",
+    "difficulty": "challenging",
+    "prompt": "Construction of the Leaning Tower of Pisa began in 1173 and ended in 1372. How many years did it take, including long pauses?",
+    "answer": 199,
+    "unit": "years",
+    "decimals": 0,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Leaning Tower of Pisa",
+      "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-hall-of-mirrors-count",
+    "kind": "scale",
+    "category": "Architecture",
+    "difficulty": "challenging",
+    "prompt": "How many mirrors line the Hall of Mirrors at the Palace of Versailles?",
+    "answer": 357,
+    "unit": "mirrors",
+    "decimals": 0,
+    "source": {
+      "publisher": "Château de Versailles",
+      "title": "The Hall of Mirrors",
+      "url": "https://en.chateauversailles.fr/discover/estate/palace"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-borobudur-buddhas",
+    "kind": "scale",
+    "category": "Architecture",
+    "difficulty": "challenging",
+    "prompt": "How many Buddha statues are there at the Borobudur temple in Java, Indonesia?",
+    "answer": 504,
+    "unit": "statues",
+    "decimals": 0,
+    "source": {
+      "publisher": "UNESCO World Heritage Centre",
+      "title": "Borobudur Temple Compounds",
+      "url": "https://whc.unesco.org/en/list/592"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-queen-victoria-reign",
+    "kind": "scale",
+    "category": "History",
+    "difficulty": "accessible",
+    "prompt": "For how many years (to the nearest year) did Queen Victoria reign over the United Kingdom?",
+    "answer": 63,
+    "unit": "years",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Victoria, queen of United Kingdom",
+      "url": "https://www.britannica.com/biography/Victoria-queen-of-United-Kingdom"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-hundred-years-war-length",
+    "kind": "scale",
+    "category": "History",
+    "difficulty": "accessible",
+    "prompt": "The conflict between England and France known as the Hundred Years' War ran from 1337 to 1453. How many years did it actually last?",
+    "answer": 116,
+    "unit": "years",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Hundred Years' War",
+      "url": "https://www.britannica.com/event/Hundred-Years-War"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-louis-xiv-reign",
+    "kind": "scale",
+    "category": "History",
+    "difficulty": "moderate",
+    "prompt": "For how many years (to the nearest year) did Louis XIV reign as King of France, from 1643 to 1715?",
+    "answer": 72,
+    "unit": "years",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Louis XIV",
+      "url": "https://www.britannica.com/biography/Louis-XIV"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-ottoman-empire-duration",
+    "kind": "scale",
+    "category": "History",
+    "difficulty": "moderate",
+    "prompt": "Counting from about 1299 to its abolition of the sultanate in 1922, for roughly how many years did the Ottoman Empire last?",
+    "answer": 623,
+    "unit": "years",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Ottoman Empire",
+      "url": "https://www.britannica.com/place/Ottoman-Empire"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-pyramid-to-cleopatra-gap",
+    "kind": "scale",
+    "category": "History",
+    "difficulty": "moderate",
+    "prompt": "The Great Pyramid of Giza was completed around 2560 BCE. Cleopatra VII died in 30 BCE. About how many years separate them?",
+    "answer": 2530,
+    "unit": "years",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Cleopatra, queen of Egypt",
+      "url": "https://www.britannica.com/biography/Cleopatra-queen-of-Egypt"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-terracotta-army-soldiers",
+    "kind": "scale",
+    "category": "History",
+    "difficulty": "moderate",
+    "prompt": "Roughly how many terracotta soldiers are estimated to be buried near the tomb of China's first emperor, Qin Shi Huang?",
+    "answer": 8000,
+    "unit": "soldiers",
+    "decimals": 0,
+    "source": {
+      "publisher": "UNESCO World Heritage Centre",
+      "title": "Mausoleum of the First Qin Emperor",
+      "url": "https://whc.unesco.org/en/list/441"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-rosetta-stone-weight",
+    "kind": "scale",
+    "category": "History",
+    "difficulty": "moderate",
+    "prompt": "How much does the Rosetta Stone, held in the British Museum, weigh in kilograms?",
+    "answer": 760,
+    "unit": "kilograms",
+    "decimals": 0,
+    "source": {
+      "publisher": "The British Museum",
+      "title": "Rosetta Stone",
+      "url": "https://www.britishmuseum.org/collection/object/Y_EA24"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-bayeux-tapestry-length",
+    "kind": "scale",
+    "category": "History",
+    "difficulty": "moderate",
+    "prompt": "How long is the Bayeux Tapestry, in metres?",
+    "answer": 68.4,
+    "unit": "metres",
+    "decimals": 1,
+    "source": {
+      "publisher": "Bayeux Museum",
+      "title": "The Bayeux Tapestry",
+      "url": "https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-mona-lisa-height",
+    "kind": "scale",
+    "category": "Arts",
+    "difficulty": "accessible",
+    "prompt": "How tall is Leonardo da Vinci's Mona Lisa painting (without frame), in centimetres?",
+    "answer": 77,
+    "unit": "centimetres",
+    "decimals": 0,
+    "source": {
+      "publisher": "Musée du Louvre",
+      "title": "Mona Lisa",
+      "url": "https://collections.louvre.fr/en/ark:/53355/cl010062370"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-sistine-ceiling-years",
+    "kind": "scale",
+    "category": "Arts",
+    "difficulty": "accessible",
+    "prompt": "Michelangelo painted the Sistine Chapel ceiling between 1508 and 1512. About how many years did it take him?",
+    "answer": 4,
+    "unit": "years",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Sistine Chapel",
+      "url": "https://www.britannica.com/topic/Sistine-Chapel"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-michelangelo-david-height",
+    "kind": "scale",
+    "category": "Arts",
+    "difficulty": "moderate",
+    "prompt": "How tall is Michelangelo's marble statue of David in Florence (without the pedestal), in metres?",
+    "answer": 5.17,
+    "unit": "metres",
+    "decimals": 2,
+    "source": {
+      "publisher": "Galleria dell'Accademia di Firenze",
+      "title": "Michelangelo's David",
+      "url": "https://www.galleriaaccademiafirenze.it/en/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-tale-of-genji-chapters",
+    "kind": "scale",
+    "category": "Arts",
+    "difficulty": "moderate",
+    "prompt": "How many chapters does Murasaki Shikibu's early 11th-century Japanese novel The Tale of Genji have?",
+    "answer": 54,
+    "unit": "chapters",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "The Tale of Genji",
+      "url": "https://www.britannica.com/topic/The-Tale-of-Genji"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-guernica-width",
+    "kind": "scale",
+    "category": "Arts",
+    "difficulty": "challenging",
+    "prompt": "How wide is Picasso's painting Guernica, in metres?",
+    "answer": 7.76,
+    "unit": "metres",
+    "decimals": 2,
+    "source": {
+      "publisher": "Museo Reina Sofía",
+      "title": "Guernica",
+      "url": "https://www.museoreinasofia.es/en/collection/artwork/guernica"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-cage-aslsp-duration",
+    "kind": "scale",
+    "category": "Arts",
+    "difficulty": "challenging",
+    "prompt": "John Cage's organ piece ASLSP is being performed in Halberstadt, Germany, in a version scheduled to last from 2001 to 2640. How many years is that?",
+    "answer": 639,
+    "unit": "years",
+    "decimals": 0,
+    "source": {
+      "publisher": "John Cage Organ Foundation Halberstadt",
+      "title": "ORGAN²/ASLSP",
+      "url": "https://www.aslsp.org/en/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-divine-comedy-lines",
+    "kind": "scale",
+    "category": "Arts",
+    "difficulty": "challenging",
+    "prompt": "How many lines of verse are in Dante's Divine Comedy (Inferno, Purgatorio and Paradiso combined)?",
+    "answer": 14233,
+    "unit": "lines",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "The Divine Comedy",
+      "url": "https://www.britannica.com/topic/The-Divine-Comedy"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-war-and-peace-words",
+    "kind": "scale",
+    "category": "Arts",
+    "difficulty": "challenging",
+    "prompt": "Roughly how many words does Tolstoy's War and Peace contain in its original Russian text?",
+    "answer": 587000,
+    "unit": "words",
+    "decimals": 0,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "War and Peace",
+      "url": "https://en.wikipedia.org/wiki/War_and_Peace"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-hawaiian-alphabet-letters",
+    "kind": "scale",
+    "category": "Language",
+    "difficulty": "accessible",
+    "prompt": "How many letters are in the Hawaiian alphabet, counting the okina as a letter?",
+    "answer": 13,
+    "unit": "letters",
+    "decimals": 0,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Hawaiian alphabet",
+      "url": "https://en.wikipedia.org/wiki/Hawaiian_alphabet"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-eu-official-languages",
+    "kind": "scale",
+    "category": "Language",
+    "difficulty": "accessible",
+    "prompt": "How many official languages does the European Union have?",
+    "answer": 24,
+    "unit": "languages",
+    "decimals": 0,
+    "source": {
+      "publisher": "European Union",
+      "title": "EU languages",
+      "url": "https://european-union.europa.eu/principles-countries-history/languages_en"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-india-scheduled-languages",
+    "kind": "scale",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "How many languages are listed in the Eighth Schedule of India's Constitution?",
+    "answer": 22,
+    "unit": "languages",
+    "decimals": 0,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Eighth Schedule to the Constitution of India",
+      "url": "https://en.wikipedia.org/wiki/Eighth_Schedule_to_the_Constitution_of_India"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-png-languages",
+    "kind": "scale",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "According to Ethnologue, how many living languages are spoken in Papua New Guinea?",
+    "answer": 840,
+    "unit": "languages",
+    "decimals": 0,
+    "source": {
+      "publisher": "Ethnologue",
+      "title": "Papua New Guinea",
+      "url": "https://www.ethnologue.com/country/PG/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-jouyou-kanji-count",
+    "kind": "scale",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "How many characters are on Japan's official Jōyō kanji list (2010 revision) of kanji for general use?",
+    "answer": 2136,
+    "unit": "kanji",
+    "decimals": 0,
+    "source": {
+      "publisher": "Agency for Cultural Affairs, Japan",
+      "title": "Jōyō Kanji List",
+      "url": "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/kanji/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-spanish-native-speakers",
+    "kind": "scale",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "According to Ethnologue's 2024 edition, how many millions of people speak Spanish as a first language?",
+    "answer": 484,
+    "unit": "speakers (millions)",
+    "decimals": 0,
+    "source": {
+      "publisher": "Ethnologue",
+      "title": "What are the top 200 most spoken languages?",
+      "url": "https://www.ethnologue.com/insights/ethnologue200/"
+    },
+    "referenceYear": 2024,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-ethnologue-living-languages",
+    "kind": "scale",
+    "category": "Language",
+    "difficulty": "challenging",
+    "prompt": "According to Ethnologue's 2024 edition, how many living languages are there in the world?",
+    "answer": 7164,
+    "unit": "languages",
+    "decimals": 0,
+    "source": {
+      "publisher": "Ethnologue",
+      "title": "How many languages are there in the world?",
+      "url": "https://www.ethnologue.com/insights/how-many-languages/"
+    },
+    "referenceYear": 2024,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-english-speakers-share",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the world's population speaks English, as a first or second language (Ethnologue 2024)?",
+    "answer": 19,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Ethnologue",
+      "title": "What are the top 200 most spoken languages?",
+      "url": "https://www.ethnologue.com/insights/ethnologue200/"
+    },
+    "referenceYear": 2024,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-mandarin-native-share",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the world's population speaks Mandarin Chinese as a first language (Ethnologue 2024)?",
+    "answer": 12,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Ethnologue",
+      "title": "What are the top 200 most spoken languages?",
+      "url": "https://www.ethnologue.com/insights/ethnologue200/"
+    },
+    "referenceYear": 2024,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-global-adult-literacy",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the world's adults (aged 15 and over) can read and write, according to UNESCO (2022)?",
+    "answer": 87,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "UNESCO Institute for Statistics",
+      "title": "Literacy",
+      "url": "https://uis.unesco.org/en/topic/literacy"
+    },
+    "referenceYear": 2022,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-british-empire-land-share",
+    "kind": "stat",
+    "category": "History",
+    "difficulty": "accessible",
+    "prompt": "At its peak around 1920, what percentage of Earth's total land area did the British Empire cover?",
+    "answer": 24,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "British Empire",
+      "url": "https://en.wikipedia.org/wiki/British_Empire"
+    },
+    "referenceYear": 1920,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-nobel-literature-women",
+    "kind": "stat",
+    "category": "Arts",
+    "difficulty": "accessible",
+    "prompt": "Through 2024, what percentage of Nobel Prize in Literature laureates have been women?",
+    "answer": 15,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NobelPrize.org",
+      "title": "Nobel Prize awarded women",
+      "url": "https://www.nobelprize.org/prizes/lists/nobel-prize-awarded-women/"
+    },
+    "referenceYear": 2024,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-us-adults-read-book",
+    "kind": "stat",
+    "category": "Arts",
+    "difficulty": "accessible",
+    "prompt": "In a 2021 Pew survey, what percentage of US adults said they had read at least part of a book in the past 12 months?",
+    "answer": 75,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Pew Research Center",
+      "title": "Who doesn't read books in America?",
+      "url": "https://www.pewresearch.org/short-reads/2021/09/21/who-doesnt-read-books-in-america/"
+    },
+    "referenceYear": 2021,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-han-chinese-share",
+    "kind": "stat",
+    "category": "History",
+    "difficulty": "accessible",
+    "prompt": "In China's 2020 census, what percentage of the population was ethnically Han Chinese?",
+    "answer": 91,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "National Bureau of Statistics of China",
+      "title": "Seventh National Population Census",
+      "url": "http://www.stats.gov.cn/english/"
+    },
+    "referenceYear": 2020,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-streaming-share-music-revenue",
+    "kind": "stat",
+    "category": "Arts",
+    "difficulty": "accessible",
+    "prompt": "What percentage of global recorded music revenues came from streaming in 2024, according to IFPI?",
+    "answer": 69,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "IFPI",
+      "title": "Global Music Report",
+      "url": "https://www.ifpi.org/resources/"
+    },
+    "referenceYear": 2024,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-hindi-share-india",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "accessible",
+    "prompt": "In India's 2011 census, what percentage of people reported Hindi (broad grouping) as their mother tongue?",
+    "answer": 44,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Census of India",
+      "title": "Language Census 2011",
+      "url": "https://censusindia.gov.in/census.website/"
+    },
+    "referenceYear": 2011,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-us-non-english-home",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "accessible",
+    "prompt": "What percentage of people in the United States aged 5 and over speak a language other than English at home (2022)?",
+    "answer": 22,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "US Census Bureau",
+      "title": "Language Use in the United States",
+      "url": "https://www.census.gov/topics/population/language-use.html"
+    },
+    "referenceYear": 2022,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-websites-english-share",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "accessible",
+    "prompt": "What percentage of websites use English as their content language, according to W3Techs (2025)?",
+    "answer": 49,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "W3Techs",
+      "title": "Usage statistics of content languages for websites",
+      "url": "https://w3techs.com/technologies/overview/content_language"
+    },
+    "referenceYear": 2025,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-whc-cultural-share",
+    "kind": "stat",
+    "category": "Architecture",
+    "difficulty": "moderate",
+    "prompt": "Of UNESCO's 1,223 World Heritage Sites (2024), what percentage are classed as cultural, rather than natural or mixed?",
+    "answer": 78,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "UNESCO World Heritage Centre",
+      "title": "World Heritage List Statistics",
+      "url": "https://whc.unesco.org/en/list/stat"
+    },
+    "referenceYear": 2024,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-mongol-empire-land-share",
+    "kind": "stat",
+    "category": "History",
+    "difficulty": "moderate",
+    "prompt": "At its peak, about what percentage of Earth's total land area did the Mongol Empire cover?",
+    "answer": 16,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Mongol empire",
+      "url": "https://www.britannica.com/place/Mongol-empire"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-ming-great-wall-share",
+    "kind": "stat",
+    "category": "Architecture",
+    "difficulty": "moderate",
+    "prompt": "China's 2012 survey found the Great Wall's total length to be 21,196 km. What percentage of it was built in the Ming dynasty?",
+    "answer": 42,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Great Wall of China",
+      "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+    },
+    "referenceYear": 2012,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-first-folio-comedies",
+    "kind": "stat",
+    "category": "Arts",
+    "difficulty": "moderate",
+    "prompt": "Of the 36 plays in Shakespeare's First Folio (1623), what percentage are classed as comedies?",
+    "answer": 39,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Folger Shakespeare Library",
+      "title": "Shakespeare's Works",
+      "url": "https://www.folger.edu/explore/shakespeares-works/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-putonghua-share-china",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "What percentage of people in China could use Putonghua (Standard Mandarin) in a 2020 national survey?",
+    "answer": 81,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Ministry of Education of China",
+      "title": "National language survey",
+      "url": "http://www.moe.gov.cn/"
+    },
+    "referenceYear": 2020,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-finland-swedish-share",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Finland's population has Swedish registered as their mother tongue (2023)?",
+    "answer": 5,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Statistics Finland",
+      "title": "Population structure",
+      "url": "https://stat.fi/en/statistics/vaerak"
+    },
+    "referenceYear": 2023,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-wales-welsh-share",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "In the 2021 census, what percentage of people aged 3 and over in Wales said they could speak Welsh?",
+    "answer": 18,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Office for National Statistics",
+      "title": "Language, England and Wales: Census 2021",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/language"
+    },
+    "referenceYear": 2021,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-ireland-irish-speakers",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "In Ireland's 2022 census, what percentage of the population said they could speak Irish?",
+    "answer": 40,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Central Statistics Office, Ireland",
+      "title": "Census 2022",
+      "url": "https://www.cso.ie/en/census/census2022/"
+    },
+    "referenceYear": 2022,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-ussr-land-share",
+    "kind": "stat",
+    "category": "History",
+    "difficulty": "moderate",
+    "prompt": "At its largest, about what percentage of Earth's land area did the Soviet Union cover?",
+    "answer": 15,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Soviet Union",
+      "url": "https://www.britannica.com/place/Soviet-Union"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-indo-european-speakers",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the world's population speaks an Indo-European language as a first language?",
+    "answer": 46,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Indo-European languages",
+      "url": "https://www.britannica.com/topic/Indo-European-languages"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-peru-quechua-share",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "In Peru's 2017 census, what percentage of people aged 3 and over named Quechua as the language they first learned?",
+    "answer": 14,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "INEI Peru",
+      "title": "Censos Nacionales 2017",
+      "url": "https://www.inei.gob.pe/"
+    },
+    "referenceYear": 2017,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-mexico-indigenous-language",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "In Mexico's 2020 census, what percentage of people aged 3 and over spoke an Indigenous language?",
+    "answer": 6,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "INEGI",
+      "title": "Censo de Población y Vivienda 2020",
+      "url": "https://www.inegi.org.mx/"
+    },
+    "referenceYear": 2020,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-south-africa-zulu-home",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "In South Africa's 2022 census, what percentage of people said isiZulu was the language most spoken at home?",
+    "answer": 24,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Statistics South Africa",
+      "title": "Census 2022",
+      "url": "https://www.statssa.gov.za/"
+    },
+    "referenceYear": 2022,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-achaemenid-population-share",
+    "kind": "stat",
+    "category": "History",
+    "difficulty": "moderate",
+    "prompt": "At its peak around 480 BCE, about what percentage of the world's population lived in the Achaemenid Persian Empire (a common historians' estimate)?",
+    "answer": 44,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Achaemenid Empire",
+      "url": "https://en.wikipedia.org/wiki/Achaemenid_Empire"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-bengali-share-india",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "In India's 2011 census, what percentage of people reported Bengali as their mother tongue?",
+    "answer": 8,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Census of India",
+      "title": "Language Census 2011",
+      "url": "https://censusindia.gov.in/census.website/"
+    },
+    "referenceYear": 2011,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-swiss-german-share",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Switzerland's resident population named German as a main language in 2022?",
+    "answer": 62,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Swiss Federal Statistical Office",
+      "title": "Languages",
+      "url": "https://www.bfs.admin.ch/bfs/en/home/statistics/population/languages-religions/languages.html"
+    },
+    "referenceYear": 2022,
+    "confidence": "high"
+  },
+  {
+    "id": "cul-endangered-languages-share",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "challenging",
+    "prompt": "According to Ethnologue (2024), what percentage of the world's living languages are endangered?",
+    "answer": 44,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Ethnologue",
+      "title": "How many languages are endangered?",
+      "url": "https://www.ethnologue.com/insights/how-many-languages-endangered/"
+    },
+    "referenceYear": 2024,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-africa-languages-share",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "challenging",
+    "prompt": "According to Ethnologue (2024), what percentage of the world's living languages are spoken in Africa?",
+    "answer": 30,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Ethnologue",
+      "title": "How many languages are there in the world?",
+      "url": "https://www.ethnologue.com/insights/how-many-languages/"
+    },
+    "referenceYear": 2024,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-niger-congo-languages-share",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the world's living languages belong to the Niger-Congo family, the largest family by number of languages?",
+    "answer": 22,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Ethnologue",
+      "title": "Largest language families",
+      "url": "https://www.ethnologue.com/insights/largest-language-families/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-italy-whs-share",
+    "kind": "stat",
+    "category": "Architecture",
+    "difficulty": "challenging",
+    "prompt": "Of UNESCO's 1,223 World Heritage Sites (2024), what percentage are in Italy, the country with the most?",
+    "answer": 5,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "UNESCO World Heritage Centre",
+      "title": "Italy",
+      "url": "https://whc.unesco.org/en/statesparties/it"
+    },
+    "referenceYear": 2024,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-africa-whs-share",
+    "kind": "stat",
+    "category": "Architecture",
+    "difficulty": "challenging",
+    "prompt": "Of UNESCO's 1,223 World Heritage Sites (2024), what percentage are in Africa?",
+    "answer": 8,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "UNESCO World Heritage Centre",
+      "title": "World Heritage List Statistics",
+      "url": "https://whc.unesco.org/en/list/stat"
+    },
+    "referenceYear": 2024,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-pompeii-excavated-share",
+    "kind": "stat",
+    "category": "Architecture",
+    "difficulty": "challenging",
+    "prompt": "The ancient city of Pompeii covers about 66 hectares. What percentage of it has been excavated?",
+    "answer": 67,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Parco Archeologico di Pompei",
+      "title": "Pompeii",
+      "url": "https://pompeiisites.org/en/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-louvre-on-display-share",
+    "kind": "stat",
+    "category": "Arts",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the Louvre's collection of roughly 480,000 works is on public display?",
+    "answer": 7,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Musée du Louvre",
+      "title": "The Louvre in figures",
+      "url": "https://www.louvre.fr/en/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "cul-letter-e-frequency",
+    "kind": "stat",
+    "category": "Language",
+    "difficulty": "challenging",
+    "prompt": "In typical English text, what percentage of letters is the letter 'e'?",
+    "answer": 12.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Letter frequency",
+      "url": "https://en.wikipedia.org/wiki/Letter_frequency"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  }
+]

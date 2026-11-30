@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Infinity concepts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    body { margin: 0; background: #06041a; color: #f2f5ff; font-family: Inter, system-ui, sans-serif; }
+    header { padding: 22px 24px 6px; }
+    h1 { font: 700 22px 'Pixelify Sans'; letter-spacing: .08em; margin: 0 0 4px; color: #c4f4ff; }
+    header p { margin: 0; color: #9aa3cf; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; padding: 16px 24px 32px; }
+    figure { margin: 0; background: #0e0a28; border: 2px solid rgba(196,244,255,.12); }
+    canvas { display: block; width: 100%; aspect-ratio: 16 / 10; }
+    figcaption { padding: 12px 14px 14px; }
+    figcaption b { font: 700 16px 'Pixelify Sans'; letter-spacing: .1em; color: #ffd27a; }
+    figcaption span { display: block; font-size: 13px; color: #c9c2ee; margin-top: 4px; line-height: 1.45; }
+  </style>
+</head>
+<body>
+  <header><h1>INFINITY · CONCEPTS</h1><p>Four directions for "beyond the known universe". All animated, drawn over the real Infinity background. Pick a letter.</p></header>
+  <div class="grid">
+    <figure><canvas id="A"></canvas><figcaption><b>A · THE EDGE</b><span>You've flown out of the universe. Its outer wall curves away beneath you: a glowing shell packed with tiny galaxies, with nothing but strange light beyond it.</span></figcaption></figure>
+    <figure><canvas id="B"></canvas><figcaption><b>B · THE MULTIVERSE</b><span>Iridescent bubble-universes drift past, each holding its own little spinning galaxy. Ours is just one of many.</span></figcaption></figure>
+    <figure><canvas id="C"></canvas><figcaption><b>C · THE RIFT</b><span>A tear in reality: a jagged split in space with blinding prismatic light pouring through, and shards of the universe floating around it.</span></figcaption></figure>
+    <figure><canvas id="D"></canvas><figcaption><b>D · THE TESSERACT</b><span>A slowly rotating 4D hypercube of prismatic light: geometry that can't exist inside our universe, folding through itself.</span></figcaption></figure>
+  </div>
+  <script type="module" src="/src/concepts.ts"></script>
+</body>
+</html>

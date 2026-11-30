@@ -1,0 +1,852 @@
+[
+  {
+    "id": "ag-blackjack-ten-cards",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a standard 52-card deck are worth 10 points in blackjack?",
+    "answer": 30.8,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Blackjack",
+      "url": "https://www.britannica.com/topic/blackjack-card-game"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-deal-pair",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "If you are dealt two cards from a shuffled 52-card deck, what percentage of the time do they make a pair?",
+    "answer": 5.9,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Probability theory",
+      "url": "https://www.britannica.com/science/probability"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-red-face-cards",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a standard 52-card deck are red face cards?",
+    "answer": 11.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Playing card",
+      "url": "https://www.britannica.com/topic/playing-card"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-two-cards-same-suit",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "If you draw two cards from a shuffled 52-card deck, what percentage of the time are they the same suit?",
+    "answer": 23.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Probability theory",
+      "url": "https://www.britannica.com/science/probability"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-no-six-three-rolls",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "If you roll one die three times, what percentage of the time do you get no sixes at all?",
+    "answer": 57.9,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Dice",
+      "url": "https://www.britannica.com/topic/dice"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-six-in-four-rolls",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "If you roll one die four times, what percentage of the time do you get at least one six?",
+    "answer": 51.8,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Dice",
+      "url": "https://www.britannica.com/topic/dice"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-dice-doubles",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "When you roll two fair six-sided dice, what percentage of the time do they show the same number?",
+    "answer": 16.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Dice",
+      "url": "https://www.britannica.com/topic/dice"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-dice-two-or-twelve",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "When you roll two fair six-sided dice, what percentage of the time do they total 2 or 12?",
+    "answer": 5.6,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Dice",
+      "url": "https://www.britannica.com/topic/dice"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-dice-eight-plus",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "When you roll two fair six-sided dice, what percentage of the time do they total 8 or more?",
+    "answer": 41.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Dice",
+      "url": "https://www.britannica.com/topic/dice"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-monopoly-properties",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the 40 squares on a Monopoly board are properties you can buy, including railroads and utilities?",
+    "answer": 70,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Hasbro",
+      "title": "Monopoly game rules",
+      "url": "https://www.hasbro.com/common/instruct/monins.pdf"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-monopoly-corners",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the 40 squares on a Monopoly board are corner squares?",
+    "answer": 10,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Hasbro",
+      "title": "Monopoly game rules",
+      "url": "https://www.hasbro.com/common/instruct/monins.pdf"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-monopoly-chance-chest",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the 40 squares on a Monopoly board are Chance or Community Chest squares?",
+    "answer": 15,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Hasbro",
+      "title": "Monopoly game rules",
+      "url": "https://www.hasbro.com/common/instruct/monins.pdf"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-scrabble-one-point",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the 100 tiles in an English Scrabble set are worth just 1 point?",
+    "answer": 68,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Hasbro",
+      "title": "Scrabble official rules",
+      "url": "https://scrabble.hasbro.com/en-us/rules"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-soccer-goalkeeper",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the 11 players a soccer team has on the pitch is the goalkeeper?",
+    "answer": 9.1,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "IFAB",
+      "title": "Laws of the Game: The Field of Play",
+      "url": "https://www.theifab.com/laws/latest/the-field-of-play/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-chess-knights",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the 32 pieces at the start of a chess game are knights?",
+    "answer": 12.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Chess",
+      "url": "https://www.britannica.com/topic/chess"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-keypad-digit-keys",
+    "kind": "stat",
+    "category": "Entertainment",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the keys on a standard 12-key phone keypad are number digits?",
+    "answer": 83.3,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Telephone",
+      "url": "https://www.britannica.com/technology/telephone"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-ten-k-of-marathon",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "challenging",
+    "prompt": "A 10K race is what percentage of the length of a marathon?",
+    "answer": 23.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Marathon",
+      "url": "https://www.britannica.com/sports/marathon-race"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-heart-or-face",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a standard 52-card deck are either a heart or a face card?",
+    "answer": 42.3,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Playing card",
+      "url": "https://www.britannica.com/topic/playing-card"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-domino-doubles",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the tiles in a standard double-six domino set are doubles?",
+    "answer": 25,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Dominoes",
+      "url": "https://www.britannica.com/topic/dominoes"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-top-card-ace",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the time is the top card of a well-shuffled 52-card deck an ace?",
+    "answer": 7.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Playing card",
+      "url": "https://www.britannica.com/topic/playing-card"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-two-heads-three-flips",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "If you flip a fair coin three times, what percentage of the time do you get exactly two heads?",
+    "answer": 37.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Probability theory",
+      "url": "https://www.britannica.com/science/probability"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-ace-in-five-cards",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "If you are dealt five cards from a shuffled 52-card deck, what percentage of the time do you get at least one ace?",
+    "answer": 34.1,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Probability theory",
+      "url": "https://www.britannica.com/science/probability"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-monopoly-rail-util",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the properties in Monopoly are railroads or utilities?",
+    "answer": 21.4,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Hasbro",
+      "title": "Monopoly game rules",
+      "url": "https://www.hasbro.com/common/instruct/monins.pdf"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-chess-pawns-share",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "What percentage of one player's 16 starting chess pieces are pawns?",
+    "answer": 50,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Chess",
+      "url": "https://www.britannica.com/topic/chess"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-pool-stripes",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the 15 object balls in a pool set are stripes?",
+    "answer": 46.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "World Pool-Billiard Association",
+      "title": "Pool rules",
+      "url": "https://wpapool.com/rules/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-widescreen-wider",
+    "kind": "stat",
+    "category": "Entertainment",
+    "difficulty": "moderate",
+    "prompt": "How many percent wider than it is tall is a 16:9 widescreen TV?",
+    "answer": 77.8,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "High-definition television",
+      "url": "https://www.britannica.com/technology/high-definition-television"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-qwerty-middle-row",
+    "kind": "stat",
+    "category": "Entertainment",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the 26 letters on a QWERTY keyboard are in the middle row?",
+    "answer": 34.6,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "QWERTY",
+      "url": "https://www.britannica.com/technology/QWERTY"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-two-red-cards",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "If you draw two cards from a shuffled 52-card deck, what percentage of the time are both red?",
+    "answer": 24.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Probability theory",
+      "url": "https://www.britannica.com/science/probability"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-three-dice-different",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "When you roll three fair six-sided dice, what percentage of the time do all three show different numbers?",
+    "answer": 55.6,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Dice",
+      "url": "https://www.britannica.com/topic/dice"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-roulette-red",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the pockets on an American roulette wheel are red?",
+    "answer": 47.4,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Roulette",
+      "url": "https://www.britannica.com/topic/roulette-gambling"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-two-face-cards",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "If you draw two cards from a shuffled 52-card deck, what percentage of the time are both face cards?",
+    "answer": 5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Probability theory",
+      "url": "https://www.britannica.com/science/probability"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-best-of-seven",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the games in a best-of-seven playoff series must a team win to take the series?",
+    "answer": 57.1,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "National Basketball Association",
+      "url": "https://www.britannica.com/topic/National-Basketball-Association"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-pool-length",
+    "kind": "scale",
+    "category": "Sports",
+    "difficulty": "accessible",
+    "prompt": "How long is an Olympic swimming pool, in metres?",
+    "answer": 50,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Swimming",
+      "url": "https://www.britannica.com/sports/swimming-sport"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-shot-clock",
+    "kind": "scale",
+    "category": "Sports",
+    "difficulty": "accessible",
+    "prompt": "How many seconds is the NBA shot clock?",
+    "answer": 24,
+    "unit": "seconds",
+    "decimals": 0,
+    "source": {
+      "publisher": "NBA",
+      "title": "Official NBA Rulebook",
+      "url": "https://official.nba.com/rulebook/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-rubiks-stickers",
+    "kind": "scale",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "How many coloured stickers are on a standard 3x3 Rubik's Cube?",
+    "answer": 54,
+    "unit": "stickers",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Rubik's Cube",
+      "url": "https://www.britannica.com/topic/Rubiks-Cube"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-monopoly-start-cash",
+    "kind": "scale",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "How many dollars does each player start with in a standard Monopoly game?",
+    "answer": 1500,
+    "unit": "dollars",
+    "decimals": 0,
+    "source": {
+      "publisher": "Hasbro",
+      "title": "Monopoly game rules",
+      "url": "https://www.hasbro.com/common/instruct/monins.pdf"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-domino-set-size",
+    "kind": "scale",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "How many tiles are in a standard double-six domino set?",
+    "answer": 28,
+    "unit": "tiles",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Dominoes",
+      "url": "https://www.britannica.com/topic/dominoes"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-titanic-oscars",
+    "kind": "scale",
+    "category": "Entertainment",
+    "difficulty": "accessible",
+    "prompt": "How many Academy Awards did the film Titanic win?",
+    "answer": 11,
+    "unit": "Oscars",
+    "decimals": 0,
+    "source": {
+      "publisher": "Academy of Motion Picture Arts and Sciences",
+      "title": "The 70th Academy Awards (1998)",
+      "url": "https://www.oscars.org/oscars/ceremonies/1998"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-darts-max",
+    "kind": "scale",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "What is the highest score possible with three darts in one turn?",
+    "answer": 180,
+    "unit": "points",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Darts",
+      "url": "https://www.britannica.com/sports/darts"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-cd-minutes",
+    "kind": "scale",
+    "category": "Entertainment",
+    "difficulty": "challenging",
+    "prompt": "How many minutes of music could the original standard audio CD hold?",
+    "answer": 74,
+    "unit": "minutes",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Compact disc",
+      "url": "https://www.britannica.com/technology/compact-disc"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "ag-tennis-court-length",
+    "kind": "scale",
+    "category": "Sports",
+    "difficulty": "challenging",
+    "prompt": "How long is a tennis court, in feet?",
+    "answer": 78,
+    "unit": "feet",
+    "decimals": 0,
+    "source": {
+      "publisher": "International Tennis Federation",
+      "title": "Rules of Tennis",
+      "url": "https://www.itftennis.com/en/about-us/organisation/rules-and-regulations/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-half-marathon-km",
+    "kind": "scale",
+    "category": "Sports",
+    "difficulty": "challenging",
+    "prompt": "How long is a half marathon, in kilometres?",
+    "answer": 21.1,
+    "unit": "kilometres",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Marathon",
+      "url": "https://www.britannica.com/sports/marathon-race"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-nba-court-length",
+    "kind": "scale",
+    "category": "Sports",
+    "difficulty": "moderate",
+    "prompt": "How long is an NBA basketball court, in feet?",
+    "answer": 94,
+    "unit": "feet",
+    "decimals": 0,
+    "source": {
+      "publisher": "NBA",
+      "title": "Official NBA Rulebook",
+      "url": "https://official.nba.com/rulebook/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-penalty-spot",
+    "kind": "scale",
+    "category": "Sports",
+    "difficulty": "moderate",
+    "prompt": "How far is the penalty spot from the goal line on a soccer pitch, in metres?",
+    "answer": 11,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "IFAB",
+      "title": "Laws of the Game: The Field of Play",
+      "url": "https://www.theifab.com/laws/latest/the-field-of-play/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-laps-5000m",
+    "kind": "scale",
+    "category": "Sports",
+    "difficulty": "moderate",
+    "prompt": "How many laps of a standard 400-metre running track make up a 5,000-metre race?",
+    "answer": 12.5,
+    "unit": "laps",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Track and field",
+      "url": "https://www.britannica.com/sports/track-and-field"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-chess-first-moves",
+    "kind": "scale",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "How many different legal moves does White have on the very first turn of a chess game?",
+    "answer": 20,
+    "unit": "moves",
+    "decimals": 0,
+    "source": {
+      "publisher": "FIDE",
+      "title": "Laws of Chess",
+      "url": "https://handbook.fide.com/chapter/E012023"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-endgame-runtime",
+    "kind": "scale",
+    "category": "Entertainment",
+    "difficulty": "moderate",
+    "prompt": "How long is the film Avengers: Endgame, in minutes?",
+    "answer": 181,
+    "unit": "minutes",
+    "decimals": 0,
+    "source": {
+      "publisher": "IMDb",
+      "title": "Avengers: Endgame",
+      "url": "https://www.imdb.com/title/tt4154796/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "ag-4k-pixel-multiple",
+    "kind": "scale",
+    "category": "Entertainment",
+    "difficulty": "moderate",
+    "prompt": "How many times more pixels does a 4K screen have than a 1080p screen?",
+    "answer": 4,
+    "unit": "times",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "High-definition television",
+      "url": "https://www.britannica.com/technology/high-definition-television"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-semitones-octave",
+    "kind": "scale",
+    "category": "Entertainment",
+    "difficulty": "moderate",
+    "prompt": "How many different notes, counting black and white keys, are in one octave on a piano?",
+    "answer": 12,
+    "unit": "notes",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Semitone",
+      "url": "https://www.britannica.com/art/semitone"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "ag-bowling-perfect",
+    "kind": "scale",
+    "category": "Sports",
+    "difficulty": "moderate",
+    "prompt": "What is a perfect score in a game of ten-pin bowling?",
+    "answer": 300,
+    "unit": "points",
+    "decimals": 0,
+    "source": {
+      "publisher": "United States Bowling Congress",
+      "title": "Bowling rules",
+      "url": "https://www.bowl.com/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  }
+]

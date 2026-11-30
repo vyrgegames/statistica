@@ -1,0 +1,1192 @@
+[
+ {
+  "id": "nat-blue-whale-length",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What is the maximum length of a blue whale, in metres?",
+  "answer": 30,
+  "unit": "m",
+  "decimals": 0,
+  "source": {
+   "publisher": "NOAA Fisheries",
+   "title": "Blue Whale",
+   "url": "https://www.fisheries.noaa.gov/species/blue-whale"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-elephant-male-weight",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What is the typical weight of an adult male African bush elephant, in kilograms?",
+  "answer": 6000,
+  "unit": "kg",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "African elephant",
+   "url": "https://www.britannica.com/animal/African-elephant"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-cheetah-speed",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What is the top running speed of a cheetah, in km/h?",
+  "answer": 100,
+  "unit": "km/h",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Cheetah",
+   "url": "https://www.britannica.com/animal/cheetah-mammal"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-peregrine-dive",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "How fast can a peregrine falcon fly in its hunting dive (stoop), in km/h, at the fastest recorded speed?",
+  "answer": 390,
+  "unit": "km/h",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Peregrine falcon",
+   "url": "https://www.britannica.com/animal/peregrine-falcon"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-bowhead-lifespan",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What is the maximum lifespan of a bowhead whale, in years, as estimated by scientists?",
+  "answer": 200,
+  "unit": "years",
+  "decimals": 0,
+  "source": {
+   "publisher": "NOAA Fisheries",
+   "title": "Bowhead Whale",
+   "url": "https://www.fisheries.noaa.gov/species/bowhead-whale"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-giraffe-height",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What is the maximum height of an adult male giraffe, in metres?",
+  "answer": 5.5,
+  "unit": "m",
+  "decimals": 1,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Giraffe",
+   "url": "https://www.britannica.com/animal/giraffe"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-challenger-deep",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "How deep is Challenger Deep, the deepest known point in the ocean, in metres?",
+  "answer": 10935,
+  "unit": "m",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Challenger Deep",
+   "url": "https://www.britannica.com/place/Challenger-Deep"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-gbr-length",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "How long is the Great Barrier Reef, in kilometres?",
+  "answer": 2300,
+  "unit": "km",
+  "decimals": 0,
+  "source": {
+   "publisher": "Great Barrier Reef Marine Park Authority",
+   "title": "Reef facts",
+   "url": "https://www.gbrmpa.gov.au/the-reef/reef-facts"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-human-genome-size",
+  "kind": "scale",
+  "category": "Biology",
+  "difficulty": "challenging",
+  "prompt": "How many billion base pairs are in the human haploid genome (one copy of each chromosome)?",
+  "answer": 3.1,
+  "unit": "billion",
+  "decimals": 1,
+  "source": {
+   "publisher": "National Human Genome Research Institute",
+   "title": "Human Genome Project FAQ",
+   "url": "https://www.genome.gov/human-genome-project/Completion-FAQ"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-bee-hummingbird-mass",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What is the typical weight of an adult bee hummingbird, the smallest bird in the world, in grams?",
+  "answer": 2,
+  "unit": "g",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Bee hummingbird",
+   "url": "https://www.britannica.com/animal/bee-hummingbird"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-honeybee-wingbeats",
+  "kind": "scale",
+  "category": "Biology",
+  "difficulty": "challenging",
+  "prompt": "How many times per second does a honeybee beat its wings in flight?",
+  "answer": 230,
+  "unit": "beats per second",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Honeybee",
+   "url": "https://www.britannica.com/animal/honeybee"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-hyperion-height",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "How tall is Hyperion, the tallest known living tree (a coast redwood), in metres?",
+  "answer": 116,
+  "unit": "m",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Redwood",
+   "url": "https://www.britannica.com/plant/redwood"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-bristlecone-age",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "The oldest known individual bristlecone pine, Methuselah, is about how many years old?",
+  "answer": 4850,
+  "unit": "years",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Forest Service",
+   "title": "Ancient Bristlecone Pine Forest",
+   "url": "https://www.fs.usda.gov/visit/destination/ancient-bristlecone-pine-forest"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-elephant-gestation",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "How long is the pregnancy of an African elephant, in months?",
+  "answer": 22,
+  "unit": "months",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "African elephant",
+   "url": "https://www.britannica.com/animal/African-elephant"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-ostrich-speed",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What is the top running speed of an ostrich, in km/h?",
+  "answer": 70,
+  "unit": "km/h",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Ostrich",
+   "url": "https://www.britannica.com/animal/ostrich"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-angel-falls",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "How tall is Angel Falls in Venezuela, the world's highest uninterrupted waterfall, in metres?",
+  "answer": 979,
+  "unit": "m",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Angel Falls",
+   "url": "https://www.britannica.com/place/Angel-Falls"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-bird-species-count",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "About how many species of birds are recognised worldwide, as of 2024?",
+  "answer": 11000,
+  "unit": "species",
+  "decimals": 0,
+  "source": {
+   "publisher": "International Ornithological Congress",
+   "title": "IOC World Bird List",
+   "url": "https://www.worldbirdnames.org/"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-emperor-penguin-dive",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "What is the maximum recorded dive depth of an emperor penguin, in metres?",
+  "answer": 565,
+  "unit": "m",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Emperor penguin",
+   "url": "https://www.britannica.com/animal/emperor-penguin"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-cuvier-dive",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "What is the deepest recorded dive of any mammal, by a Cuvier's beaked whale, in metres?",
+  "answer": 2992,
+  "unit": "m",
+  "decimals": 0,
+  "source": {
+   "publisher": "NOAA Fisheries",
+   "title": "Cuvier's Beaked Whale",
+   "url": "https://www.fisheries.noaa.gov/species/cuviers-beaked-whale"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-whale-shark-length",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What is the typical maximum length of a whale shark, the largest fish, in metres?",
+  "answer": 12,
+  "unit": "m",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Whale shark",
+   "url": "https://www.britannica.com/animal/whale-shark"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-ocean-avg-depth",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "What is the average depth of the world's oceans, in metres?",
+  "answer": 3688,
+  "unit": "m",
+  "decimals": 0,
+  "source": {
+   "publisher": "NOAA National Ocean Service",
+   "title": "How deep is the ocean?",
+   "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-arctic-tern-migration",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "How far does an Arctic tern typically fly on its annual round-trip migration, in kilometres?",
+  "answer": 70000,
+  "unit": "km",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Arctic tern",
+   "url": "https://www.britannica.com/animal/Arctic-tern"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-monarch-migration",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "How far do eastern North American monarch butterflies migrate to their Mexican wintering grounds, in kilometres, at the typical maximum?",
+  "answer": 4000,
+  "unit": "km",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Forest Service",
+   "title": "Monarch Butterfly Migration",
+   "url": "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/migration/index.shtml"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-lion-male-weight",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What is the average weight of an adult male lion, in kilograms?",
+  "answer": 190,
+  "unit": "kg",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Lion",
+   "url": "https://www.britannica.com/animal/lion"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-heartbeats-per-day",
+  "kind": "scale",
+  "category": "Biology",
+  "difficulty": "accessible",
+  "prompt": "About how many times does an average adult human heart beat in one day?",
+  "answer": 100000,
+  "unit": "beats",
+  "decimals": 0,
+  "source": {
+   "publisher": "National Heart, Lung, and Blood Institute",
+   "title": "Heart health",
+   "url": "https://www.nhlbi.nih.gov/health/heart"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-trees-on-earth",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "Roughly how many trillion trees are there on Earth, according to a 2015 global estimate?",
+  "answer": 3,
+  "unit": "trillion",
+  "decimals": 1,
+  "source": {
+   "publisher": "Nature",
+   "title": "Mapping tree density at a global scale",
+   "url": "https://www.nature.com/articles/nature14967"
+  },
+  "referenceYear": 2015,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-bamboo-growth",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What is the fastest recorded growth of a bamboo plant in 24 hours, in centimetres?",
+  "answer": 91,
+  "unit": "cm",
+  "decimals": 0,
+  "source": {
+   "publisher": "Guinness World Records",
+   "title": "Fastest growing plant",
+   "url": "https://www.guinnessworldrecords.com/world-records/fastest-growing-plant"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-koala-sleep",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "How many hours per day does a koala typically sleep?",
+  "answer": 20,
+  "unit": "hours",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Koala",
+   "url": "https://www.britannica.com/animal/koala"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-pando-stems",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "Roughly how many genetically identical stems make up Pando, the quaking aspen clonal colony in Utah?",
+  "answer": 47000,
+  "unit": "stems",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Forest Service",
+   "title": "Pando Aspen Clone",
+   "url": "https://www.fs.usda.gov/detail/fishlake/home/?cid=stelprdb5393128"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-panda-newborn",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What is the typical birth weight of a giant panda cub, in grams?",
+  "answer": 100,
+  "unit": "g",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Giant panda",
+   "url": "https://www.britannica.com/animal/giant-panda"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-gbr-reef-count",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "How many individual reefs make up the Great Barrier Reef?",
+  "answer": 2900,
+  "unit": "reefs",
+  "decimals": 0,
+  "source": {
+   "publisher": "Great Barrier Reef Marine Park Authority",
+   "title": "Reef facts",
+   "url": "https://www.gbrmpa.gov.au/the-reef/reef-facts"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-brain-neurons",
+  "kind": "scale",
+  "category": "Biology",
+  "difficulty": "moderate",
+  "prompt": "About how many billion neurons are in the adult human brain?",
+  "answer": 86,
+  "unit": "billion",
+  "decimals": 0,
+  "source": {
+   "publisher": "Azevedo et al., Journal of Comparative Neurology",
+   "title": "Equal numbers of neuronal and nonneuronal cells make up the human brain",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19226510/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-baikal-depth",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What is the maximum depth of Lake Baikal, the world's deepest lake, in metres?",
+  "answer": 1642,
+  "unit": "m",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Lake Baikal",
+   "url": "https://www.britannica.com/place/Lake-Baikal"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-komodo-length",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What is the maximum length of a Komodo dragon, in metres?",
+  "answer": 3,
+  "unit": "m",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Komodo dragon",
+   "url": "https://www.britannica.com/animal/Komodo-dragon"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-capybara-weight",
+  "kind": "scale",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What is the typical weight of an adult capybara, the largest living rodent, in kilograms?",
+  "answer": 50,
+  "unit": "kg",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Capybara",
+   "url": "https://www.britannica.com/animal/capybara"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-ocean-share",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What percentage of Earth's surface is covered by ocean?",
+  "answer": 71,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NOAA National Ocean Service",
+   "title": "How much of the ocean have we explored?",
+   "url": "https://oceanservice.noaa.gov/facts/exploration.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-freshwater-share",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of Earth's water is fresh water?",
+  "answer": 2.5,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "USGS",
+   "title": "How much water is there on Earth?",
+   "url": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-glacier-freshwater",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of Earth's fresh water is locked in glaciers and ice caps?",
+  "answer": 69,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USGS",
+   "title": "How much water is there on Earth?",
+   "url": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-ocean-oxygen",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the oxygen in Earth's atmosphere is produced by the ocean? (The commonly cited figure is 'at least half'; give that figure.)",
+  "answer": 50,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NOAA National Ocean Service",
+   "title": "How much oxygen comes from the ocean?",
+   "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-forest-cover",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What percentage of Earth's land area is covered by forest?",
+  "answer": 31,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "FAO",
+   "title": "Global Forest Resources Assessment 2020",
+   "url": "https://www.fao.org/forest-resources-assessment/2020/en/"
+  },
+  "referenceYear": 2020,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-seabed-mapped",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the global seabed had been mapped at high resolution by the end of 2024?",
+  "answer": 26,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Seabed 2030",
+   "title": "Seabed 2030 progress",
+   "url": "https://seabed2030.org/"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-watermelon-water",
+  "kind": "stat",
+  "category": "Biology",
+  "difficulty": "accessible",
+  "prompt": "What percentage of a raw watermelon's weight is water?",
+  "answer": 91,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA FoodData Central",
+   "title": "Watermelon, raw",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-atmosphere-oxygen",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What percentage of Earth's atmosphere (by volume) is oxygen?",
+  "answer": 21,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Atmosphere",
+   "url": "https://www.britannica.com/science/atmosphere"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-atmosphere-nitrogen",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "What percentage of Earth's atmosphere (by volume) is nitrogen?",
+  "answer": 78,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Atmosphere",
+   "url": "https://www.britannica.com/science/atmosphere"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-brain-body-weight",
+  "kind": "stat",
+  "category": "Biology",
+  "difficulty": "accessible",
+  "prompt": "The adult human brain makes up about what percentage of total body weight?",
+  "answer": 2,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "National Institute of Neurological Disorders and Stroke",
+   "title": "Brain Basics",
+   "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-brain-oxygen-use",
+  "kind": "stat",
+  "category": "Biology",
+  "difficulty": "moderate",
+  "prompt": "About what percentage of the body's oxygen does the resting human brain use?",
+  "answer": 20,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "National Institute of Neurological Disorders and Stroke",
+   "title": "Brain Basics",
+   "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-reef-species-share",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "accessible",
+  "prompt": "Coral reefs cover less than 1% of the ocean floor. About what percentage of all marine species depend on them?",
+  "answer": 25,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NOAA National Ocean Service",
+   "title": "Coral reef facts",
+   "url": "https://oceanservice.noaa.gov/facts/coralfacts.html"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-bat-share-mammals",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of all mammal species are bats?",
+  "answer": 20,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Bat Conservation International",
+   "title": "About bats",
+   "url": "https://www.batcon.org/about-bats/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-rodent-share-mammals",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of all mammal species are rodents?",
+  "answer": 40,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Rodent",
+   "url": "https://www.britannica.com/animal/rodent"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-animal-pollinated",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the world's flowering plant species are pollinated by animals?",
+  "answer": 88,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Ollerton et al., Oikos",
+   "title": "How many flowering plants are pollinated by animals?",
+   "url": "https://doi.org/10.1111/j.1600-0706.2010.18644.x"
+  },
+  "referenceYear": 2011,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-crops-pollinators",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the world's leading food crop types benefit from animal pollination?",
+  "answer": 75,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "FAO",
+   "title": "Pollination",
+   "url": "https://www.fao.org/pollination/en/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-iucn-threatened",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "What percentage of species assessed on the IUCN Red List (as of 2024) are threatened with extinction?",
+  "answer": 28,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "IUCN",
+   "title": "Red List summary statistics",
+   "url": "https://www.iucnredlist.org/resources/summary-statistics"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-amphibians-threatened",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of assessed amphibian species are threatened with extinction, according to the IUCN Red List?",
+  "answer": 41,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "IUCN",
+   "title": "Red List summary statistics",
+   "url": "https://www.iucnredlist.org/resources/summary-statistics"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-amazon-brazil",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the Amazon rainforest lies within Brazil?",
+  "answer": 60,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "WWF",
+   "title": "Amazon",
+   "url": "https://www.worldwildlife.org/places/amazon"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-apple-water",
+  "kind": "stat",
+  "category": "Biology",
+  "difficulty": "accessible",
+  "prompt": "What percentage of a raw apple with skin is water?",
+  "answer": 86,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA FoodData Central",
+   "title": "Apples, raw, with skin",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-banana-water",
+  "kind": "stat",
+  "category": "Biology",
+  "difficulty": "accessible",
+  "prompt": "What percentage of a raw banana's weight is water?",
+  "answer": 75,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA FoodData Central",
+   "title": "Bananas, raw",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-plant-biomass",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the total biomass (carbon mass) of all living things on Earth is plants?",
+  "answer": 82,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Bar-On, Phillips and Milo, PNAS",
+   "title": "The biomass distribution on Earth",
+   "url": "https://doi.org/10.1073/pnas.1711842115"
+  },
+  "referenceYear": 2018,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-bacteria-biomass",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the total biomass (carbon mass) of all living things on Earth is bacteria?",
+  "answer": 13,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Bar-On, Phillips and Milo, PNAS",
+   "title": "The biomass distribution on Earth",
+   "url": "https://doi.org/10.1073/pnas.1711842115"
+  },
+  "referenceYear": 2018,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-livestock-mammal-biomass",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the total mass of all mammals on Earth is livestock (such as cattle and pigs)?",
+  "answer": 60,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Bar-On, Phillips and Milo, PNAS",
+   "title": "The biomass distribution on Earth",
+   "url": "https://doi.org/10.1073/pnas.1711842115"
+  },
+  "referenceYear": 2018,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-poultry-bird-biomass",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the total mass of all birds on Earth is domestic poultry such as chickens?",
+  "answer": 70,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Bar-On, Phillips and Milo, PNAS",
+   "title": "The biomass distribution on Earth",
+   "url": "https://doi.org/10.1073/pnas.1711842115"
+  },
+  "referenceYear": 2018,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-genome-coding",
+  "kind": "stat",
+  "category": "Biology",
+  "difficulty": "challenging",
+  "prompt": "About what percentage of the human genome codes for proteins?",
+  "answer": 1,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "National Human Genome Research Institute",
+   "title": "Human genome facts",
+   "url": "https://www.genome.gov/human-genome-project/Completion-FAQ"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-coral-bleaching",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the world's coral reef area experienced bleaching-level heat stress during the global bleaching event of 2023 to 2025?",
+  "answer": 84,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NOAA Coral Reef Watch",
+   "title": "Fourth global coral bleaching event",
+   "url": "https://coralreefwatch.noaa.gov/"
+  },
+  "referenceYear": 2025,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-land-protected",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of Earth's land area was within protected areas as of 2024?",
+  "answer": 18,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Protected Planet (UNEP-WCMC and IUCN)",
+   "title": "Protected Planet report",
+   "url": "https://www.protectedplanet.net/en"
+  },
+  "referenceYear": 2024,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-fish-overfished",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the world's assessed marine fish stocks were overfished in 2021?",
+  "answer": 38,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "FAO",
+   "title": "State of World Fisheries and Aquaculture 2024",
+   "url": "https://www.fao.org/publications/home/fao-flagship-publications/the-state-of-world-fisheries-and-aquaculture"
+  },
+  "referenceYear": 2021,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-body-oxygen",
+  "kind": "stat",
+  "category": "Biology",
+  "difficulty": "moderate",
+  "prompt": "Oxygen is the most abundant element in the human body. What percentage of an adult's body mass is oxygen?",
+  "answer": 65,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Jefferson Lab",
+   "title": "It's Elemental: Oxygen",
+   "url": "https://education.jlab.org/itselemental/ele008.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-marine-undescribed",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "challenging",
+  "prompt": "What percentage of marine species were estimated in 2011 to be still undescribed by science?",
+  "answer": 91,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Mora et al., PLoS Biology",
+   "title": "How many species are there on Earth and in the ocean?",
+   "url": "https://doi.org/10.1371/journal.pbio.1001127"
+  },
+  "referenceYear": 2011,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-baikal-freshwater",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "Lake Baikal holds about what percentage of the world's unfrozen surface fresh water?",
+  "answer": 20,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "UNESCO World Heritage Centre",
+   "title": "Lake Baikal",
+   "url": "https://whc.unesco.org/en/list/754"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "nat-solitary-bees",
+  "kind": "stat",
+  "category": "Nature",
+  "difficulty": "moderate",
+  "prompt": "What percentage of bee species are solitary rather than living in colonies?",
+  "answer": 90,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Smithsonian Institution",
+   "title": "Bees",
+   "url": "https://www.si.edu/spotlight/bees"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-skeleton-weight",
+  "kind": "stat",
+  "category": "Biology",
+  "difficulty": "moderate",
+  "prompt": "About what percentage of an adult human's body weight is the skeleton?",
+  "answer": 15,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Human skeleton",
+   "url": "https://www.britannica.com/science/human-skeleton"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "nat-muscle-weight",
+  "kind": "stat",
+  "category": "Biology",
+  "difficulty": "moderate",
+  "prompt": "About what percentage of an adult human's body weight is skeletal muscle?",
+  "answer": 40,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Human muscle system",
+   "url": "https://www.britannica.com/science/human-muscle-system"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ }
+]

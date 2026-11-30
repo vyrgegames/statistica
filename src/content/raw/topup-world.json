@@ -1,0 +1,852 @@
+[
+  {
+    "id": "tw-land-antarctica",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of Earth's land area is Antarctica?",
+    "answer": 9.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Antarctica",
+      "url": "https://www.britannica.com/place/Antarctica"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-land-asia",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of Earth's land area is Asia?",
+    "answer": 30,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Asia",
+      "url": "https://www.britannica.com/place/Asia"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-land-australia",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Earth's land area is the continent of Australia?",
+    "answer": 5.2,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Australia (continent)",
+      "url": "https://www.britannica.com/place/Australia-continent"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-land-russia",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Earth's land area is Russia?",
+    "answer": 11.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Russia",
+      "url": "https://www.britannica.com/place/Russia"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-land-samerica",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Earth's land area is South America?",
+    "answer": 12,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "South America",
+      "url": "https://www.britannica.com/place/South-America"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-land-canada",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Earth's land area is Canada?",
+    "answer": 6.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Canada",
+      "url": "https://www.britannica.com/place/Canada"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-indian-ocean",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of Earth's surface is covered by the Indian Ocean?",
+    "answer": 13.8,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "NOAA",
+      "title": "How many oceans are there?",
+      "url": "https://oceanservice.noaa.gov/facts/howmanyoceans.html"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-moon-visible",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the Moon's surface can be seen from Earth over time?",
+    "answer": 59,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Moon",
+      "url": "https://www.britannica.com/place/Moon"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-earth-mantle",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Earth's volume is the mantle?",
+    "answer": 84,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Mantle",
+      "url": "https://www.britannica.com/science/mantle-geology"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-body-skin",
+    "kind": "stat",
+    "category": "Human Body",
+    "difficulty": "moderate",
+    "prompt": "What percentage of your body weight is skin?",
+    "answer": 16,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Skin",
+      "url": "https://www.britannica.com/science/skin"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-bones-hands-feet",
+    "kind": "stat",
+    "category": "Human Body",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the bones in an adult human body are in the hands and feet?",
+    "answer": 51.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Human skeleton",
+      "url": "https://www.britannica.com/science/human-skeleton"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-body-carbon",
+    "kind": "stat",
+    "category": "Human Body",
+    "difficulty": "challenging",
+    "prompt": "What percentage of an adult's body mass is carbon?",
+    "answer": 18.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Jefferson Lab",
+      "title": "It's Elemental: Carbon",
+      "url": "https://education.jlab.org/itselemental/ele006.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-cells-red-blood",
+    "kind": "stat",
+    "category": "Human Body",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the cells in your body are red blood cells?",
+    "answer": 84,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "PLOS Biology",
+      "title": "Revised estimates for the number of human and bacteria cells in the body",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-exhaled-oxygen",
+    "kind": "stat",
+    "category": "Human Body",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the air you breathe out is oxygen?",
+    "answer": 16,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Respiration",
+      "url": "https://www.britannica.com/science/respiration-biology"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-blood-plasma",
+    "kind": "stat",
+    "category": "Human Body",
+    "difficulty": "moderate",
+    "prompt": "What percentage of your blood is plasma, the liquid part?",
+    "answer": 55,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Blood",
+      "url": "https://www.britannica.com/science/blood-biochemistry"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-brain-neurons",
+    "kind": "stat",
+    "category": "Human Body",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the cells in the human brain are neurons?",
+    "answer": 50,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "PubMed (J Comp Neurol)",
+      "title": "Equal numbers of neuronal and nonneuronal cells make up the human brain",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19226510/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-ocean-oxygen",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the oxygen we breathe is produced by the ocean?",
+    "answer": 50,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NOAA",
+      "title": "How much oxygen comes from the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-rainforest-land",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Earth's land surface is covered by rainforest?",
+    "answer": 6,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "National Geographic",
+      "title": "Rainforest",
+      "url": "https://education.nationalgeographic.org/resource/rainforest/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-ring-quakes",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the world's earthquakes happen along the Ring of Fire?",
+    "answer": 90,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NOAA",
+      "title": "What is the Ring of Fire?",
+      "url": "https://oceanservice.noaa.gov/facts/ringoffire.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-ring-volcanoes",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the world's volcanoes are on the Ring of Fire?",
+    "answer": 75,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NOAA",
+      "title": "What is the Ring of Fire?",
+      "url": "https://oceanservice.noaa.gov/facts/ringoffire.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-sahara-africa",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Africa is covered by the Sahara?",
+    "answer": 30,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Sahara",
+      "url": "https://www.britannica.com/place/Sahara"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-saturn-planet-mass",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "Saturn makes up what percentage of the combined mass of all the planets?",
+    "answer": 21.3,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-pluto-vs-moon",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "Pluto's diameter is what percentage of the Moon's diameter?",
+    "answer": 68.4,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Pluto Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-mars-mass",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "Mars's mass is what percentage of Earth's mass?",
+    "answer": 10.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Mars Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-venus-mass",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "Venus's mass is what percentage of Earth's mass?",
+    "answer": 81.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Venus Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-mercury-mass",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "Mercury's mass is what percentage of Earth's mass?",
+    "answer": 5.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Mercury Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-earth-albedo",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the sunlight that hits Earth is reflected straight back into space?",
+    "answer": 30,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Earth Observatory: Energy Balance",
+      "url": "https://earthobservatory.nasa.gov/features/EnergyBalance"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-moon-maria",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the Moon's surface is covered by the dark lunar seas, or maria?",
+    "answer": 16,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Lunar mare",
+      "url": "https://www.britannica.com/science/lunar-mare"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-moon-reflect",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the sunlight that hits the Moon does its surface reflect?",
+    "answer": 12,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-jupiter-hydrogen",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Jupiter's atmosphere is hydrogen?",
+    "answer": 90,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Jupiter Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-earth-iron",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Earth's total mass is iron?",
+    "answer": 32,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Earth",
+      "url": "https://www.britannica.com/place/Earth"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-crust-silicon",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Earth's crust, by mass, is silicon?",
+    "answer": 28,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Earth's crust",
+      "url": "https://www.britannica.com/science/crust-geology"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-troposphere-air",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the mass of Earth's atmosphere is in the lowest layer, the troposphere?",
+    "answer": 75,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NOAA",
+      "title": "Layers of the Atmosphere",
+      "url": "https://www.noaa.gov/jetstream/atmosphere"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-water-expands",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "moderate",
+    "prompt": "By what percentage does water expand in volume when it freezes into ice?",
+    "answer": 9,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "USGS",
+      "title": "Water Density",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/water-density"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-iceland-glaciers",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Iceland is covered by glaciers?",
+    "answer": 11,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Iceland",
+      "url": "https://www.britannica.com/place/Iceland"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-japan-mountains",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of Japan's land is mountainous?",
+    "answer": 73,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Japan",
+      "url": "https://www.britannica.com/place/Japan"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-dead-sea-salt",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the Dead Sea's water is dissolved salt?",
+    "answer": 34,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Dead Sea",
+      "url": "https://www.britannica.com/place/Dead-Sea"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-earth-clouds",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "What percentage of Earth's surface is covered by clouds at any moment?",
+    "answer": 67,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Cloudy Earth",
+      "url": "https://earthobservatory.nasa.gov/images/85843/cloudy-earth"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-beetle-share",
+    "kind": "stat",
+    "category": "Biology",
+    "difficulty": "accessible",
+    "prompt": "What percentage of all known animal species are beetles?",
+    "answer": 25,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Beetle",
+      "url": "https://www.britannica.com/animal/beetle"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-core-radius",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "challenging",
+    "prompt": "Earth's core has a radius that is what percentage of the planet's whole radius?",
+    "answer": 54.6,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Earth",
+      "url": "https://www.britannica.com/place/Earth"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-denali-height",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "How high is Denali, the tallest mountain in North America, in metres?",
+    "answer": 6190,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Mount McKinley (Denali)",
+      "url": "https://www.britannica.com/place/Mount-McKinley"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-moon-cycle",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "accessible",
+    "prompt": "How many days pass from one full Moon to the next?",
+    "answer": 29.5,
+    "unit": "days",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Moon Phases",
+      "url": "https://science.nasa.gov/moon/moon-phases/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-adult-bones",
+    "kind": "scale",
+    "category": "Human Body",
+    "difficulty": "accessible",
+    "prompt": "How many bones are in an adult human body?",
+    "answer": 206,
+    "unit": "bones",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Human skeleton",
+      "url": "https://www.britannica.com/science/human-skeleton"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-adult-teeth",
+    "kind": "scale",
+    "category": "Human Body",
+    "difficulty": "accessible",
+    "prompt": "How many teeth does a full set of adult human teeth have, wisdom teeth included?",
+    "answer": 32,
+    "unit": "teeth",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Tooth",
+      "url": "https://www.britannica.com/science/tooth-anatomy"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-olympus-mons",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "How tall is Olympus Mons, the giant volcano on Mars, in kilometres?",
+    "answer": 21.9,
+    "unit": "km",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Olympus Mons",
+      "url": "https://www.britannica.com/place/Olympus-Mons"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-earth-sun-dist",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "What is the average distance from Earth to the Sun, in millions of kilometres?",
+    "answer": 149.6,
+    "unit": "million km",
+    "decimals": 1,
+    "source": {
+      "publisher": "NASA",
+      "title": "Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-human-chromosomes",
+    "kind": "scale",
+    "category": "Biology",
+    "difficulty": "accessible",
+    "prompt": "How many chromosomes are in a typical human cell?",
+    "answer": 46,
+    "unit": "chromosomes",
+    "decimals": 0,
+    "source": {
+      "publisher": "NIH NHGRI",
+      "title": "Chromosome",
+      "url": "https://www.genome.gov/genetics-glossary/Chromosome"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-grand-canyon-length",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "How long is the Grand Canyon, in kilometres?",
+    "answer": 446,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Grand Canyon",
+      "url": "https://www.britannica.com/place/Grand-Canyon"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tw-moon-diameter",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "What is the Moon's diameter, in kilometres?",
+    "answer": 3474,
+    "unit": "km",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Moon Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tw-africa-countries",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "How many countries are there in Africa?",
+    "answer": 54,
+    "unit": "countries",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Africa",
+      "url": "https://www.britannica.com/place/Africa"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  }
+]

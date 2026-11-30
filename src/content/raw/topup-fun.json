@@ -1,0 +1,852 @@
+[
+  {
+    "id": "tf-chess-start-occupied",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the squares on a chessboard are occupied at the start of a game?",
+    "answer": 50,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "FIDE",
+      "title": "Laws of Chess",
+      "url": "https://handbook.fide.com/chapter/E012023"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-piano-black-keys",
+    "kind": "stat",
+    "category": "Music",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a standard piano's keys are black?",
+    "answer": 40.9,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Piano",
+      "url": "https://www.britannica.com/art/piano"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-deck-face-cards",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a standard 52-card deck are face cards (jacks, queens and kings)?",
+    "answer": 23.1,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Playing card",
+      "url": "https://www.britannica.com/topic/playing-card"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-deck-spade-or-ace",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a standard 52-card deck are either a spade or an ace?",
+    "answer": 30.8,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Playing card",
+      "url": "https://www.britannica.com/topic/playing-card"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-chess-edge-squares",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the squares on a chessboard lie on the outer edge of the board?",
+    "answer": 43.8,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "FIDE",
+      "title": "Laws of Chess",
+      "url": "https://handbook.fide.com/chapter/E012023"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-dice-sum-seven",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "When you roll two fair six-sided dice, what percentage of the time do they add up to 7?",
+    "answer": 16.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Dice",
+      "url": "https://www.britannica.com/topic/dice"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-dice-sum-eight-plus",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "When you roll two fair six-sided dice, what percentage of the time do they add up to 8 or more?",
+    "answer": 41.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Dice",
+      "url": "https://www.britannica.com/topic/dice"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-dice-at-least-one-six",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "When you roll two fair six-sided dice, what percentage of the time does at least one show a six?",
+    "answer": 30.6,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Dice",
+      "url": "https://www.britannica.com/topic/dice"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-rubik-corner-cubes",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the 26 outer small cubes of a standard 3x3 Rubik's Cube are corner pieces?",
+    "answer": 30.8,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Rubik's Cube",
+      "url": "https://www.britannica.com/topic/Rubiks-Cube"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-rubik-corner-stickers",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the 54 coloured stickers on a standard Rubik's Cube sit on corner pieces?",
+    "answer": 44.4,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Rubik's Cube",
+      "url": "https://www.britannica.com/topic/Rubiks-Cube"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-alphabet-vowels",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the 26 letters of the English alphabet are the vowels A, E, I, O and U?",
+    "answer": 19.2,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Alphabet",
+      "url": "https://www.britannica.com/topic/alphabet-writing"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-scrabble-vowel-tiles",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the 100 tiles in an English Scrabble set are vowels (A, E, I, O, U)?",
+    "answer": 42,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Scrabble",
+      "url": "https://www.britannica.com/topic/Scrabble"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tf-monopoly-property-squares",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the 40 squares on a standard Monopoly board are properties you can buy (streets, railroads and utilities)?",
+    "answer": 70,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Monopoly",
+      "url": "https://www.britannica.com/topic/Monopoly-game"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-soccer-ball-pentagons",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the panels on a classic 32-panel soccer ball are pentagons?",
+    "answer": 37.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Truncated icosahedron",
+      "url": "https://en.wikipedia.org/wiki/Truncated_icosahedron"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-dominoes-doubles",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the tiles in a standard double-six domino set are doubles?",
+    "answer": 25,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Dominoes",
+      "url": "https://www.britannica.com/topic/dominoes"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-bingo-free-space",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the squares on a standard 5x5 bingo card is the free space?",
+    "answer": 4,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Bingo",
+      "url": "https://www.britannica.com/topic/bingo-game"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tf-holdem-pocket-pairs",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "What percentage of two-card Texas hold'em starting hands are a pair?",
+    "answer": 5.9,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Texas hold 'em starting hands",
+      "url": "https://en.wikipedia.org/wiki/Texas_hold_%27em_starting_hands"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-holdem-suited",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "What percentage of two-card Texas hold'em starting hands are two cards of the same suit?",
+    "answer": 23.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Texas hold 'em starting hands",
+      "url": "https://en.wikipedia.org/wiki/Texas_hold_%27em_starting_hands"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-birthday-23",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "challenging",
+    "prompt": "In a room of 23 people, what is the percentage chance that at least two share a birthday?",
+    "answer": 50.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Birthday problem",
+      "url": "https://en.wikipedia.org/wiki/Birthday_problem"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-monty-hall-switch",
+    "kind": "stat",
+    "category": "Entertainment",
+    "difficulty": "moderate",
+    "prompt": "On the game show puzzle known as the Monty Hall problem, what percentage of the time does switching doors win the car?",
+    "answer": 66.7,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Monty Hall problem",
+      "url": "https://en.wikipedia.org/wiki/Monty_Hall_problem"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-piano-c-keys",
+    "kind": "stat",
+    "category": "Music",
+    "difficulty": "challenging",
+    "prompt": "What percentage of a standard 88-key piano's keys are the note C?",
+    "answer": 9.1,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Piano",
+      "url": "https://www.britannica.com/art/piano"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-major-scale-half-steps",
+    "kind": "stat",
+    "category": "Music",
+    "difficulty": "challenging",
+    "prompt": "In a major scale, what percentage of the steps between neighbouring notes (including the one back up to the starting note) are half steps?",
+    "answer": 28.6,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Scale (music)",
+      "url": "https://www.britannica.com/art/scale-music"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tf-qwerty-top-row",
+    "kind": "stat",
+    "category": "Technology",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the 26 letters of the alphabet sit on the top letter row of a QWERTY keyboard?",
+    "answer": 38.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "QWERTY keyboard",
+      "url": "https://www.britannica.com/technology/QWERTY"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-roman-numeral-letters",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the 26 letters of the alphabet are used as Roman numerals?",
+    "answer": 26.9,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Roman numeral",
+      "url": "https://www.britannica.com/topic/Roman-numeral"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-us-flag-red-stripes",
+    "kind": "stat",
+    "category": "Everyday Life",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the stripes on the US flag are red?",
+    "answer": 53.8,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Stars and Stripes",
+      "url": "https://www.britannica.com/topic/Stars-and-Stripes"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-sudoku-17-clues",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "The fewest clues a valid Sudoku puzzle can have is 17. What percentage of the grid's 81 cells is that?",
+    "answer": 21,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Mathematics of Sudoku",
+      "url": "https://en.wikipedia.org/wiki/Mathematics_of_Sudoku"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-minesweeper-expert",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "On the expert board in Minesweeper (30 by 16 squares, 99 mines), what percentage of the squares hide a mine?",
+    "answer": 20.6,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Minesweeper (video game)",
+      "url": "https://en.wikipedia.org/wiki/Minesweeper_(video_game)"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-battleship-fleet",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the squares on the classic 10x10 Battleship grid are covered by your fleet of five ships?",
+    "answer": 17,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Hasbro",
+      "title": "Battleship game instructions",
+      "url": "https://www.hasbro.com/common/instruct/battleship.pdf"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tf-checkers-dark-squares",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the dark squares on a checkers board are occupied by pieces at the start of a game?",
+    "answer": 75,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Checkers",
+      "url": "https://www.britannica.com/topic/checkers"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-deck-number-cards",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a standard 52-card deck are number cards from 2 to 10?",
+    "answer": 69.2,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Playing card",
+      "url": "https://www.britannica.com/topic/playing-card"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-chess-rook-reach",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "A rook alone on an empty chessboard attacks what percentage of the other 63 squares?",
+    "answer": 22.2,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "FIDE",
+      "title": "Laws of Chess",
+      "url": "https://handbook.fide.com/chapter/E012023"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-chess-queen-d4",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "A queen alone on d4 of an empty chessboard attacks what percentage of the other 63 squares?",
+    "answer": 42.9,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "FIDE",
+      "title": "Laws of Chess",
+      "url": "https://handbook.fide.com/chapter/E012023"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-uno-wild-cards",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the 108 cards in a standard Uno deck are Wild or Wild Draw Four cards?",
+    "answer": 7.4,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Uno (card game)",
+      "url": "https://en.wikipedia.org/wiki/Uno_(card_game)"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-clue-room-cards",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the 21 cards in the board game Clue (Cluedo) are room cards?",
+    "answer": 42.9,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Cluedo",
+      "url": "https://en.wikipedia.org/wiki/Cluedo"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tf-roulette-green",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "challenging",
+    "prompt": "What percentage of the pockets on an American roulette wheel are green?",
+    "answer": 5.3,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Roulette",
+      "url": "https://www.britannica.com/topic/roulette"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-hex-letter-digits",
+    "kind": "stat",
+    "category": "Technology",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the 16 digits in hexadecimal are letters rather than numbers?",
+    "answer": 37.5,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Hexadecimal",
+      "url": "https://en.wikipedia.org/wiki/Hexadecimal"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-1080p-vs-4k",
+    "kind": "stat",
+    "category": "Technology",
+    "difficulty": "moderate",
+    "prompt": "A 1080p screen has what percentage of the pixels of a 4K UHD screen?",
+    "answer": 25,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "4K resolution",
+      "url": "https://en.wikipedia.org/wiki/4K_resolution"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-lp-vs-single-speed",
+    "kind": "stat",
+    "category": "Music",
+    "difficulty": "moderate",
+    "prompt": "A 33 1/3 rpm LP spins at what percentage of the speed of a 45 rpm single?",
+    "answer": 74.1,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Phonograph",
+      "url": "https://www.britannica.com/technology/phonograph"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-tennis-singles-width",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "accessible",
+    "prompt": "A tennis singles court is what percentage as wide as a doubles court?",
+    "answer": 75,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "International Tennis Federation",
+      "title": "Rules of Tennis",
+      "url": "https://www.itftennis.com/en/about-us/governance/rules/rules-of-tennis/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-scrabble-e-tiles",
+    "kind": "stat",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "What percentage of the tiles in an English Scrabble set are the letter E?",
+    "answer": 12,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Scrabble",
+      "url": "https://www.britannica.com/topic/Scrabble"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tf-piano-key-count",
+    "kind": "scale",
+    "category": "Music",
+    "difficulty": "accessible",
+    "prompt": "How many keys does a standard full-size piano have?",
+    "answer": 88,
+    "unit": "keys",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Piano",
+      "url": "https://www.britannica.com/art/piano"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-die-total-pips",
+    "kind": "scale",
+    "category": "Gaming",
+    "difficulty": "accessible",
+    "prompt": "How many dots are on a standard six-sided die in total, across all its faces?",
+    "answer": 21,
+    "unit": "dots",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Dice",
+      "url": "https://www.britannica.com/topic/dice"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-film-frame-rate",
+    "kind": "scale",
+    "category": "Entertainment",
+    "difficulty": "accessible",
+    "prompt": "How many frames per second is the traditional standard for cinema film?",
+    "answer": 24,
+    "unit": "frames per second",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Motion picture",
+      "url": "https://www.britannica.com/technology/motion-picture"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-scrabble-board-squares",
+    "kind": "scale",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "How many squares are on a standard Scrabble board?",
+    "answer": 225,
+    "unit": "squares",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Scrabble",
+      "url": "https://www.britannica.com/topic/Scrabble"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-godfather-runtime",
+    "kind": "scale",
+    "category": "Entertainment",
+    "difficulty": "moderate",
+    "prompt": "How long is the theatrical cut of The Godfather (1972), in minutes?",
+    "answer": 175,
+    "unit": "minutes",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "The Godfather",
+      "url": "https://www.britannica.com/topic/The-Godfather-film"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "tf-smb-levels",
+    "kind": "scale",
+    "category": "Gaming",
+    "difficulty": "moderate",
+    "prompt": "How many levels are in the original Super Mario Bros. for the NES?",
+    "answer": 32,
+    "unit": "levels",
+    "decimals": 0,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "Super Mario Bros.",
+      "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros."
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-uhd-width",
+    "kind": "scale",
+    "category": "Technology",
+    "difficulty": "moderate",
+    "prompt": "How many pixels wide is a 4K UHD screen?",
+    "answer": 3840,
+    "unit": "pixels",
+    "decimals": 0,
+    "source": {
+      "publisher": "Wikipedia",
+      "title": "4K resolution",
+      "url": "https://en.wikipedia.org/wiki/4K_resolution"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-wright-first-flight",
+    "kind": "scale",
+    "category": "Everyday Life",
+    "difficulty": "moderate",
+    "prompt": "How many seconds did the Wright brothers' first powered flight in 1903 last?",
+    "answer": 12,
+    "unit": "seconds",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Wright brothers",
+      "url": "https://www.britannica.com/biography/Wright-brothers"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-standard-gauge",
+    "kind": "scale",
+    "category": "Technology",
+    "difficulty": "challenging",
+    "prompt": "What is the width of standard-gauge railway track, in millimetres?",
+    "answer": 1435,
+    "unit": "millimetres",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Standard gauge",
+      "url": "https://www.britannica.com/technology/standard-gauge"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "tf-concert-harp-strings",
+    "kind": "scale",
+    "category": "Music",
+    "difficulty": "challenging",
+    "prompt": "How many strings does a concert grand harp have?",
+    "answer": 47,
+    "unit": "strings",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Harp",
+      "url": "https://www.britannica.com/art/harp"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  }
+]

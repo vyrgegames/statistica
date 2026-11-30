@@ -1,0 +1,852 @@
+[
+ {
+  "id": "ab-air-oxygen",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the air we breathe is oxygen?",
+  "answer": 21,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Atmosphere",
+   "url": "https://www.britannica.com/science/atmosphere"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-air-nitrogen",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the air we breathe is nitrogen?",
+  "answer": 78,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Atmosphere",
+   "url": "https://www.britannica.com/science/atmosphere"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-exhale-co2",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the air we breathe out is carbon dioxide?",
+  "answer": 4,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Respiration",
+   "url": "https://www.britannica.com/science/respiration-biology"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-exhale-oxygen",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the air we breathe out is oxygen?",
+  "answer": 16,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Respiration",
+   "url": "https://www.britannica.com/science/respiration-biology"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-oxygen-absorbed",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the oxygen in each breath do our lungs absorb?",
+  "answer": 25,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Respiration",
+   "url": "https://www.britannica.com/science/respiration-biology"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-blood-plasma",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of blood, by volume, is the pale yellow liquid called plasma?",
+  "answer": 55,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Blood",
+   "url": "https://www.britannica.com/science/blood-biochemistry"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-plasma-water",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of blood plasma is water?",
+  "answer": 92,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Blood plasma",
+   "url": "https://www.britannica.com/science/blood-plasma"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-left-handed",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "What percentage of people are left-handed?",
+  "answer": 10,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Handedness",
+   "url": "https://www.britannica.com/science/handedness"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-life-asleep",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "What percentage of a typical person's life is spent asleep?",
+  "answer": 33,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Cleveland Clinic",
+   "title": "Sleep: stages, REM and NREM",
+   "url": "https://my.clevelandclinic.org/health/body/12148-sleep-basics"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-sleep-rem",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of an adult's night is spent in dreaming (REM) sleep?",
+  "answer": 25,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Cleveland Clinic",
+   "title": "Sleep: stages, REM and NREM",
+   "url": "https://my.clevelandclinic.org/health/body/12148-sleep-basics"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-sleep-deep",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of an adult's night is spent in deep sleep?",
+  "answer": 25,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Cleveland Clinic",
+   "title": "Sleep: stages, REM and NREM",
+   "url": "https://my.clevelandclinic.org/health/body/12148-sleep-basics"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-sleep-light",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of an adult's night is spent in light sleep?",
+  "answer": 50,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Cleveland Clinic",
+   "title": "Sleep: stages, REM and NREM",
+   "url": "https://my.clevelandclinic.org/health/body/12148-sleep-basics"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-water-from-food",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the water we take in each day comes from food rather than drinks?",
+  "answer": 20,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Mayo Clinic",
+   "title": "Water: How much should you drink every day?",
+   "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-bmr-share",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the calories you burn each day go just to keeping your body running at rest?",
+  "answer": 65,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Cleveland Clinic",
+   "title": "Basal metabolic rate (BMR)",
+   "url": "https://my.clevelandclinic.org/health/body/basal-metabolic-rate-bmr"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-digestion-calories",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the calories you eat are burned just digesting the food?",
+  "answer": 10,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Cleveland Clinic",
+   "title": "Basal metabolic rate (BMR)",
+   "url": "https://my.clevelandclinic.org/health/body/basal-metabolic-rate-bmr"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-sugar-limit",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What is the most the NHS says added sugar should make up of an adult's daily calories, in percent?",
+  "answer": 5,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NHS",
+   "title": "How does sugar in our diet affect our health?",
+   "url": "https://www.nhs.uk/live-well/eat-well/food-types/how-does-sugar-in-our-diet-affect-our-health/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-butter-fat",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of butter is fat?",
+  "answer": 80,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Butter",
+   "url": "https://www.britannica.com/topic/butter"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-salt-sodium",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "What percentage of table salt's weight is sodium?",
+  "answer": 39,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Sodium chloride",
+   "url": "https://www.britannica.com/science/sodium-chloride"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-hr-moderate",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "During moderate exercise, your heart rate should be about what percentage of your maximum heart rate?",
+  "answer": 70,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "CDC",
+   "title": "Target heart rate and estimated maximum heart rate",
+   "url": "https://www.cdc.gov/physical-activity-basics/measuring/heart-rate.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-hr-vigorous",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "During vigorous exercise, your heart rate should be about what percentage of your maximum heart rate?",
+  "answer": 85,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "CDC",
+   "title": "Target heart rate and estimated maximum heart rate",
+   "url": "https://www.cdc.gov/physical-activity-basics/measuring/heart-rate.html"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-feet-bones",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the bones in an adult's body are in the two feet?",
+  "answer": 25,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Human skeleton",
+   "url": "https://www.britannica.com/science/human-skeleton"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-wisdom-teeth",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a full set of adult teeth are wisdom teeth?",
+  "answer": 12.5,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Tooth",
+   "url": "https://www.britannica.com/science/tooth-anatomy"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-grandparent-dna",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "On average, what percentage of your DNA comes from one of your grandparents?",
+  "answer": 25,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "NIH MedlinePlus",
+   "title": "Inheriting genetic conditions",
+   "url": "https://medlineplus.gov/genetics/understanding/inheritance/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-cousin-dna",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "On average, what percentage of DNA do first cousins share?",
+  "answer": 12.5,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "NIH MedlinePlus",
+   "title": "Inheriting genetic conditions",
+   "url": "https://medlineplus.gov/genetics/understanding/inheritance/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-sanitizer-alcohol",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "At least what percentage alcohol should hand sanitiser contain to work properly?",
+  "answer": 60,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "CDC",
+   "title": "About handwashing",
+   "url": "https://www.cdc.gov/clean-hands/about/index.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-blood-red-cells",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of blood, by volume, is red blood cells?",
+  "answer": 45,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Blood",
+   "url": "https://www.britannica.com/science/blood-biochemistry"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-brain-water",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the human brain is water?",
+  "answer": 75,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Human brain",
+   "url": "https://www.britannica.com/science/human-brain"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-blood-body-weight",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of an adult's body weight is blood?",
+  "answer": 8,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Blood",
+   "url": "https://www.britannica.com/science/blood-biochemistry"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-body-carbon",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "What percentage of an adult human's body mass is carbon?",
+  "answer": 18,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Human body",
+   "url": "https://www.britannica.com/science/human-body"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-body-hydrogen",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of an adult human's body mass is hydrogen?",
+  "answer": 10,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Human body",
+   "url": "https://www.britannica.com/science/human-body"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-body-nitrogen",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of an adult human's body mass is nitrogen?",
+  "answer": 3,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Human body",
+   "url": "https://www.britannica.com/science/human-body"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-brain-energy",
+  "kind": "stat",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the body's energy does the brain use at rest?",
+  "answer": 20,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Human brain",
+   "url": "https://www.britannica.com/science/human-brain"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-body-temp",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "What is normal human body temperature, in degrees Celsius?",
+  "answer": 37,
+  "unit": "°C",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Body temperature",
+   "url": "https://www.britannica.com/science/body-temperature"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-adult-teeth",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "How many teeth are in a full set of adult teeth, wisdom teeth included?",
+  "answer": 32,
+  "unit": "teeth",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Tooth",
+   "url": "https://www.britannica.com/science/tooth-anatomy"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-baby-teeth",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "How many teeth are in a child's full set of baby teeth?",
+  "answer": 20,
+  "unit": "teeth",
+  "decimals": 0,
+  "source": {
+   "publisher": "NHS",
+   "title": "Teething",
+   "url": "https://www.nhs.uk/conditions/baby/babys-development/teething/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-ribs",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "How many ribs does a typical person have?",
+  "answer": 24,
+  "unit": "ribs",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Rib",
+   "url": "https://www.britannica.com/science/rib-anatomy"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-blood-litres",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "How many litres of blood are in an adult's body?",
+  "answer": 5,
+  "unit": "litres",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Blood",
+   "url": "https://www.britannica.com/science/blood-biochemistry"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-fat-calories",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "How many calories are in one gram of fat?",
+  "answer": 9,
+  "unit": "calories",
+  "decimals": 0,
+  "source": {
+   "publisher": "Britannica",
+   "title": "Calorie",
+   "url": "https://www.britannica.com/science/calorie"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-exercise-minutes",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "How many minutes of moderate exercise a week are recommended for adults?",
+  "answer": 150,
+  "unit": "minutes",
+  "decimals": 0,
+  "source": {
+   "publisher": "NHS",
+   "title": "Physical activity guidelines for adults aged 19 to 64",
+   "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-handwash-seconds",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "How many seconds should you scrub your hands with soap when washing them?",
+  "answer": 20,
+  "unit": "seconds",
+  "decimals": 0,
+  "source": {
+   "publisher": "CDC",
+   "title": "About handwashing",
+   "url": "https://www.cdc.gov/clean-hands/about/index.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-height-women",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What is the average height of adult women in the United States, in centimetres?",
+  "answer": 161,
+  "unit": "cm",
+  "decimals": 0,
+  "source": {
+   "publisher": "CDC",
+   "title": "Body measurements",
+   "url": "https://www.cdc.gov/nchs/fastats/body-measurements.htm"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-height-men",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "What is the average height of adult men in the United States, in centimetres?",
+  "answer": 175,
+  "unit": "cm",
+  "decimals": 0,
+  "source": {
+   "publisher": "CDC",
+   "title": "Body measurements",
+   "url": "https://www.cdc.gov/nchs/fastats/body-measurements.htm"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-breaths-minute",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "moderate",
+  "prompt": "How many breaths does an adult take per minute at rest?",
+  "answer": 16,
+  "unit": "breaths",
+  "decimals": 0,
+  "source": {
+   "publisher": "NIH",
+   "title": "Physiology, respiratory rate",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537306/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-resting-hr",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "What is the typical resting heart rate of an adult, in beats per minute?",
+  "answer": 70,
+  "unit": "beats per minute",
+  "decimals": 0,
+  "source": {
+   "publisher": "Mayo Clinic",
+   "title": "What's a normal resting heart rate?",
+   "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/expert-answers/heart-rate/faq-20057979"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-sleep-cycle",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "How long is one full cycle of sleep, in minutes?",
+  "answer": 100,
+  "unit": "minutes",
+  "decimals": 0,
+  "source": {
+   "publisher": "Cleveland Clinic",
+   "title": "Sleep: stages, REM and NREM",
+   "url": "https://my.clevelandclinic.org/health/body/12148-sleep-basics"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-fingernail-months",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "How many months does it take a fingernail to grow out fully from base to tip?",
+  "answer": 6,
+  "unit": "months",
+  "decimals": 0,
+  "source": {
+   "publisher": "Cleveland Clinic",
+   "title": "Nail anatomy",
+   "url": "https://my.clevelandclinic.org/health/body/nail-anatomy"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-toenail-months",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "challenging",
+  "prompt": "How many months does it take a toenail to grow out fully from base to tip?",
+  "answer": 15,
+  "unit": "months",
+  "decimals": 0,
+  "source": {
+   "publisher": "Cleveland Clinic",
+   "title": "Nail anatomy",
+   "url": "https://my.clevelandclinic.org/health/body/nail-anatomy"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "ab-calories-men",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "How many calories a day does an average adult man need?",
+  "answer": 2500,
+  "unit": "calories",
+  "decimals": 0,
+  "source": {
+   "publisher": "NHS",
+   "title": "Understanding calories",
+   "url": "https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-calories-women",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "How many calories a day does an average adult woman need?",
+  "answer": 2000,
+  "unit": "calories",
+  "decimals": 0,
+  "source": {
+   "publisher": "NHS",
+   "title": "Understanding calories",
+   "url": "https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "ab-pregnancy-weeks",
+  "kind": "scale",
+  "category": "Human Body",
+  "difficulty": "accessible",
+  "prompt": "How many weeks does a full-term human pregnancy last?",
+  "answer": 40,
+  "unit": "weeks",
+  "decimals": 0,
+  "source": {
+   "publisher": "NHS",
+   "title": "Pregnancy and baby",
+   "url": "https://www.nhs.uk/conditions/pregnancy-and-baby/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ }
+]

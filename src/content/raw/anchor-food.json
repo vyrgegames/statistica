@@ -1,0 +1,852 @@
+[
+  {
+    "id": "af-strawberry-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a raw strawberry's weight is water?",
+    "answer": 91,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-carrot-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a raw carrot's weight is water?",
+    "answer": 88,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-orange-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a peeled orange's weight is water?",
+    "answer": 87,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-broccoli-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "What percentage of raw broccoli's weight is water?",
+    "answer": 89,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-grape-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a grape's weight is water?",
+    "answer": 81,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-pear-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "What percentage of a raw pear's weight is water?",
+    "answer": 84,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-chicken-breast-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of raw skinless chicken breast is water?",
+    "answer": 75,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "af-avocado-fat",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of an avocado's weight is fat?",
+    "answer": 15,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-peanut-butter-fat",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of peanut butter's weight is fat?",
+    "answer": 50,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-cheddar-fat",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of cheddar cheese's weight is fat?",
+    "answer": 33,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-milk-chocolate-sugar",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a milk chocolate bar's weight is sugar?",
+    "answer": 52,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "af-sweet-potato-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a raw sweet potato's weight is water?",
+    "answer": 77,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-spaghetti-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of cooked spaghetti's weight is water?",
+    "answer": 62,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-cooked-rice-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of cooked white rice's weight is water?",
+    "answer": 68,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-heavy-cream-fat",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of heavy whipping cream is fat?",
+    "answer": 36,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-raw-rice-carbs",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of uncooked white rice's weight is carbohydrate?",
+    "answer": 80,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-flour-carbs",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of plain white flour's weight is carbohydrate?",
+    "answer": 76,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-pineapple-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a raw pineapple's weight is water?",
+    "answer": 86,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-mushroom-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage of a raw white mushroom's weight is water?",
+    "answer": 92,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-budweiser-abv",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage alcohol is a Budweiser beer?",
+    "answer": 5,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Anheuser-Busch",
+      "title": "Budweiser",
+      "url": "https://www.budweiser.com/en/our-beers/budweiser.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-vodka-abv",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage alcohol is standard vodka?",
+    "answer": 40,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Vodka",
+      "url": "https://www.britannica.com/topic/vodka"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-guinness-abv",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "What percentage alcohol is a Guinness Draught?",
+    "answer": 4.2,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "Guinness",
+      "title": "Guinness Draught",
+      "url": "https://www.guinness.com/en-us/our-beers/guinness-draught/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-ketchup-sugar",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "challenging",
+    "prompt": "What percentage of ketchup's weight is sugar?",
+    "answer": 23,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "af-mayo-fat",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "challenging",
+    "prompt": "What percentage of regular mayonnaise's weight is fat?",
+    "answer": 75,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-almond-fat",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "challenging",
+    "prompt": "What percentage of an almond's weight is fat?",
+    "answer": 50,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-raisin-sugar",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "challenging",
+    "prompt": "What percentage of a raisin's weight is sugar?",
+    "answer": 59,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-banana-sugar",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "challenging",
+    "prompt": "What percentage of a ripe banana's weight is sugar?",
+    "answer": 12,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-apple-sugar",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "challenging",
+    "prompt": "What percentage of a raw apple's weight is sugar?",
+    "answer": 10,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-milk-sugar",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "challenging",
+    "prompt": "What percentage of whole milk's weight is sugar?",
+    "answer": 5,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-whole-milk-fat",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "challenging",
+    "prompt": "What percentage of whole milk's weight is fat?",
+    "answer": 3.3,
+    "unit": "%",
+    "decimals": 1,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "af-salt-sodium",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "challenging",
+    "prompt": "What percentage of table salt's weight is sodium?",
+    "answer": 39,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Sodium chloride",
+      "url": "https://www.britannica.com/science/sodium-chloride"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-maple-syrup-water",
+    "kind": "stat",
+    "category": "Food",
+    "difficulty": "challenging",
+    "prompt": "What percentage of maple syrup's weight is water?",
+    "answer": 32,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-cheeseburger-cal",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "How many calories are in a McDonald's cheeseburger in the US?",
+    "answer": 300,
+    "unit": "calories",
+    "decimals": 0,
+    "source": {
+      "publisher": "McDonald's",
+      "title": "Nutrition calculator",
+      "url": "https://www.mcdonalds.com/us/en-us/about-our-food/nutrition-calculator.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-glazed-donut-cal",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "How many calories are in an Original Glazed doughnut from Krispy Kreme in the US?",
+    "answer": 190,
+    "unit": "calories",
+    "decimals": 0,
+    "source": {
+      "publisher": "Krispy Kreme",
+      "title": "Doughnut menu and nutrition",
+      "url": "https://www.krispykreme.com/menu"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-apple-cal",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "How many calories are in a medium apple?",
+    "answer": 95,
+    "unit": "calories",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-oreo-cal",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "How many calories are in a serving of 3 Oreo cookies?",
+    "answer": 160,
+    "unit": "calories",
+    "decimals": 0,
+    "source": {
+      "publisher": "Oreo",
+      "title": "Original Oreo nutrition",
+      "url": "https://www.oreo.com/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-hershey-cal",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "How many calories are in a 1.55 oz Hershey's milk chocolate bar?",
+    "answer": 210,
+    "unit": "calories",
+    "decimals": 0,
+    "source": {
+      "publisher": "Hershey's",
+      "title": "Milk chocolate bar nutrition",
+      "url": "https://www.hersheyland.com/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-chicken-temp",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "At what internal temperature in degrees Fahrenheit is chicken safe to eat?",
+    "answer": 165,
+    "unit": "°F",
+    "decimals": 0,
+    "source": {
+      "publisher": "USDA Food Safety and Inspection Service",
+      "title": "Safe minimum internal temperature chart",
+      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-wine-bottle-ml",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "How many millilitres are in a standard bottle of wine?",
+    "answer": 750,
+    "unit": "ml",
+    "decimals": 0,
+    "source": {
+      "publisher": "Alcohol and Tobacco Tax and Trade Bureau",
+      "title": "Wine",
+      "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-budweiser-cal",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "How many calories are in a 12 oz can of Budweiser?",
+    "answer": 145,
+    "unit": "calories",
+    "decimals": 0,
+    "source": {
+      "publisher": "Anheuser-Busch",
+      "title": "Budweiser",
+      "url": "https://www.budweiser.com/en/our-beers/budweiser.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-milk-cup-cal",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "How many calories are in a cup of whole milk?",
+    "answer": 149,
+    "unit": "calories",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-egg-protein",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "accessible",
+    "prompt": "How many grams of protein are in a large egg?",
+    "answer": 6,
+    "unit": "g",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-cheddar-100g-cal",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "challenging",
+    "prompt": "How many calories are in 100 grams of cheddar cheese?",
+    "answer": 403,
+    "unit": "calories",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-butter-stick-tbsp",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "How many tablespoons are in a stick of butter in the US?",
+    "answer": 8,
+    "unit": "tablespoons",
+    "decimals": 0,
+    "source": {
+      "publisher": "King Arthur Baking",
+      "title": "Ingredient weight chart",
+      "url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-cup-tbsp",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "How many tablespoons are in a US cup?",
+    "answer": 16,
+    "unit": "tablespoons",
+    "decimals": 0,
+    "source": {
+      "publisher": "King Arthur Baking",
+      "title": "Ingredient weight chart",
+      "url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-red-wine-cal",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "How many calories are in a 5 oz glass of red wine?",
+    "answer": 125,
+    "unit": "calories",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "af-rice-cup-cal",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "How many calories are in a cup of cooked white rice?",
+    "answer": 205,
+    "unit": "calories",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-chicken-protein",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "How many grams of protein are in 100 grams of cooked chicken breast?",
+    "answer": 31,
+    "unit": "g",
+    "decimals": 0,
+    "source": {
+      "publisher": "U.S. Department of Agriculture",
+      "title": "FoodData Central",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-coke-caffeine",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "challenging",
+    "prompt": "How many milligrams of caffeine are in a 12 oz can of Coca-Cola?",
+    "answer": 34,
+    "unit": "mg",
+    "decimals": 0,
+    "source": {
+      "publisher": "The Coca-Cola Company",
+      "title": "Coca-Cola product facts",
+      "url": "https://www.coca-colaproductfacts.com/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "af-bigmac-fat",
+    "kind": "scale",
+    "category": "Food",
+    "difficulty": "moderate",
+    "prompt": "How many grams of fat are in a McDonald's Big Mac in the US?",
+    "answer": 30,
+    "unit": "g",
+    "decimals": 0,
+    "source": {
+      "publisher": "McDonald's",
+      "title": "Nutrition calculator",
+      "url": "https://www.mcdonalds.com/us/en-us/product/big-mac.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  }
+]

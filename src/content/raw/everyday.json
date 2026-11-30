@@ -1,0 +1,1192 @@
+[
+ {
+  "id": "eve-fries-medium-kcal",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "How many calories are in a medium order of McDonald's french fries in the US?",
+  "answer": 320,
+  "unit": "kcal",
+  "decimals": 0,
+  "source": {
+   "publisher": "McDonald's",
+   "title": "World's Favorite Fries nutrition",
+   "url": "https://www.mcdonalds.com/us/en-us/product/medium-french-fries.html"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-banana-kcal",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "How many calories are in a medium banana (about 118 g)?",
+  "answer": 105,
+  "unit": "kcal",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA FoodData Central",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-egg-kcal",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "How many calories are in one large boiled egg?",
+  "answer": 78,
+  "unit": "kcal",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA FoodData Central",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-coke-330-sugar",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "How many grams of sugar are in a 330 ml can of Coca-Cola in the UK?",
+  "answer": 35,
+  "unit": "g",
+  "decimals": 0,
+  "source": {
+   "publisher": "The Coca-Cola Company",
+   "title": "Coca-Cola nutrition information",
+   "url": "https://www.coca-colacompany.com/brands/coca-cola"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-coke-can-us-kcal",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "How many calories are in a 12 fl oz (355 ml) can of Coca-Cola in the US?",
+  "answer": 140,
+  "unit": "kcal",
+  "decimals": 0,
+  "source": {
+   "publisher": "The Coca-Cola Company",
+   "title": "Coca-Cola nutrition information",
+   "url": "https://www.coca-colacompany.com/brands/coca-cola"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-snickers-kcal",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "How many calories are in a standard 1.86 oz (52.7 g) Snickers bar in the US?",
+  "answer": 250,
+  "unit": "kcal",
+  "decimals": 0,
+  "source": {
+   "publisher": "Mars",
+   "title": "Snickers nutrition",
+   "url": "https://www.snickers.com/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-olive-oil-tbsp-kcal",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "How many calories are in one tablespoon of olive oil?",
+  "answer": 119,
+  "unit": "kcal",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA FoodData Central",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-sugar-100g-kcal",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "How many calories are in 100 g of white granulated sugar?",
+  "answer": 387,
+  "unit": "kcal",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA FoodData Central",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-who-salt-limit",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "What is the maximum daily salt intake in grams recommended for adults by the WHO (less than this amount)?",
+  "answer": 5,
+  "unit": "g",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Healthy diet fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-who-fruit-veg",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "How many grams of fruit and vegetables per day does the WHO recommend for adults (at least)?",
+  "answer": 400,
+  "unit": "g",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Health Organization",
+   "title": "Healthy diet fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-wheat-production-2022",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "How many million tonnes of wheat were produced worldwide in 2022?",
+  "answer": 808,
+  "unit": "million tonnes",
+  "decimals": 0,
+  "source": {
+   "publisher": "FAO",
+   "title": "FAOSTAT crops and livestock products",
+   "url": "https://www.fao.org/faostat/en/#data/QCL"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-potato-production-2022",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "How many million tonnes of potatoes were produced worldwide in 2022?",
+  "answer": 376,
+  "unit": "million tonnes",
+  "decimals": 0,
+  "source": {
+   "publisher": "FAO",
+   "title": "FAOSTAT crops and livestock products",
+   "url": "https://www.fao.org/faostat/en/#data/QCL"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-banana-production-2022",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "How many million tonnes of bananas (excluding plantains) were produced worldwide in 2022?",
+  "answer": 135,
+  "unit": "million tonnes",
+  "decimals": 0,
+  "source": {
+   "publisher": "FAO",
+   "title": "FAOSTAT crops and livestock products",
+   "url": "https://www.fao.org/faostat/en/#data/QCL"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-coffee-production-2022",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "How many million 60-kg bags of coffee were produced worldwide in the 2022/23 coffee year?",
+  "answer": 168,
+  "unit": "million bags",
+  "decimals": 0,
+  "source": {
+   "publisher": "International Coffee Organization",
+   "title": "Coffee Market Report",
+   "url": "https://icocoffee.org/"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-food-waste-2022",
+  "kind": "scale",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "How many billion tonnes of food were wasted worldwide in 2022 (household, food service and retail combined)?",
+  "answer": 1.05,
+  "unit": "billion tonnes",
+  "decimals": 2,
+  "source": {
+   "publisher": "UNEP",
+   "title": "Food Waste Index Report 2024",
+   "url": "https://www.unep.org/resources/publication/food-waste-index-report-2024"
+  },
+  "referenceYear": 2022,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-us-federal-min-wage",
+  "kind": "scale",
+  "category": "Economics",
+  "difficulty": "accessible",
+  "prompt": "What is the US federal minimum wage per hour, in US dollars, in 2024?",
+  "answer": 7.25,
+  "unit": "USD",
+  "decimals": 2,
+  "source": {
+   "publisher": "US Department of Labor",
+   "title": "Minimum Wage",
+   "url": "https://www.dol.gov/agencies/whd/minimum-wage"
+  },
+  "referenceYear": 2024,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-penny-cost-2024",
+  "kind": "scale",
+  "category": "Economics",
+  "difficulty": "moderate",
+  "prompt": "How many US cents did it cost the US Mint to make one penny in fiscal year 2024?",
+  "answer": 3.69,
+  "unit": "US cents",
+  "decimals": 2,
+  "source": {
+   "publisher": "US Mint",
+   "title": "Annual Report",
+   "url": "https://www.usmint.gov/about/reports"
+  },
+  "referenceYear": 2024,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-dollar-bill-weight",
+  "kind": "scale",
+  "category": "Economics",
+  "difficulty": "accessible",
+  "prompt": "How many grams does a US dollar bill weigh?",
+  "answer": 1,
+  "unit": "g",
+  "decimals": 0,
+  "source": {
+   "publisher": "Bureau of Engraving and Printing",
+   "title": "Frequently asked questions",
+   "url": "https://www.bep.gov/currency/faqs"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-dollar-bill-lifespan",
+  "kind": "scale",
+  "category": "Economics",
+  "difficulty": "moderate",
+  "prompt": "On average, how many years does a US $1 bill last in circulation, according to the Federal Reserve?",
+  "answer": 6.6,
+  "unit": "years",
+  "decimals": 1,
+  "source": {
+   "publisher": "Federal Reserve",
+   "title": "How long is the life span of U.S. paper money?",
+   "url": "https://www.federalreserve.gov/faqs/how-long-is-the-life-span-of-us-paper-money.htm"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-world-gdp-2023",
+  "kind": "scale",
+  "category": "Economics",
+  "difficulty": "moderate",
+  "prompt": "What was world GDP in 2023, in trillions of current US dollars?",
+  "answer": 105,
+  "unit": "trillion USD",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Bank",
+   "title": "World Development Indicators",
+   "url": "https://data.worldbank.org/"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-us-gdp-2023",
+  "kind": "scale",
+  "category": "Economics",
+  "difficulty": "moderate",
+  "prompt": "What was US GDP in 2023, in trillions of current US dollars?",
+  "answer": 27.4,
+  "unit": "trillion USD",
+  "decimals": 1,
+  "source": {
+   "publisher": "US Bureau of Economic Analysis",
+   "title": "Gross Domestic Product",
+   "url": "https://www.bea.gov/data/gdp/gross-domestic-product"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-china-gdp-2023",
+  "kind": "scale",
+  "category": "Economics",
+  "difficulty": "moderate",
+  "prompt": "What was China's GDP in 2023, in trillions of current US dollars?",
+  "answer": 17.8,
+  "unit": "trillion USD",
+  "decimals": 1,
+  "source": {
+   "publisher": "World Bank",
+   "title": "World Development Indicators",
+   "url": "https://data.worldbank.org/"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-germany-hours-2022",
+  "kind": "scale",
+  "category": "Economics",
+  "difficulty": "challenging",
+  "prompt": "How many hours did the average worker in Germany work per year in 2022?",
+  "answer": 1341,
+  "unit": "hours",
+  "decimals": 0,
+  "source": {
+   "publisher": "OECD",
+   "title": "Average annual hours actually worked per worker",
+   "url": "https://data.oecd.org/emp/hours-worked.htm"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-mcd-restaurants-2023",
+  "kind": "scale",
+  "category": "Economics",
+  "difficulty": "challenging",
+  "prompt": "How many thousand McDonald's restaurants were there worldwide at the end of 2023?",
+  "answer": 41.8,
+  "unit": "thousand",
+  "decimals": 1,
+  "source": {
+   "publisher": "McDonald's Corporation",
+   "title": "Annual Report 2023",
+   "url": "https://corporate.mcdonalds.com/corpmcd/investors-relations.html"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-channel-tunnel-length",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "How long is the Channel Tunnel between England and France, in kilometres?",
+  "answer": 50,
+  "unit": "km",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Channel Tunnel",
+   "url": "https://en.wikipedia.org/wiki/Channel_Tunnel"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-panama-canal-length",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "How long is the Panama Canal, in kilometres?",
+  "answer": 82,
+  "unit": "km",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Panama Canal",
+   "url": "https://en.wikipedia.org/wiki/Panama_Canal"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-suez-canal-length",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "How long is the Suez Canal, in kilometres?",
+  "answer": 193,
+  "unit": "km",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Suez Canal",
+   "url": "https://en.wikipedia.org/wiki/Suez_Canal"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-trans-siberian-length",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "challenging",
+  "prompt": "How long is the Trans-Siberian Railway from Moscow to Vladivostok, in kilometres?",
+  "answer": 9289,
+  "unit": "km",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Trans-Siberian Railway",
+   "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-gotthard-tunnel-length",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "How long is the Gotthard Base Tunnel in Switzerland, the world's longest railway tunnel, in kilometres?",
+  "answer": 57.1,
+  "unit": "km",
+  "decimals": 1,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Gotthard Base Tunnel",
+   "url": "https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-tgv-speed-record",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "What is the world speed record for a conventional wheeled train, set by a French TGV in 2007, in km/h?",
+  "answer": 574.8,
+  "unit": "km/h",
+  "decimals": 1,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "TGV",
+   "url": "https://en.wikipedia.org/wiki/TGV"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-tokaido-shinkansen-speed",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "What is the maximum operating speed of Japan's Tokaido Shinkansen bullet train, in km/h?",
+  "answer": 285,
+  "unit": "km/h",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Tokaido Shinkansen",
+   "url": "https://en.wikipedia.org/wiki/Tokaido_Shinkansen"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-a380-max-seats",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "challenging",
+  "prompt": "What is the maximum certified passenger capacity of the Airbus A380?",
+  "answer": 853,
+  "unit": "passengers",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Airbus A380",
+   "url": "https://en.wikipedia.org/wiki/Airbus_A380"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-heathrow-passengers-2023",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "How many million passengers used London Heathrow Airport in 2023?",
+  "answer": 79.2,
+  "unit": "million",
+  "decimals": 1,
+  "source": {
+   "publisher": "Heathrow Airport",
+   "title": "Annual traffic statistics",
+   "url": "https://www.heathrow.com/company/investor-centre/results-and-performance/traffic-statistics"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-world-air-passengers-2023",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "challenging",
+  "prompt": "How many billion passengers travelled on scheduled commercial flights worldwide in 2023?",
+  "answer": 4.4,
+  "unit": "billion",
+  "decimals": 1,
+  "source": {
+   "publisher": "ICAO",
+   "title": "Air transport statistics",
+   "url": "https://www.icao.int/sustainability/Pages/Facts-Figures_WorldEconomyData.aspx"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-london-tube-length",
+  "kind": "scale",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "How long is the London Underground network, in kilometres?",
+  "answer": 402,
+  "unit": "km",
+  "decimals": 0,
+  "source": {
+   "publisher": "Transport for London",
+   "title": "London Underground facts",
+   "url": "https://tfl.gov.uk/corporate/about-tfl/what-we-do/london-underground"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-brazil-coffee",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the world's coffee was produced in Brazil in 2022/23?",
+  "answer": 37,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA Foreign Agricultural Service",
+   "title": "Production, Supply and Distribution",
+   "url": "https://apps.fas.usda.gov/psdonline/"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-civ-cocoa",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the world's cocoa beans came from Côte d'Ivoire in 2022/23?",
+  "answer": 40,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "ICCO",
+   "title": "Quarterly Bulletin of Cocoa Statistics",
+   "url": "https://www.icco.org/statistics/"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-farmland",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the world's land area is used for agriculture (crops and pasture), as of 2021?",
+  "answer": 37,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Bank",
+   "title": "World Development Indicators",
+   "url": "https://data.worldbank.org/"
+  },
+  "referenceYear": 2021,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-ag-employment",
+  "kind": "stat",
+  "category": "Economics",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the world's workers were employed in agriculture in 2022?",
+  "answer": 26,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "ILO",
+   "title": "ILOSTAT employment by sector",
+   "url": "https://ilostat.ilo.org/data/"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-freshwater",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the water on Earth is fresh water?",
+  "answer": 2.5,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "USGS",
+   "title": "Water Science School",
+   "url": "https://www.usgs.gov/special-topics/water-science-school"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-pct-food-waste-share",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "What percentage of all food available to consumers was wasted worldwide in 2022?",
+  "answer": 19,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "UNEP",
+   "title": "Food Waste Index Report 2024",
+   "url": "https://www.unep.org/resources/publication/food-waste-index-report-2024"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-ag-water",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "What percentage of global freshwater withdrawals goes to agriculture?",
+  "answer": 70,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "FAO",
+   "title": "FAO Statistical Yearbook / The State of Food and Agriculture",
+   "url": "https://www.fao.org/publications/home/fao-flagship-publications/en"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-pct-food-ghg",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "What percentage of global human-caused greenhouse gas emissions come from agrifood systems?",
+  "answer": 31,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "FAO",
+   "title": "FAO Statistical Yearbook / The State of Food and Agriculture",
+   "url": "https://www.fao.org/publications/home/fao-flagship-publications/en"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-india-milk",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the world's milk was produced in India in 2022?",
+  "answer": 24,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "FAO",
+   "title": "FAOSTAT crops and livestock products",
+   "url": "https://www.fao.org/faostat/en/#data/QCL"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-sea-trade",
+  "kind": "stat",
+  "category": "Transport",
+  "difficulty": "accessible",
+  "prompt": "What percentage of world trade by volume is carried by sea?",
+  "answer": 80,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "UNCTAD",
+   "title": "Review of Maritime Transport",
+   "url": "https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-pct-account-ownership",
+  "kind": "stat",
+  "category": "Economics",
+  "difficulty": "moderate",
+  "prompt": "What percentage of adults worldwide had a bank or mobile money account in 2021?",
+  "answer": 76,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Bank",
+   "title": "Global Findex Database 2021",
+   "url": "https://www.worldbank.org/en/publication/globalfindex"
+  },
+  "referenceYear": 2021,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-pct-internet-users",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the world's population used the internet in 2023?",
+  "answer": 67,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "ITU",
+   "title": "Measuring digital development: Facts and Figures 2023",
+   "url": "https://www.itu.int/en/ITU-D/Statistics/Pages/facts/default.aspx"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-ev-share-2023",
+  "kind": "stat",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "What percentage of new cars sold worldwide in 2023 were electric (battery or plug-in hybrid)?",
+  "answer": 18,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "IEA",
+   "title": "Global EV Outlook 2024",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2024"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-pct-wfh-us-2022",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of US workers worked mainly from home in 2022?",
+  "answer": 15,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US Census Bureau",
+   "title": "American Community Survey",
+   "url": "https://www.census.gov/programs-surveys/acs"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-lactose",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "Roughly what percentage of the world's adults have reduced ability to digest lactose?",
+  "answer": 65,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Lactose intolerance",
+   "url": "https://en.wikipedia.org/wiki/Lactose_intolerance"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-cucumber-water",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "What percentage of a raw cucumber's weight is water?",
+  "answer": 95,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA FoodData Central",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-pct-potato-water",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "What percentage of a raw potato's weight is water?",
+  "answer": 79,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA FoodData Central",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-pct-milk-chocolate-cocoa",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "What is the minimum percentage of chocolate liquor (cocoa solids) required in milk chocolate sold in the US?",
+  "answer": 10,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "US FDA",
+   "title": "21 CFR 163.130 Milk chocolate",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-163"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-pct-us-gdp-share",
+  "kind": "stat",
+  "category": "Economics",
+  "difficulty": "moderate",
+  "prompt": "What percentage of world GDP (in current US dollars) did the United States account for in 2023?",
+  "answer": 26,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Bank",
+   "title": "World Development Indicators",
+   "url": "https://data.worldbank.org/"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-china-gdp-share",
+  "kind": "stat",
+  "category": "Economics",
+  "difficulty": "moderate",
+  "prompt": "What percentage of world GDP (in current US dollars) did China account for in 2023?",
+  "answer": 17,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "World Bank",
+   "title": "World Development Indicators",
+   "url": "https://data.worldbank.org/"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-top1-tax",
+  "kind": "stat",
+  "category": "Economics",
+  "difficulty": "challenging",
+  "prompt": "What percentage of US federal income tax was paid by the top 1% of earners in 2021?",
+  "answer": 46,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Tax Foundation",
+   "title": "Summary of the Latest Federal Income Tax Data",
+   "url": "https://taxfoundation.org/data/all/federal/latest-federal-income-tax-data/"
+  },
+  "referenceYear": 2021,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-brazil-soy",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the world's soybeans were produced in Brazil in 2023?",
+  "answer": 40,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA Foreign Agricultural Service",
+   "title": "Production, Supply and Distribution",
+   "url": "https://apps.fas.usda.gov/psdonline/"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-three-cereals",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "Rice, wheat and maize together provide roughly what percentage of the world's food calories?",
+  "answer": 50,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "FAO",
+   "title": "FAO Statistical Yearbook / The State of Food and Agriculture",
+   "url": "https://www.fao.org/publications/home/fao-flagship-publications/en"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-iran-saffron",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "Roughly what percentage of the world's saffron is produced in Iran?",
+  "answer": 90,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Saffron",
+   "url": "https://en.wikipedia.org/wiki/Saffron"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-aviation-co2",
+  "kind": "stat",
+  "category": "Transport",
+  "difficulty": "challenging",
+  "prompt": "What percentage of global CO2 emissions come from aviation?",
+  "answer": 2.5,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "Our World in Data",
+   "title": "Our World in Data",
+   "url": "https://ourworldindata.org/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-road-ghg",
+  "kind": "stat",
+  "category": "Transport",
+  "difficulty": "challenging",
+  "prompt": "What percentage of global greenhouse gas emissions come from road transport?",
+  "answer": 12,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Our World in Data",
+   "title": "Our World in Data",
+   "url": "https://ourworldindata.org/"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-us-pet-households",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "What percentage of US households owned a pet in 2023-24?",
+  "answer": 66,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "American Pet Products Association",
+   "title": "Pet Industry Market Size & Ownership Statistics",
+   "url": "https://www.americanpetproducts.org/industry-trends-and-stats"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-norway-ev",
+  "kind": "stat",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "What percentage of new cars registered in Norway in 2023 were fully electric?",
+  "answer": 82,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "OFV (Norwegian Road Federation)",
+   "title": "Vehicle registrations 2023",
+   "url": "https://ofv.no/"
+  },
+  "referenceYear": 2023,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-pct-dutch-bike",
+  "kind": "stat",
+  "category": "Transport",
+  "difficulty": "moderate",
+  "prompt": "What percentage of all trips in the Netherlands are made by bicycle?",
+  "answer": 27,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "KiM Netherlands Institute for Transport Policy Analysis",
+   "title": "Mobility Report",
+   "url": "https://english.kimnet.nl/"
+  },
+  "referenceYear": 2019,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-no-safe-water",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "moderate",
+  "prompt": "What percentage of the world's population lacked safely managed drinking water in 2022?",
+  "answer": 26,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "WHO/UNICEF",
+   "title": "Joint Monitoring Programme",
+   "url": "https://washdata.org/"
+  },
+  "referenceYear": 2022,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-undernourished",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "challenging",
+  "prompt": "What percentage of the world's population was undernourished in 2023?",
+  "answer": 9.1,
+  "unit": "%",
+  "decimals": 1,
+  "source": {
+   "publisher": "FAO",
+   "title": "The State of Food Security and Nutrition in the World 2024",
+   "url": "https://www.fao.org/publications/home/fao-flagship-publications/the-state-of-food-security-and-nutrition-in-the-world"
+  },
+  "referenceYear": 2023,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-irrigated",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "Roughly what percentage of the world's cropland is irrigated?",
+  "answer": 20,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "FAO",
+   "title": "FAO Statistical Yearbook / The State of Food and Agriculture",
+   "url": "https://www.fao.org/publications/home/fao-flagship-publications/en"
+  },
+  "referenceYear": null,
+  "confidence": "medium"
+ },
+ {
+  "id": "eve-pct-aquaculture",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "accessible",
+  "prompt": "What percentage of the world's aquatic animal production came from aquaculture (farming) in 2022?",
+  "answer": 51,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "FAO",
+   "title": "The State of World Fisheries and Aquaculture 2024",
+   "url": "https://www.fao.org/publications/home/fao-flagship-publications/the-state-of-world-fisheries-and-aquaculture"
+  },
+  "referenceYear": 2022,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-pct-iceberg",
+  "kind": "stat",
+  "category": "Everyday Life",
+  "difficulty": "accessible",
+  "prompt": "Roughly what percentage of an iceberg's volume is above the water?",
+  "answer": 10,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "Wikipedia",
+   "title": "Iceberg",
+   "url": "https://en.wikipedia.org/wiki/Iceberg"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ },
+ {
+  "id": "eve-pct-avocado-fat",
+  "kind": "stat",
+  "category": "Food",
+  "difficulty": "moderate",
+  "prompt": "What percentage of a raw avocado's weight is fat?",
+  "answer": 15,
+  "unit": "%",
+  "decimals": 0,
+  "source": {
+   "publisher": "USDA FoodData Central",
+   "title": "FoodData Central",
+   "url": "https://fdc.nal.usda.gov/"
+  },
+  "referenceYear": null,
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,5387 @@
+[
+ {
+  "id": "q-bigmac",
+  "action": "keep"
+ },
+ {
+  "id": "q-iss",
+  "action": "keep"
+ },
+ {
+  "id": "q-mississippi",
+  "action": "reword",
+  "prompt": "How long is the Mississippi River, in miles?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "q-titanic",
+  "action": "reword",
+  "prompt": "How many passengers and crew were aboard the Titanic when it sank?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "q-eiffel",
+  "action": "keep"
+ },
+ {
+  "id": "q-wii",
+  "action": "keep"
+ },
+ {
+  "id": "q-grizzly",
+  "action": "reword",
+  "prompt": "What is a grizzly bear's top running speed over a short distance, in miles per hour?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "s-insects",
+  "action": "reword",
+  "prompt": "What percentage of all known animal species are insects?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "s-freshwater",
+  "action": "keep"
+ },
+ {
+  "id": "s-asia",
+  "action": "keep"
+ },
+ {
+  "id": "s-bodywater",
+  "action": "keep"
+ },
+ {
+  "id": "s-ocean",
+  "action": "keep"
+ },
+ {
+  "id": "s-lefthanded",
+  "action": "keep"
+ },
+ {
+  "id": "s-internet",
+  "action": "keep"
+ },
+ {
+  "id": "s-forest",
+  "action": "keep"
+ },
+ {
+  "id": "s-seafloor",
+  "action": "keep"
+ },
+ {
+  "id": "s-urban",
+  "action": "keep"
+ },
+ {
+  "id": "cul-pyramid-giza-height",
+  "action": "reword",
+  "prompt": "How tall was the Great Pyramid of Giza when it was completed, in metres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-burj-khalifa-height",
+  "action": "keep"
+ },
+ {
+  "id": "cul-statue-liberty-height",
+  "action": "reword",
+  "prompt": "How tall is the Statue of Liberty from the base of the pedestal to the tip of the torch, in metres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-taj-mahal-height",
+  "action": "keep"
+ },
+ {
+  "id": "cul-cologne-cathedral-years",
+  "action": "keep"
+ },
+ {
+  "id": "cul-pantheon-dome-diameter",
+  "action": "keep"
+ },
+ {
+  "id": "cul-machu-picchu-elevation",
+  "action": "reword",
+  "prompt": "How high above sea level is Machu Picchu, in metres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-sydney-opera-house-years",
+  "action": "keep"
+ },
+ {
+  "id": "cul-forbidden-city-area",
+  "action": "keep"
+ },
+ {
+  "id": "cul-pisa-tower-build-years",
+  "action": "reword",
+  "prompt": "The Leaning Tower of Pisa was begun in 1173 and finished in 1372. How many years did it take?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-hall-of-mirrors-count",
+  "action": "keep"
+ },
+ {
+  "id": "cul-borobudur-buddhas",
+  "action": "keep"
+ },
+ {
+  "id": "cul-queen-victoria-reign",
+  "action": "reword",
+  "prompt": "How many years did Queen Victoria reign over the United Kingdom?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-hundred-years-war-length",
+  "action": "keep"
+ },
+ {
+  "id": "cul-louis-xiv-reign",
+  "action": "reword",
+  "prompt": "Louis XIV ruled France from 1643 to 1715. How many years was that?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-ottoman-empire-duration",
+  "action": "reword",
+  "prompt": "The Ottoman Empire began around 1299 and its sultanate ended in 1922. How many years did it last?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-pyramid-to-cleopatra-gap",
+  "action": "keep"
+ },
+ {
+  "id": "cul-terracotta-army-soldiers",
+  "action": "reword",
+  "prompt": "How many terracotta soldiers are buried near the tomb of China's first emperor?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-rosetta-stone-weight",
+  "action": "keep"
+ },
+ {
+  "id": "cul-bayeux-tapestry-length",
+  "action": "keep"
+ },
+ {
+  "id": "cul-mona-lisa-height",
+  "action": "keep"
+ },
+ {
+  "id": "cul-sistine-ceiling-years",
+  "action": "keep"
+ },
+ {
+  "id": "cul-michelangelo-david-height",
+  "action": "keep"
+ },
+ {
+  "id": "cul-tale-of-genji-chapters",
+  "action": "keep"
+ },
+ {
+  "id": "cul-guernica-width",
+  "action": "keep"
+ },
+ {
+  "id": "cul-cage-aslsp-duration",
+  "action": "reword",
+  "prompt": "John Cage's organ piece ASLSP is being played in Halberstadt, Germany, from 2001 to 2640. How many years is that?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-divine-comedy-lines",
+  "action": "keep"
+ },
+ {
+  "id": "cul-war-and-peace-words",
+  "action": "reword",
+  "prompt": "How many words are in Tolstoy's War and Peace in the original Russian?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-hawaiian-alphabet-letters",
+  "action": "keep"
+ },
+ {
+  "id": "cul-eu-official-languages",
+  "action": "keep"
+ },
+ {
+  "id": "cul-india-scheduled-languages",
+  "action": "cut",
+  "reason": "policy list"
+ },
+ {
+  "id": "cul-png-languages",
+  "action": "reword",
+  "prompt": "How many languages are spoken in Papua New Guinea?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-jouyou-kanji-count",
+  "action": "reword",
+  "prompt": "How many kanji are on Japan's official Jōyō list of characters for general use?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-spanish-native-speakers",
+  "action": "reword",
+  "prompt": "How many millions of people speak Spanish as their first language?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-ethnologue-living-languages",
+  "action": "reword",
+  "prompt": "How many living languages are there in the world?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-english-speakers-share",
+  "action": "cut",
+  "reason": "convention-bound share"
+ },
+ {
+  "id": "cul-mandarin-native-share",
+  "action": "reword",
+  "prompt": "What percentage of the world's population speaks Mandarin Chinese as a first language?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-global-adult-literacy",
+  "action": "cut",
+  "reason": "policy stat"
+ },
+ {
+  "id": "cul-british-empire-land-share",
+  "action": "keep"
+ },
+ {
+  "id": "cul-nobel-literature-women",
+  "action": "reword",
+  "prompt": "What percentage of Nobel Prize in Literature winners have been women?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-us-adults-read-book",
+  "action": "cut",
+  "reason": "survey stat"
+ },
+ {
+  "id": "cul-streaming-share-music-revenue",
+  "action": "cut",
+  "reason": "industry report"
+ },
+ {
+  "id": "cul-hindi-share-india",
+  "action": "cut",
+  "reason": "census share"
+ },
+ {
+  "id": "cul-us-non-english-home",
+  "action": "cut",
+  "reason": "census share"
+ },
+ {
+  "id": "cul-websites-english-share",
+  "action": "cut",
+  "reason": "corporate stat"
+ },
+ {
+  "id": "cul-whc-cultural-share",
+  "action": "cut",
+  "reason": "report stat"
+ },
+ {
+  "id": "cul-mongol-empire-land-share",
+  "action": "keep"
+ },
+ {
+  "id": "cul-ming-great-wall-share",
+  "action": "cut",
+  "reason": "confusing, needs survey context"
+ },
+ {
+  "id": "cul-first-folio-comedies",
+  "action": "reword",
+  "prompt": "Of the 36 plays in Shakespeare's First Folio, what percentage are comedies?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-finland-swedish-share",
+  "action": "cut",
+  "reason": "census share"
+ },
+ {
+  "id": "cul-wales-welsh-share",
+  "action": "reword",
+  "prompt": "What percentage of people in Wales can speak Welsh?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-ireland-irish-speakers",
+  "action": "cut",
+  "reason": "census share"
+ },
+ {
+  "id": "cul-ussr-land-share",
+  "action": "cut",
+  "reason": "near-duplicate of empire land shares"
+ },
+ {
+  "id": "cul-indo-european-speakers",
+  "action": "cut",
+  "reason": "specialist linguistics"
+ },
+ {
+  "id": "cul-peru-quechua-share",
+  "action": "cut",
+  "reason": "census share"
+ },
+ {
+  "id": "cul-mexico-indigenous-language",
+  "action": "cut",
+  "reason": "census share"
+ },
+ {
+  "id": "cul-south-africa-zulu-home",
+  "action": "cut",
+  "reason": "census share"
+ },
+ {
+  "id": "cul-achaemenid-population-share",
+  "action": "cut",
+  "reason": "specialist, no intuition"
+ },
+ {
+  "id": "cul-bengali-share-india",
+  "action": "cut",
+  "reason": "census share"
+ },
+ {
+  "id": "cul-swiss-german-share",
+  "action": "cut",
+  "reason": "census share"
+ },
+ {
+  "id": "cul-endangered-languages-share",
+  "action": "cut",
+  "reason": "report stat"
+ },
+ {
+  "id": "cul-africa-languages-share",
+  "action": "cut",
+  "reason": "report stat"
+ },
+ {
+  "id": "cul-niger-congo-languages-share",
+  "action": "cut",
+  "reason": "specialist linguistics"
+ },
+ {
+  "id": "cul-italy-whs-share",
+  "action": "cut",
+  "reason": "report stat"
+ },
+ {
+  "id": "cul-africa-whs-share",
+  "action": "cut",
+  "reason": "report stat"
+ },
+ {
+  "id": "cul-pompeii-excavated-share",
+  "action": "reword",
+  "prompt": "Pompeii covers about 66 hectares. What percentage of it has been excavated?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-louvre-on-display-share",
+  "action": "reword",
+  "prompt": "What percentage of the Louvre's roughly 480,000 works is on public display?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "cul-letter-e-frequency",
+  "action": "reword",
+  "prompt": "In typical English text, what percentage of letters are the letter 'e'?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "eve-fries-medium-kcal",
+  "action": "keep"
+ },
+ {
+  "id": "eve-banana-kcal",
+  "action": "keep"
+ },
+ {
+  "id": "eve-egg-kcal",
+  "action": "keep"
+ },
+ {
+  "id": "eve-coke-330-sugar",
+  "action": "keep"
+ },
+ {
+  "id": "eve-coke-can-us-kcal",
+  "action": "keep"
+ },
+ {
+  "id": "eve-snickers-kcal",
+  "action": "keep"
+ },
+ {
+  "id": "eve-olive-oil-tbsp-kcal",
+  "action": "keep"
+ },
+ {
+  "id": "eve-sugar-100g-kcal",
+  "action": "keep"
+ },
+ {
+  "id": "eve-who-salt-limit",
+  "action": "reword",
+  "prompt": "What is the maximum daily salt intake the WHO recommends for adults, in grams?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "eve-who-fruit-veg",
+  "action": "reword",
+  "prompt": "What is the minimum daily amount of fruit and vegetables the WHO recommends for adults, in grams?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "eve-wheat-production-2022",
+  "action": "cut",
+  "reason": "dry year-specific report stat"
+ },
+ {
+  "id": "eve-potato-production-2022",
+  "action": "cut",
+  "reason": "dry year-specific report stat"
+ },
+ {
+  "id": "eve-banana-production-2022",
+  "action": "cut",
+  "reason": "dry year-specific report stat"
+ },
+ {
+  "id": "eve-coffee-production-2022",
+  "action": "cut",
+  "reason": "dry stat, odd unit"
+ },
+ {
+  "id": "eve-food-waste-2022",
+  "action": "cut",
+  "reason": "policy report stat"
+ },
+ {
+  "id": "eve-us-federal-min-wage",
+  "action": "reword",
+  "prompt": "What is the US federal minimum wage, in US dollars per hour?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "eve-penny-cost-2024",
+  "action": "reword",
+  "prompt": "How many US cents does it cost the US Mint to make one penny?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "eve-dollar-bill-weight",
+  "action": "keep"
+ },
+ {
+  "id": "eve-dollar-bill-lifespan",
+  "action": "reword",
+  "prompt": "On average, how many years does a US $1 bill last in circulation?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "eve-world-gdp-2023",
+  "action": "cut",
+  "reason": "GDP, no intuition"
+ },
+ {
+  "id": "eve-china-gdp-2023",
+  "action": "cut",
+  "reason": "GDP, no intuition"
+ },
+ {
+  "id": "eve-germany-hours-2022",
+  "action": "cut",
+  "reason": "policy stat"
+ },
+ {
+  "id": "eve-mcd-restaurants-2023",
+  "action": "cut",
+  "reason": "corporate store count"
+ },
+ {
+  "id": "eve-channel-tunnel-length",
+  "action": "keep"
+ },
+ {
+  "id": "eve-panama-canal-length",
+  "action": "keep"
+ },
+ {
+  "id": "eve-suez-canal-length",
+  "action": "keep"
+ },
+ {
+  "id": "eve-trans-siberian-length",
+  "action": "keep"
+ },
+ {
+  "id": "eve-gotthard-tunnel-length",
+  "action": "reword",
+  "prompt": "How long is the Gotthard Base Tunnel in Switzerland, the world's longest railway tunnel, in kilometres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "eve-tgv-speed-record",
+  "action": "reword",
+  "prompt": "What is the speed record for a conventional wheeled train, set by a French TGV in 2007, in km/h?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "eve-tokaido-shinkansen-speed",
+  "action": "keep"
+ },
+ {
+  "id": "eve-a380-max-seats",
+  "action": "reword",
+  "prompt": "How many passengers can an Airbus A380 carry at its maximum certified capacity?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "eve-heathrow-passengers-2023",
+  "action": "reword",
+  "prompt": "How many millions of passengers used London Heathrow in 2023?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "eve-world-air-passengers-2023",
+  "action": "reword",
+  "prompt": "How many billion passengers flew on scheduled flights worldwide in 2023?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "eve-london-tube-length",
+  "action": "keep"
+ },
+ {
+  "id": "eve-pct-brazil-coffee",
+  "action": "keep"
+ },
+ {
+  "id": "eve-pct-civ-cocoa",
+  "action": "keep"
+ },
+ {
+  "id": "eve-pct-farmland",
+  "action": "cut",
+  "reason": "duplicate of geo world agri land"
+ },
+ {
+  "id": "eve-pct-ag-employment",
+  "action": "cut",
+  "reason": "dry labour stat"
+ },
+ {
+  "id": "eve-pct-food-waste-share",
+  "action": "cut",
+  "reason": "policy report stat"
+ },
+ {
+  "id": "eve-pct-ag-water",
+  "action": "reword",
+  "prompt": "What percentage of the world's freshwater use goes to agriculture?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "eve-pct-food-ghg",
+  "action": "cut",
+  "reason": "emissions share"
+ },
+ {
+  "id": "eve-pct-india-milk",
+  "action": "keep"
+ },
+ {
+  "id": "eve-pct-sea-trade",
+  "action": "keep"
+ },
+ {
+  "id": "eve-pct-account-ownership",
+  "action": "cut",
+  "reason": "banking policy stat"
+ },
+ {
+  "id": "eve-pct-internet-users",
+  "action": "keep"
+ },
+ {
+  "id": "eve-pct-ev-share-2023",
+  "action": "keep"
+ },
+ {
+  "id": "eve-pct-wfh-us-2022",
+  "action": "cut",
+  "reason": "dated survey figure"
+ },
+ {
+  "id": "eve-pct-lactose",
+  "action": "reword",
+  "prompt": "What percentage of the world's adults have trouble digesting lactose?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "eve-pct-cucumber-water",
+  "action": "keep"
+ },
+ {
+  "id": "eve-pct-potato-water",
+  "action": "keep"
+ },
+ {
+  "id": "eve-pct-milk-chocolate-cocoa",
+  "action": "cut",
+  "reason": "US regulation trivia"
+ },
+ {
+  "id": "eve-pct-us-gdp-share",
+  "action": "cut",
+  "reason": "GDP share"
+ },
+ {
+  "id": "eve-pct-top1-tax",
+  "action": "cut",
+  "reason": "tax share"
+ },
+ {
+  "id": "eve-pct-brazil-soy",
+  "action": "keep"
+ },
+ {
+  "id": "eve-pct-three-cereals",
+  "action": "reword",
+  "prompt": "Rice, wheat and maize together supply what percentage of the world's food calories?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "eve-pct-iran-saffron",
+  "action": "reword",
+  "prompt": "What percentage of the world's saffron is grown in Iran?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "eve-pct-aviation-co2",
+  "action": "cut",
+  "reason": "emissions share"
+ },
+ {
+  "id": "eve-pct-road-ghg",
+  "action": "cut",
+  "reason": "emissions share"
+ },
+ {
+  "id": "eve-pct-us-pet-households",
+  "action": "keep"
+ },
+ {
+  "id": "eve-pct-norway-ev",
+  "action": "keep"
+ },
+ {
+  "id": "eve-pct-dutch-bike",
+  "action": "keep"
+ },
+ {
+  "id": "eve-pct-no-safe-water",
+  "action": "cut",
+  "reason": "grim policy stat"
+ },
+ {
+  "id": "eve-pct-undernourished",
+  "action": "cut",
+  "reason": "grim policy stat"
+ },
+ {
+  "id": "eve-pct-irrigated",
+  "action": "reword",
+  "prompt": "What percentage of the world's cropland is irrigated?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "eve-pct-aquaculture",
+  "action": "reword",
+  "prompt": "What percentage of the world's fish and seafood comes from farming?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "eve-pct-iceberg",
+  "action": "keep"
+ },
+ {
+  "id": "eve-pct-avocado-fat",
+  "action": "keep"
+ },
+ {
+  "id": "geo-nile-length",
+  "action": "keep"
+ },
+ {
+  "id": "geo-everest-height",
+  "action": "reword",
+  "prompt": "How high is Mount Everest above sea level, in metres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-equator-circumference",
+  "action": "keep"
+ },
+ {
+  "id": "geo-kilimanjaro-height",
+  "action": "keep"
+ },
+ {
+  "id": "geo-russia-area",
+  "action": "keep"
+ },
+ {
+  "id": "geo-mount-fuji-height",
+  "action": "keep"
+ },
+ {
+  "id": "geo-antarctica-area",
+  "action": "keep"
+ },
+ {
+  "id": "geo-great-wall-length",
+  "action": "reword",
+  "prompt": "How long are all the Great Wall of China's wall sections combined, in kilometres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-sahara-area",
+  "action": "reword",
+  "prompt": "What is the area of the Sahara Desert, in millions of square kilometres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-challenger-deep-depth",
+  "action": "reword",
+  "prompt": "How deep is the Challenger Deep, the deepest point in the ocean, in metres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-monaco-area",
+  "action": "keep"
+ },
+ {
+  "id": "geo-australia-area",
+  "action": "keep"
+ },
+ {
+  "id": "geo-nigeria-population",
+  "action": "reword",
+  "prompt": "How many people live in Nigeria, in millions?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-brazil-population",
+  "action": "reword",
+  "prompt": "How many people live in Brazil, in millions?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-lake-superior-area",
+  "action": "keep"
+ },
+ {
+  "id": "geo-angel-falls-height",
+  "action": "reword",
+  "prompt": "How tall is Angel Falls in Venezuela, the world's tallest waterfall, in metres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-great-barrier-reef-length",
+  "action": "reword",
+  "prompt": "How long is the Great Barrier Reef, in kilometres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-indonesia-islands",
+  "action": "reword",
+  "prompt": "How many islands does Indonesia have?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-london-sydney-distance",
+  "action": "reword",
+  "prompt": "What is the shortest flying distance from London to Sydney, in kilometres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-greenland-area",
+  "action": "keep"
+ },
+ {
+  "id": "geo-tokyo-urban-population",
+  "action": "reword",
+  "prompt": "How many people live in the Tokyo urban area, in millions?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-danube-length",
+  "action": "keep"
+ },
+ {
+  "id": "geo-lake-baikal-depth",
+  "action": "reword",
+  "prompt": "How deep is Lake Baikal, the deepest lake on Earth, in metres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-canada-coastline",
+  "action": "keep"
+ },
+ {
+  "id": "geo-france-time-zones",
+  "action": "reword",
+  "prompt": "How many time zones does France span, counting its overseas territories?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-ocean-average-depth",
+  "action": "keep"
+ },
+ {
+  "id": "geo-chile-length",
+  "action": "keep"
+ },
+ {
+  "id": "geo-lhasa-elevation",
+  "action": "reword",
+  "prompt": "How high above sea level is the city of Lhasa, in metres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-mont-blanc-height",
+  "action": "keep"
+ },
+ {
+  "id": "geo-greenland-ice-share",
+  "action": "keep"
+ },
+ {
+  "id": "geo-pacific-ocean-share",
+  "action": "keep"
+ },
+ {
+  "id": "geo-atlantic-ocean-share",
+  "action": "keep"
+ },
+ {
+  "id": "geo-india-population-share",
+  "action": "reword",
+  "prompt": "What percentage of the world's population lives in India?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-africa-land-share",
+  "action": "keep"
+ },
+ {
+  "id": "geo-england-population-share",
+  "action": "reword",
+  "prompt": "What percentage of the UK's population lives in England?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-russia-asia-share",
+  "action": "reword",
+  "prompt": "What percentage of Russia's land area lies in Asia?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-japan-forest-share",
+  "action": "reword",
+  "prompt": "What percentage of Japan is covered by forest?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-japan-mountain-share",
+  "action": "cut",
+  "reason": "vague, near-duplicate of forest share"
+ },
+ {
+  "id": "geo-nz-north-island-share",
+  "action": "reword",
+  "prompt": "What percentage of New Zealand's population lives on the North Island?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-earth-land-ice-share",
+  "action": "reword",
+  "prompt": "What percentage of Earth's land is covered by glaciers and ice sheets?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-amazon-brazil-share",
+  "action": "reword",
+  "prompt": "What percentage of the Amazon rainforest is in Brazil?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-antarctica-land-share",
+  "action": "cut",
+  "reason": "near-duplicate of Antarctica area"
+ },
+ {
+  "id": "geo-netherlands-below-sea-level",
+  "action": "keep"
+ },
+ {
+  "id": "geo-coastal-population-share",
+  "action": "reword",
+  "prompt": "What percentage of the world's population lives within 100 km of the coast?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-australia-arid-share",
+  "action": "cut",
+  "reason": "vague classification"
+ },
+ {
+  "id": "geo-india-agri-land-share",
+  "action": "cut",
+  "reason": "near-duplicate of world agri share"
+ },
+ {
+  "id": "geo-world-agri-land-share",
+  "action": "reword",
+  "prompt": "What percentage of the world's land is used for farming (crops and pasture)?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-ontario-population-share",
+  "action": "reword",
+  "prompt": "What percentage of Canada's population lives in Ontario?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-moscow-population-share",
+  "action": "reword",
+  "prompt": "What percentage of Russia's population lives in Moscow?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-seoul-capital-area-share",
+  "action": "reword",
+  "prompt": "What percentage of South Korea's population lives in the Seoul Capital Area?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-java-population-share",
+  "action": "reword",
+  "prompt": "What percentage of Indonesia's population lives on the island of Java?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-western-australia-area-share",
+  "action": "keep"
+ },
+ {
+  "id": "geo-nunavut-area-share",
+  "action": "reword",
+  "prompt": "What percentage of Canada's total area is Nunavut?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-us-federal-land-share",
+  "action": "reword",
+  "prompt": "What percentage of US land is owned by the federal government?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-arctic-ocean-share",
+  "action": "keep"
+ },
+ {
+  "id": "geo-ulaanbaatar-population-share",
+  "action": "cut",
+  "reason": "near-duplicate capital-share question"
+ },
+ {
+  "id": "geo-nz-renewable-electricity",
+  "action": "cut",
+  "reason": "energy policy stat"
+ },
+ {
+  "id": "geo-canada-freshwater-share",
+  "action": "reword",
+  "prompt": "What percentage of Canada's area is covered by fresh water?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-turkey-europe-share",
+  "action": "reword",
+  "prompt": "What percentage of Turkey's land area is in Europe?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-freshwater-in-ice-share",
+  "action": "reword",
+  "prompt": "What percentage of the world's fresh water is locked in glaciers and ice caps?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "geo-finland-lake-share",
+  "action": "cut",
+  "reason": "dry, hard to picture"
+ },
+ {
+  "id": "geo-reykjavik-area-share",
+  "action": "cut",
+  "reason": "near-duplicate capital-share question"
+ },
+ {
+  "id": "geo-baikal-freshwater-share",
+  "action": "reword",
+  "prompt": "What percentage of the world's liquid surface fresh water is in Lake Baikal?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-heartbeats-per-day",
+  "action": "reword",
+  "prompt": "How many times does an adult heart beat in one day?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-small-intestine-length",
+  "action": "reword",
+  "prompt": "How long is an adult's small intestine, in metres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-blood-vessel-length",
+  "action": "reword",
+  "prompt": "Laid end to end, how long would all the blood vessels in an adult body be, in kilometres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-skin-surface-area",
+  "action": "reword",
+  "prompt": "What is the total skin surface area of an adult, in square metres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-blood-pumped-per-day",
+  "action": "reword",
+  "prompt": "How many litres of blood does an adult heart pump in one day?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-who-activity-minutes",
+  "action": "cut",
+  "reason": "guideline recall"
+ },
+ {
+  "id": "hea-brain-weight",
+  "action": "keep"
+ },
+ {
+  "id": "hea-brain-neurons",
+  "action": "reword",
+  "prompt": "How many neurons are in the human brain, in billions?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-red-blood-cells-per-second",
+  "action": "reword",
+  "prompt": "How many red blood cells does the body make every second, in millions?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-dutch-male-height",
+  "action": "reword",
+  "prompt": "What is the average height of adult men in the Netherlands, in centimetres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-world-life-expectancy",
+  "action": "reword",
+  "prompt": "What is the average life expectancy at birth worldwide, in years?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-japan-life-expectancy",
+  "action": "reword",
+  "prompt": "What is the average life expectancy at birth in Japan, in years?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-world-population",
+  "action": "reword",
+  "prompt": "What is the world's population, in billions?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-world-median-age",
+  "action": "reword",
+  "prompt": "What is the median age of the world's population, in years?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-world-fertility-rate",
+  "action": "cut",
+  "reason": "dry demographic stat"
+ },
+ {
+  "id": "hea-bolt-100m-record",
+  "action": "reword",
+  "prompt": "What is the men's 100 metres world record, in seconds?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-max-heart-rate-40",
+  "action": "reword",
+  "prompt": "Using the standard formula, what is the maximum heart rate of a 40-year-old, in beats per minute?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-daily-calories-man",
+  "action": "cut",
+  "reason": "guideline recall"
+ },
+ {
+  "id": "hea-dna-length-per-cell",
+  "action": "reword",
+  "prompt": "If stretched out, how long is the DNA in a single human cell, in metres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "hea-human-cell-count",
+  "action": "reword",
+  "prompt": "How many cells are in a typical adult human body, in trillions?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-total-lung-capacity",
+  "action": "reword",
+  "prompt": "How much air can an adult man's lungs hold at full capacity, in litres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-scalp-hair-count",
+  "action": "reword",
+  "prompt": "How many hairs are on a typical adult human scalp?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-hair-growth-rate",
+  "action": "reword",
+  "prompt": "How fast does scalp hair grow, in centimetres per month?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-fingernail-growth",
+  "action": "reword",
+  "prompt": "How much does a fingernail grow per month, in millimetres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-breath-hold-record",
+  "action": "reword",
+  "prompt": "What is the world record for holding your breath after breathing pure oxygen, in minutes?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-bolt-top-speed",
+  "action": "reword",
+  "prompt": "How fast was Usain Bolt running at his peak in his 2009 world-record 100 m, in km/h?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-oldest-person-age",
+  "action": "reword",
+  "prompt": "How old was Jeanne Calment, the oldest person with a verified age, when she died, in years?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-blinks-per-minute",
+  "action": "reword",
+  "prompt": "How many times does an adult blink per minute, on average?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-global-daily-steps",
+  "action": "cut",
+  "reason": "dated study, odd"
+ },
+ {
+  "id": "hea-normal-systolic-bp",
+  "action": "reword",
+  "prompt": "Normal adult systolic blood pressure (the top number) is below how many mmHg?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-newborn-birth-weight",
+  "action": "reword",
+  "prompt": "What is the average birth weight of a full-term baby, in kilograms?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-lung-alveoli-count",
+  "action": "reword",
+  "prompt": "How many alveoli (tiny air sacs) are in an adult's two lungs, in millions?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-recommended-sleep-hours",
+  "action": "reword",
+  "prompt": "What is the minimum number of hours of sleep per night recommended for adults?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-tallest-man-height",
+  "action": "keep"
+ },
+ {
+  "id": "hea-who-salt-limit",
+  "action": "reword",
+  "prompt": "The WHO says adults should eat less than how many grams of salt per day?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-colour-blind-men",
+  "action": "keep"
+ },
+ {
+  "id": "hea-brain-energy-share",
+  "action": "reword",
+  "prompt": "What percentage of your resting energy use goes to the brain?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-brain-body-weight-share",
+  "action": "reword",
+  "prompt": "What percentage of your body weight is your brain?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-world-urban-share",
+  "action": "cut",
+  "reason": "dated report stat"
+ },
+ {
+  "id": "hea-adults-overweight",
+  "action": "cut",
+  "reason": "policy report stat"
+ },
+ {
+  "id": "hea-world-over-65",
+  "action": "cut",
+  "reason": "dated demographic stat"
+ },
+ {
+  "id": "hea-world-under-15",
+  "action": "cut",
+  "reason": "dated demographic stat"
+ },
+ {
+  "id": "hea-male-births-share",
+  "action": "reword",
+  "prompt": "What percentage of babies worldwide are born male?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-adults-inactive",
+  "action": "cut",
+  "reason": "policy report stat"
+ },
+ {
+  "id": "hea-us-rh-positive",
+  "action": "reword",
+  "prompt": "What percentage of Americans have Rh-positive blood (the \"+\" in A+, O+ and so on)?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-skeletal-muscle-share",
+  "action": "reword",
+  "prompt": "What percentage of an adult man's body mass is skeletal muscle?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-adults-hypertension",
+  "action": "cut",
+  "reason": "disease burden"
+ },
+ {
+  "id": "hea-adults-diabetes",
+  "action": "cut",
+  "reason": "disease burden"
+ },
+ {
+  "id": "hea-tobacco-users",
+  "action": "cut",
+  "reason": "policy report stat"
+ },
+ {
+  "id": "hea-preterm-births",
+  "action": "cut",
+  "reason": "medical stat, grim"
+ },
+ {
+  "id": "hea-caesarean-share",
+  "action": "cut",
+  "reason": "dated medical stat"
+ },
+ {
+  "id": "hea-us-short-sleep",
+  "action": "cut",
+  "reason": "dated survey stat"
+ },
+ {
+  "id": "hea-adult-literacy",
+  "action": "cut",
+  "reason": "policy report stat"
+ },
+ {
+  "id": "hea-body-oxygen-mass",
+  "action": "reword",
+  "prompt": "What percentage of the human body's mass is oxygen?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-cardiac-output-brain",
+  "action": "cut",
+  "reason": "specialist knowledge"
+ },
+ {
+  "id": "hea-free-sugar-limit",
+  "action": "cut",
+  "reason": "policy guideline"
+ },
+ {
+  "id": "hea-asia-population-share",
+  "action": "reword",
+  "prompt": "What percentage of the world's population lives in Asia?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-adult-cavities",
+  "action": "reword",
+  "prompt": "What percentage of US adults aged 20-64 have had at least one cavity?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-dtp3-coverage",
+  "action": "cut",
+  "reason": "policy report stat"
+ },
+ {
+  "id": "hea-safe-drinking-water",
+  "action": "cut",
+  "reason": "policy report stat"
+ },
+ {
+  "id": "hea-lactose-malabsorption",
+  "action": "reword",
+  "prompt": "What percentage of the world's adults cannot properly digest lactose?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-everest-oxygen-pressure",
+  "action": "reword",
+  "prompt": "Compared with sea level, what percentage of air pressure is there at the summit of Mount Everest?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-adults-obese",
+  "action": "cut",
+  "reason": "policy report stat"
+ },
+ {
+  "id": "hea-adolescent-inactivity",
+  "action": "cut",
+  "reason": "policy report stat"
+ },
+ {
+  "id": "hea-hearing-loss-share",
+  "action": "reword",
+  "prompt": "What percentage of the world's people live with some hearing loss?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-exclusive-breastfeeding",
+  "action": "cut",
+  "reason": "policy report stat"
+ },
+ {
+  "id": "hea-blood-body-weight",
+  "action": "reword",
+  "prompt": "What percentage of an adult's body weight is blood?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "hea-us-adult-obesity",
+  "action": "cut",
+  "reason": "dated disease stat"
+ },
+ {
+  "id": "hea-us-twin-births",
+  "action": "cut",
+  "reason": "dated stat"
+ },
+ {
+  "id": "hea-japan-over-65",
+  "action": "cut",
+  "reason": "dated stat"
+ },
+ {
+  "id": "nat-blue-whale-length",
+  "action": "reword",
+  "prompt": "How long can a blue whale grow, in metres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-elephant-male-weight",
+  "action": "reword",
+  "prompt": "How much does an adult male African bush elephant weigh, in kilograms?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-cheetah-speed",
+  "action": "reword",
+  "prompt": "How fast can a cheetah run, in km/h?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-peregrine-dive",
+  "action": "reword",
+  "prompt": "How fast can a peregrine falcon dive, in km/h, at its fastest recorded speed?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-bowhead-lifespan",
+  "action": "reword",
+  "prompt": "How long can a bowhead whale live, in years?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-giraffe-height",
+  "action": "reword",
+  "prompt": "How tall can an adult male giraffe grow, in metres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-human-genome-size",
+  "action": "cut",
+  "reason": "specialist knowledge"
+ },
+ {
+  "id": "nat-bee-hummingbird-mass",
+  "action": "reword",
+  "prompt": "How much does a bee hummingbird, the world's smallest bird, weigh, in grams?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-honeybee-wingbeats",
+  "action": "reword",
+  "prompt": "How many times per second does a honeybee beat its wings?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-hyperion-height",
+  "action": "reword",
+  "prompt": "How tall is Hyperion, the tallest known living tree, in metres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-bristlecone-age",
+  "action": "reword",
+  "prompt": "How old is Methuselah, the oldest known bristlecone pine, in years?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-elephant-gestation",
+  "action": "reword",
+  "prompt": "How long is an African elephant's pregnancy, in months?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-ostrich-speed",
+  "action": "reword",
+  "prompt": "How fast can an ostrich run, in km/h?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-bird-species-count",
+  "action": "reword",
+  "prompt": "About how many bird species are there in the world?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-emperor-penguin-dive",
+  "action": "reword",
+  "prompt": "How deep can an emperor penguin dive, in metres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-cuvier-dive",
+  "action": "reword",
+  "prompt": "How deep has a Cuvier's beaked whale dived, the deepest dive of any mammal, in metres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-whale-shark-length",
+  "action": "reword",
+  "prompt": "How long can a whale shark, the largest fish, grow, in metres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-arctic-tern-migration",
+  "action": "reword",
+  "prompt": "How far does an Arctic tern fly on its annual round-trip migration, in kilometres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-monarch-migration",
+  "action": "reword",
+  "prompt": "How far do eastern North American monarch butterflies fly to reach Mexico, in kilometres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-lion-male-weight",
+  "action": "reword",
+  "prompt": "How much does an adult male lion weigh, in kilograms?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-trees-on-earth",
+  "action": "reword",
+  "prompt": "How many trillion trees are there on Earth?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-bamboo-growth",
+  "action": "reword",
+  "prompt": "How much can a bamboo plant grow in 24 hours, at the fastest recorded rate, in centimetres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-koala-sleep",
+  "action": "reword",
+  "prompt": "How many hours a day does a koala sleep?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-pando-stems",
+  "action": "reword",
+  "prompt": "How many genetically identical stems make up Pando, the giant aspen colony in Utah?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-panda-newborn",
+  "action": "reword",
+  "prompt": "How much does a newborn giant panda weigh, in grams?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-gbr-reef-count",
+  "action": "keep"
+ },
+ {
+  "id": "nat-brain-neurons",
+  "action": "reword",
+  "prompt": "How many billion neurons are in the adult human brain?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-komodo-length",
+  "action": "reword",
+  "prompt": "How long can a Komodo dragon grow, in metres?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-capybara-weight",
+  "action": "reword",
+  "prompt": "How much does an adult capybara, the largest rodent, weigh, in kilograms?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-ocean-oxygen",
+  "action": "cut",
+  "reason": "confusing convention"
+ },
+ {
+  "id": "nat-watermelon-water",
+  "action": "reword",
+  "prompt": "What percentage of a watermelon's weight is water?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-atmosphere-oxygen",
+  "action": "reword",
+  "prompt": "What percentage of Earth's atmosphere is oxygen, by volume?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-atmosphere-nitrogen",
+  "action": "reword",
+  "prompt": "What percentage of Earth's atmosphere is nitrogen, by volume?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-brain-oxygen-use",
+  "action": "cut",
+  "reason": "near-duplicate of brain energy"
+ },
+ {
+  "id": "nat-reef-species-share",
+  "action": "reword",
+  "prompt": "Coral reefs cover under 1% of the ocean floor. What percentage of marine species depend on them?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-bat-share-mammals",
+  "action": "keep"
+ },
+ {
+  "id": "nat-rodent-share-mammals",
+  "action": "keep"
+ },
+ {
+  "id": "nat-animal-pollinated",
+  "action": "cut",
+  "reason": "report stat"
+ },
+ {
+  "id": "nat-crops-pollinators",
+  "action": "cut",
+  "reason": "report stat"
+ },
+ {
+  "id": "nat-iucn-threatened",
+  "action": "cut",
+  "reason": "dated report stat"
+ },
+ {
+  "id": "nat-amphibians-threatened",
+  "action": "cut",
+  "reason": "dated report stat"
+ },
+ {
+  "id": "nat-apple-water",
+  "action": "reword",
+  "prompt": "What percentage of an apple's weight is water?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-banana-water",
+  "action": "reword",
+  "prompt": "What percentage of a banana's weight is water?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-plant-biomass",
+  "action": "reword",
+  "prompt": "What percentage of the weight of all living things on Earth is plants?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-bacteria-biomass",
+  "action": "cut",
+  "reason": "specialist knowledge"
+ },
+ {
+  "id": "nat-livestock-mammal-biomass",
+  "action": "reword",
+  "prompt": "What percentage of the weight of all mammals on Earth is livestock such as cattle and pigs?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-poultry-bird-biomass",
+  "action": "reword",
+  "prompt": "What percentage of the weight of all birds on Earth is domestic poultry such as chickens?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-genome-coding",
+  "action": "cut",
+  "reason": "specialist knowledge"
+ },
+ {
+  "id": "nat-coral-bleaching",
+  "action": "cut",
+  "reason": "dated report stat"
+ },
+ {
+  "id": "nat-land-protected",
+  "action": "cut",
+  "reason": "policy stat"
+ },
+ {
+  "id": "nat-fish-overfished",
+  "action": "cut",
+  "reason": "policy stat"
+ },
+ {
+  "id": "nat-marine-undescribed",
+  "action": "cut",
+  "reason": "dated estimate"
+ },
+ {
+  "id": "nat-solitary-bees",
+  "action": "reword",
+  "prompt": "What percentage of bee species live alone rather than in colonies?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "nat-skeleton-weight",
+  "action": "reword",
+  "prompt": "What percentage of an adult human's body weight is the skeleton?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "sci-moon-distance",
+  "action": "reword",
+  "prompt": "How far away is the Moon, on average, in km?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "sci-sunlight-travel-time",
+  "action": "reword",
+  "prompt": "How many minutes does sunlight take to reach Earth?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "sci-venus-day",
+  "action": "reword",
+  "prompt": "How many Earth days does Venus take to spin once on its axis?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "sci-mars-year",
+  "action": "reword",
+  "prompt": "How many Earth days does Mars take to orbit the Sun?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "sci-jupiter-diameter",
+  "action": "reword",
+  "prompt": "What is Jupiter's diameter at the equator, in km?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "sci-speed-of-sound",
+  "action": "reword",
+  "prompt": "How fast does sound travel in dry air at 20 °C, in metres per second?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "sci-sun-surface-temp",
+  "action": "reword",
+  "prompt": "What is the temperature of the Sun's surface, in kelvin?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "sci-venus-surface-temp",
+  "action": "keep"
+ },
+ {
+  "id": "sci-saturn-moons",
+  "action": "reword",
+  "prompt": "How many confirmed moons does Saturn have?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "sci-earth-in-moon-masses",
+  "action": "reword",
+  "prompt": "How many Moons would it take to equal Earth's mass?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "sci-sun-diameter-earths",
+  "action": "reword",
+  "prompt": "How many Earths, side by side, would it take to span the Sun's diameter?",
+  "reason": "tighten wording"
+ },
+ {
+  "id": "sci-proxima-distance",
+  "action": "keep"
+ },
+ {
+  "id": "sci-earth-escape-velocity",
+  "action": "keep"
+ },
+ {
+  "id": "sci-mars-sol",
+  "action": "keep"
+ },
+ {
+  "id": "sci-earth-age",
+  "action": "keep"
+ },
+ {
+  "id": "sci-speed-of-light",
+  "action": "keep"
+ },
+ {
+  "id": "sci-confirmed-exoplanets",
+  "action": "cut",
+  "reason": "dated figure"
+ },
+ {
+  "id": "sci-hottest-temp",
+  "action": "reword",
+  "prompt": "What is the hottest air temperature ever reliably recorded on Earth, in °C?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "sci-jupiter-day",
+  "action": "keep"
+ },
+ {
+  "id": "sci-iron-melting",
+  "action": "keep"
+ },
+ {
+  "id": "sci-elements-count",
+  "action": "keep"
+ },
+ {
+  "id": "sci-equator-rotation-speed",
+  "action": "keep"
+ },
+ {
+  "id": "sci-earth-orbital-speed",
+  "action": "keep"
+ },
+ {
+  "id": "sci-jwst-mirror",
+  "action": "keep"
+ },
+ {
+  "id": "sci-pluto-diameter",
+  "action": "keep"
+ },
+ {
+  "id": "sci-light-year-km",
+  "action": "keep"
+ },
+ {
+  "id": "sci-moonlight-delay",
+  "action": "keep"
+ },
+ {
+  "id": "sci-moonwalkers",
+  "action": "keep"
+ },
+ {
+  "id": "sci-cmb-temperature",
+  "action": "keep"
+ },
+ {
+  "id": "sci-mercury-year",
+  "action": "keep"
+ },
+ {
+  "id": "sci-neptune-year",
+  "action": "keep"
+ },
+ {
+  "id": "sci-moon-gravity",
+  "action": "reword",
+  "prompt": "How strong is gravity on the Moon's surface, as a percentage of Earth's?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "sci-mars-size",
+  "action": "keep"
+ },
+ {
+  "id": "sci-moon-size",
+  "action": "keep"
+ },
+ {
+  "id": "sci-earth-albedo",
+  "action": "cut",
+  "reason": "specialist"
+ },
+ {
+  "id": "sci-antarctica-ice",
+  "action": "keep"
+ },
+ {
+  "id": "sci-sun-hydrogen",
+  "action": "keep"
+ },
+ {
+  "id": "sci-sun-helium",
+  "action": "cut",
+  "reason": "near-duplicate"
+ },
+ {
+  "id": "sci-dark-energy",
+  "action": "keep"
+ },
+ {
+  "id": "sci-dark-matter",
+  "action": "keep"
+ },
+ {
+  "id": "sci-ordinary-matter",
+  "action": "keep"
+ },
+ {
+  "id": "sci-crust-oxygen",
+  "action": "keep"
+ },
+ {
+  "id": "sci-crust-silicon",
+  "action": "cut",
+  "reason": "near-duplicate, specialist"
+ },
+ {
+  "id": "sci-crust-aluminium",
+  "action": "cut",
+  "reason": "near-duplicate, specialist"
+ },
+ {
+  "id": "sci-core-mass",
+  "action": "cut",
+  "reason": "specialist"
+ },
+ {
+  "id": "sci-moon-visible",
+  "action": "cut",
+  "reason": "confusing convention"
+ },
+ {
+  "id": "sci-mars-co2",
+  "action": "keep"
+ },
+ {
+  "id": "sci-water-oxygen-mass",
+  "action": "keep"
+ },
+ {
+  "id": "sci-moon-albedo",
+  "action": "cut",
+  "reason": "specialist"
+ },
+ {
+  "id": "sci-seawater-salinity",
+  "action": "reword",
+  "prompt": "What percentage of seawater, by mass, is dissolved salt?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "sci-mars-gravity",
+  "action": "keep"
+ },
+ {
+  "id": "sci-jupiter-planet-mass",
+  "action": "reword",
+  "prompt": "Jupiter makes up what percentage of the combined mass of all the planets?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "sci-mantle-volume",
+  "action": "cut",
+  "reason": "specialist"
+ },
+ {
+  "id": "sci-universe-hydrogen",
+  "action": "keep"
+ },
+ {
+  "id": "sci-troposphere-mass",
+  "action": "cut",
+  "reason": "specialist"
+ },
+ {
+  "id": "sci-venus-size",
+  "action": "keep"
+ },
+ {
+  "id": "sci-jupiter-hydrogen",
+  "action": "cut",
+  "reason": "near-duplicate"
+ },
+ {
+  "id": "sci-moon-mass-share",
+  "action": "keep"
+ },
+ {
+  "id": "sci-jupiter-vs-sun",
+  "action": "keep"
+ },
+ {
+  "id": "tec-ps5-us-launch-price",
+  "action": "keep"
+ },
+ {
+  "id": "tec-switch2-us-launch-price",
+  "action": "keep"
+ },
+ {
+  "id": "tec-minecraft-copies-sold",
+  "action": "cut",
+  "reason": "dated figure"
+ },
+ {
+  "id": "tec-wii-sports-copies",
+  "action": "reword",
+  "prompt": "How many copies of Wii Sports have been sold worldwide, in millions?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-ps2-units-sold",
+  "action": "reword",
+  "prompt": "How many PlayStation 2 consoles were sold worldwide, in millions?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-titanic-runtime",
+  "action": "reword",
+  "prompt": "How long is the 1997 film Titanic, in minutes?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-barbie-worldwide-gross",
+  "action": "keep"
+ },
+ {
+  "id": "tec-spotify-premium-subs-2023",
+  "action": "cut",
+  "reason": "corporate, dated"
+ },
+ {
+  "id": "tec-netflix-subscribers-2023",
+  "action": "cut",
+  "reason": "corporate, dated"
+ },
+ {
+  "id": "tec-iphone-2007-launch-price",
+  "action": "keep"
+ },
+ {
+  "id": "tec-original-ipod-storage",
+  "action": "keep"
+ },
+ {
+  "id": "tec-intel-4004-transistors",
+  "action": "keep"
+ },
+ {
+  "id": "tec-google-searches-per-year-2025",
+  "action": "cut",
+  "reason": "corporate"
+ },
+ {
+  "id": "tec-bolt-100m-record",
+  "action": "keep"
+ },
+ {
+  "id": "tec-fifa-pitch-length",
+  "action": "reword",
+  "prompt": "How long is a football pitch for international matches, in metres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-basketball-hoop-height",
+  "action": "keep"
+ },
+ {
+  "id": "tec-marathon-distance-km",
+  "action": "reword",
+  "prompt": "How long is an Olympic marathon, in kilometres?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-isner-mahut-duration",
+  "action": "keep"
+ },
+ {
+  "id": "tec-paris-2024-events",
+  "action": "keep"
+ },
+ {
+  "id": "tec-world-cup-2022-goals",
+  "action": "keep"
+ },
+ {
+  "id": "tec-super-bowl-lviii-viewers",
+  "action": "reword",
+  "prompt": "How many people in the US watched Super Bowl LVIII on average, in millions?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-messi-ballon-dor-count",
+  "action": "reword",
+  "prompt": "How many Ballon d'Or awards has Lionel Messi won?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-phelps-olympic-medals",
+  "action": "keep"
+ },
+ {
+  "id": "tec-narendra-modi-stadium-capacity",
+  "action": "reword",
+  "prompt": "How many seats does the world's largest cricket stadium, Narendra Modi Stadium, have, in thousands?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-lara-test-record",
+  "action": "keep"
+ },
+ {
+  "id": "tec-beatles-hot-100-number-ones",
+  "action": "keep"
+ },
+ {
+  "id": "tec-oppenheimer-oscars",
+  "action": "keep"
+ },
+ {
+  "id": "tec-bohemian-rhapsody-length",
+  "action": "keep"
+ },
+ {
+  "id": "tec-lp-record-rpm",
+  "action": "reword",
+  "prompt": "At what speed does a standard vinyl LP spin, in rpm?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-macintosh-1984-price",
+  "action": "keep"
+ },
+ {
+  "id": "tec-game-boy-us-launch-price",
+  "action": "keep"
+ },
+ {
+  "id": "tec-super-mario-bros-nes-sales",
+  "action": "reword",
+  "prompt": "How many copies of the original Super Mario Bros. for the NES have been sold, in millions?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-golf-hole-diameter",
+  "action": "keep"
+ },
+ {
+  "id": "tec-mlb-pitching-distance",
+  "action": "keep"
+ },
+ {
+  "id": "tec-nba-three-point-distance",
+  "action": "keep"
+ },
+ {
+  "id": "tec-mobile-web-traffic-2023",
+  "action": "cut",
+  "reason": "dry stat, dated"
+ },
+ {
+  "id": "tec-android-share-2023",
+  "action": "cut",
+  "reason": "market share"
+ },
+ {
+  "id": "tec-chrome-browser-share-2023",
+  "action": "cut",
+  "reason": "market share"
+ },
+ {
+  "id": "tec-pew-youtube-2023",
+  "action": "cut",
+  "reason": "survey"
+ },
+ {
+  "id": "tec-pew-facebook-2023",
+  "action": "cut",
+  "reason": "survey"
+ },
+ {
+  "id": "tec-pew-smartphone-2023",
+  "action": "cut",
+  "reason": "survey"
+ },
+ {
+  "id": "tec-paris-2024-women-athletes",
+  "action": "reword",
+  "prompt": "What percentage of athletes at the Paris 2024 Olympics were women?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-google-search-share-2023",
+  "action": "cut",
+  "reason": "market share"
+ },
+ {
+  "id": "tec-curry-ft-pct",
+  "action": "reword",
+  "prompt": "What is Stephen Curry's career NBA free-throw percentage?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-shaq-ft-pct",
+  "action": "reword",
+  "prompt": "What was Shaquille O'Neal's career NBA free-throw percentage?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-google-new-queries",
+  "action": "cut",
+  "reason": "corporate trivia"
+ },
+ {
+  "id": "tec-wordpress-sites",
+  "action": "reword",
+  "prompt": "What percentage of all websites run on WordPress?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-pew-chatgpt-2025",
+  "action": "cut",
+  "reason": "survey, dated"
+ },
+ {
+  "id": "tec-ifpi-streaming-share-2023",
+  "action": "cut",
+  "reason": "industry report"
+ },
+ {
+  "id": "tec-english-web-content",
+  "action": "cut",
+  "reason": "dry stat"
+ },
+ {
+  "id": "tec-esa-women-gamers-2023",
+  "action": "reword",
+  "prompt": "What percentage of US video game players are women?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-nielsen-streaming-share-2025",
+  "action": "cut",
+  "reason": "survey, dated"
+ },
+ {
+  "id": "tec-federer-win-pct",
+  "action": "reword",
+  "prompt": "What was Roger Federer's career win percentage in ATP Tour matches?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-mayweather-ko-pct",
+  "action": "reword",
+  "prompt": "Floyd Mayweather retired 50-0 as a boxer. What percentage of those wins were knockouts?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-brady-completion-pct",
+  "action": "reword",
+  "prompt": "What was Tom Brady's career NFL pass completion percentage?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-apple-iphone-revenue-share",
+  "action": "cut",
+  "reason": "corporate"
+ },
+ {
+  "id": "tec-alphabet-ads-share",
+  "action": "cut",
+  "reason": "corporate"
+ },
+ {
+  "id": "tec-pew-instagram-2023",
+  "action": "cut",
+  "reason": "survey"
+ },
+ {
+  "id": "tec-pew-teens-video-games",
+  "action": "cut",
+  "reason": "survey"
+ },
+ {
+  "id": "tec-pew-whatsapp-2023",
+  "action": "cut",
+  "reason": "survey"
+ },
+ {
+  "id": "tec-jordan-fg-pct",
+  "action": "reword",
+  "prompt": "What was Michael Jordan's career NBA field-goal percentage?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-bitcoin-mined-2024",
+  "action": "reword",
+  "prompt": "What percentage of bitcoin's 21 million coin limit has been mined?",
+  "reason": "plainer wording"
+ },
+ {
+  "id": "tec-newzoo-mobile-share-2023",
+  "action": "cut",
+  "reason": "industry report"
+ },
+ {
+  "id": "tec-windows-desktop-share-2023",
+  "action": "cut",
+  "reason": "market share"
+ },
+ {
+  "id": "tec-itu-ldc-internet-2024",
+  "action": "cut",
+  "reason": "policy report"
+ },
+ {
+  "id": "tec-spotify-premium-share-2023",
+  "action": "cut",
+  "reason": "corporate"
+ },
+ {
+  "id": "tec-aws-revenue-share-2023",
+  "action": "cut",
+  "reason": "corporate"
+ },
+ {
+  "id": "tec-nvidia-datacenter-share-fy2024",
+  "action": "cut",
+  "reason": "corporate"
+ },
+ {
+  "id": "tec-aws-cloud-share-2023",
+  "action": "cut",
+  "reason": "market share"
+ },
+ {
+  "id": "s-seafloor",
+  "action": "cut",
+  "reason": "anchor test: No intuition for seafloor mapping"
+ },
+ {
+  "id": "cul-cologne-cathedral-years",
+  "action": "cut",
+  "reason": "anchor test: Dates given; trivial arithmetic"
+ },
+ {
+  "id": "cul-sydney-opera-house-years",
+  "action": "cut",
+  "reason": "anchor test: Dates given; trivial arithmetic"
+ },
+ {
+  "id": "cul-pisa-tower-build-years",
+  "action": "cut",
+  "reason": "anchor test: Dates given; trivial arithmetic"
+ },
+ {
+  "id": "cul-hundred-years-war-length",
+  "action": "cut",
+  "reason": "anchor test: Dates given; trivial arithmetic"
+ },
+ {
+  "id": "cul-louis-xiv-reign",
+  "action": "cut",
+  "reason": "anchor test: Dates given; trivial arithmetic"
+ },
+ {
+  "id": "cul-ottoman-empire-duration",
+  "action": "cut",
+  "reason": "anchor test: Dates given; trivial arithmetic"
+ },
+ {
+  "id": "cul-pyramid-to-cleopatra-gap",
+  "action": "cut",
+  "reason": "anchor test: Dates given; trivial arithmetic"
+ },
+ {
+  "id": "cul-sistine-ceiling-years",
+  "action": "cut",
+  "reason": "anchor test: Dates given; trivial arithmetic"
+ },
+ {
+  "id": "cul-cage-aslsp-duration",
+  "action": "cut",
+  "reason": "anchor test: Dates given; trivial arithmetic"
+ },
+ {
+  "id": "cul-pantheon-dome-diameter",
+  "action": "cut",
+  "reason": "anchor test: Obscure building measurement"
+ },
+ {
+  "id": "cul-machu-picchu-elevation",
+  "action": "cut",
+  "reason": "anchor test: Specialist elevation figure"
+ },
+ {
+  "id": "cul-forbidden-city-area",
+  "action": "cut",
+  "reason": "anchor test: Hectares unfamiliar; obscure"
+ },
+ {
+  "id": "cul-hall-of-mirrors-count",
+  "action": "cut",
+  "reason": "anchor test: Obscure count"
+ },
+ {
+  "id": "cul-borobudur-buddhas",
+  "action": "cut",
+  "reason": "anchor test: Obscure temple count"
+ },
+ {
+  "id": "cul-terracotta-army-soldiers",
+  "action": "cut",
+  "reason": "anchor test: Obscure archaeological count"
+ },
+ {
+  "id": "cul-rosetta-stone-weight",
+  "action": "cut",
+  "reason": "anchor test: Obscure artifact weight"
+ },
+ {
+  "id": "cul-bayeux-tapestry-length",
+  "action": "cut",
+  "reason": "anchor test: Player-rejected; unpicturable"
+ },
+ {
+  "id": "cul-tale-of-genji-chapters",
+  "action": "cut",
+  "reason": "anchor test: Obscure literature trivia"
+ },
+ {
+  "id": "cul-guernica-width",
+  "action": "cut",
+  "reason": "anchor test: Obscure artwork size"
+ },
+ {
+  "id": "cul-divine-comedy-lines",
+  "action": "cut",
+  "reason": "anchor test: Obscure literature count"
+ },
+ {
+  "id": "cul-war-and-peace-words",
+  "action": "cut",
+  "reason": "anchor test: Book word count; no anchor"
+ },
+ {
+  "id": "cul-hawaiian-alphabet-letters",
+  "action": "cut",
+  "reason": "anchor test: Obscure alphabet trivia"
+ },
+ {
+  "id": "cul-png-languages",
+  "action": "cut",
+  "reason": "anchor test: Obscure country linguistics"
+ },
+ {
+  "id": "cul-jouyou-kanji-count",
+  "action": "cut",
+  "reason": "anchor test: Specialist language list"
+ },
+ {
+  "id": "cul-mongol-empire-land-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure historical share"
+ },
+ {
+  "id": "cul-first-folio-comedies",
+  "action": "cut",
+  "reason": "anchor test: Specialist literary classification"
+ },
+ {
+  "id": "cul-wales-welsh-share",
+  "action": "cut",
+  "reason": "anchor test: Niche demographic"
+ },
+ {
+  "id": "cul-pompeii-excavated-share",
+  "action": "cut",
+  "reason": "anchor test: Specialist archaeology figure"
+ },
+ {
+  "id": "cul-louvre-on-display-share",
+  "action": "cut",
+  "reason": "anchor test: Museum trivia; no anchor"
+ },
+ {
+  "id": "eve-who-fruit-veg",
+  "action": "cut",
+  "reason": "anchor test: Policy figure; grams unintuitive"
+ },
+ {
+  "id": "eve-gotthard-tunnel-length",
+  "action": "cut",
+  "reason": "anchor test: Obscure tunnel record"
+ },
+ {
+  "id": "eve-a380-max-seats",
+  "action": "cut",
+  "reason": "anchor test: Certified maximum; specialist"
+ },
+ {
+  "id": "eve-heathrow-passengers-2023",
+  "action": "cut",
+  "reason": "anchor test: Airport statistic; no anchor"
+ },
+ {
+  "id": "eve-world-air-passengers-2023",
+  "action": "cut",
+  "reason": "anchor test: Industry statistic; no anchor"
+ },
+ {
+  "id": "eve-london-tube-length",
+  "action": "cut",
+  "reason": "anchor test: Network length; no anchor"
+ },
+ {
+  "id": "eve-pct-brazil-coffee",
+  "action": "cut",
+  "reason": "anchor test: Production share; wild guess"
+ },
+ {
+  "id": "eve-pct-civ-cocoa",
+  "action": "cut",
+  "reason": "anchor test: Obscure production share"
+ },
+ {
+  "id": "eve-pct-india-milk",
+  "action": "cut",
+  "reason": "anchor test: Obscure production share"
+ },
+ {
+  "id": "eve-pct-sea-trade",
+  "action": "cut",
+  "reason": "anchor test: Dry trade statistic"
+ },
+ {
+  "id": "eve-pct-internet-users",
+  "action": "cut",
+  "reason": "anchor test: Duplicate of s-internet"
+ },
+ {
+  "id": "eve-pct-ev-share-2023",
+  "action": "cut",
+  "reason": "anchor test: Dated industry statistic"
+ },
+ {
+  "id": "eve-pct-lactose",
+  "action": "cut",
+  "reason": "anchor test: Specialist health statistic"
+ },
+ {
+  "id": "eve-pct-china-gdp-share",
+  "action": "cut",
+  "reason": "anchor test: Dry economic statistic"
+ },
+ {
+  "id": "eve-pct-brazil-soy",
+  "action": "cut",
+  "reason": "anchor test: Obscure production share"
+ },
+ {
+  "id": "eve-pct-three-cereals",
+  "action": "cut",
+  "reason": "anchor test: Dry food statistic"
+ },
+ {
+  "id": "eve-pct-iran-saffron",
+  "action": "cut",
+  "reason": "anchor test: Obscure production share"
+ },
+ {
+  "id": "eve-pct-norway-ev",
+  "action": "cut",
+  "reason": "anchor test: Niche national statistic"
+ },
+ {
+  "id": "eve-pct-dutch-bike",
+  "action": "cut",
+  "reason": "anchor test: Niche national statistic"
+ },
+ {
+  "id": "eve-pct-irrigated",
+  "action": "cut",
+  "reason": "anchor test: Dry agricultural statistic"
+ },
+ {
+  "id": "eve-pct-aquaculture",
+  "action": "cut",
+  "reason": "anchor test: Dry food statistic"
+ },
+ {
+  "id": "eve-pct-avocado-fat",
+  "action": "cut",
+  "reason": "anchor test: Nutrition trivia; wild guess"
+ },
+ {
+  "id": "geo-great-wall-length",
+  "action": "cut",
+  "reason": "anchor test: Contested; wild guess"
+ },
+ {
+  "id": "geo-monaco-area",
+  "action": "cut",
+  "reason": "anchor test: Tiny area; no anchor"
+ },
+ {
+  "id": "geo-nigeria-population",
+  "action": "cut",
+  "reason": "anchor test: Few know; wild guess"
+ },
+ {
+  "id": "geo-lake-superior-area",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-angel-falls-height",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-great-barrier-reef-length",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-indonesia-islands",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-greenland-area",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-danube-length",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-lake-baikal-depth",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-canada-coastline",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-france-time-zones",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-chile-length",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-lhasa-elevation",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-greenland-ice-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-russia-asia-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-japan-forest-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-nz-north-island-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-earth-land-ice-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-amazon-brazil-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-coastal-population-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-ontario-population-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-moscow-population-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-seoul-capital-area-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-java-population-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-western-australia-area-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-nunavut-area-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-us-federal-land-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-arctic-ocean-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-canada-freshwater-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-turkey-europe-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-freshwater-in-ice-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "geo-baikal-freshwater-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure geography figure, no anchor"
+ },
+ {
+  "id": "hea-small-intestine-length",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-blood-vessel-length",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-skin-surface-area",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-blood-pumped-per-day",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-brain-neurons",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-red-blood-cells-per-second",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-dna-length-per-cell",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-human-cell-count",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-total-lung-capacity",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-scalp-hair-count",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-hair-growth-rate",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-fingernail-growth",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-breath-hold-record",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-lung-alveoli-count",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-tallest-man-height",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-who-salt-limit",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-colour-blind-men",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-brain-energy-share",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-us-rh-positive",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-skeletal-muscle-share",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-body-oxygen-mass",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-adult-cavities",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-lactose-malabsorption",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-everest-oxygen-pressure",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-hearing-loss-share",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "hea-blood-body-weight",
+  "action": "cut",
+  "reason": "anchor test: Specialist body statistic, no anchor"
+ },
+ {
+  "id": "nat-peregrine-dive",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-bowhead-lifespan",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-bee-hummingbird-mass",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-honeybee-wingbeats",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-hyperion-height",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-bristlecone-age",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-bird-species-count",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-emperor-penguin-dive",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-cuvier-dive",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-whale-shark-length",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-arctic-tern-migration",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-monarch-migration",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-trees-on-earth",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-bamboo-growth",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-pando-stems",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-panda-newborn",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-gbr-reef-count",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-brain-neurons",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-baikal-depth",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-capybara-weight",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-reef-species-share",
+  "action": "cut",
+  "reason": "anchor test: Obscure species or record, no anchor"
+ },
+ {
+  "id": "nat-livestock-mammal-biomass",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "nat-poultry-bird-biomass",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "nat-solitary-bees",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-venus-day",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-jupiter-diameter",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-sun-surface-temp",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-saturn-moons",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-earth-in-moon-masses",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-earth-escape-velocity",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-jupiter-day",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-iron-melting",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-earth-orbital-speed",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-jwst-mirror",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-pluto-diameter",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-light-year-km",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-cmb-temperature",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-mercury-year",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-neptune-year",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-mars-size",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-sun-hydrogen",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-dark-energy",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-dark-matter",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-ordinary-matter",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-crust-oxygen",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-mars-co2",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-water-oxygen-mass",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-mars-gravity",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-jupiter-planet-mass",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-universe-hydrogen",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-venus-size",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-moon-mass-share",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "sci-jupiter-vs-sun",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-switch2-us-launch-price",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-wii-sports-copies",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-ps2-units-sold",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-barbie-worldwide-gross",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-iphone-2007-launch-price",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-original-ipod-storage",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-intel-4004-transistors",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-isner-mahut-duration",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-paris-2024-events",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-world-cup-2022-goals",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-super-bowl-lviii-viewers",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-phelps-olympic-medals",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-narendra-modi-stadium-capacity",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-lara-test-record",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-beatles-hot-100-number-ones",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-oppenheimer-oscars",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-bohemian-rhapsody-length",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-lp-record-rpm",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-macintosh-1984-price",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-game-boy-us-launch-price",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-super-mario-bros-nes-sales",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-golf-hole-diameter",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-mlb-pitching-distance",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-nba-three-point-distance",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-paris-2024-women-athletes",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-curry-ft-pct",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-shaq-ft-pct",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-wordpress-sites",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-esa-women-gamers-2023",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-federer-win-pct",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-mayweather-ko-pct",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-brady-completion-pct",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-jordan-fg-pct",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-pew-tiktok-2023",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "tec-bitcoin-mined-2024",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "te-cooked-rice-water",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "te-peanut-fat",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "te-coconut-fat",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "te-salt-sodium",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "te-nickel-nickel",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "te-quarter-copper",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "te-four-dice-six",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "te-water-freezing-expansion",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "te-sudoku-min-clues",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "te-monopoly-properties",
+  "action": "cut",
+  "reason": "anchor test: No everyday anchor for answer"
+ },
+ {
+  "id": "te-dollar-cotton",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-scrabble-vowels",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-japan-flag-disc",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-titanic-lifeboat-capacity",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-tennis-service-line",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-tennis-singles-width",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-goal-height-width",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-soccer-ball-pentagons",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-nba-key-length",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-nfl-endzones",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-empire-state-roof",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-eiffel-top-platform",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-domino-pips",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-scrabble-squares",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-teaspoons-in-cup",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-cricket-pitch",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-standard-gauge",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-interstate-lane-width",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-shakespeare-sonnets",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-russian-alphabet",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "te-hadrians-wall",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-rubik-corner-cubes",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-rubik-corner-stickers",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-monopoly-property-squares",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-dominoes-doubles",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-bingo-free-space",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-holdem-pocket-pairs",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-holdem-suited",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-piano-c-keys",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-major-scale-half-steps",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-qwerty-top-row",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-roman-numeral-letters",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-sudoku-17-clues",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-minesweeper-expert",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-battleship-fleet",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-checkers-dark-squares",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-chess-rook-reach",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-chess-queen-d4",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-uno-wild-cards",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-clue-room-cards",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-hex-letter-digits",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-1080p-vs-4k",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-lp-vs-single-speed",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-scrabble-e-tiles",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-godfather-runtime",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-smb-levels",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-uhd-width",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-wright-first-flight",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tf-concert-harp-strings",
+  "action": "cut",
+  "reason": "anchor test: Niche trivia, no anchor"
+ },
+ {
+  "id": "tw-land-antarctica",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-land-australia",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-land-russia",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-land-samerica",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-land-canada",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-indian-ocean",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-moon-visible",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-earth-mantle",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-body-skin",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-bones-hands-feet",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-body-carbon",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-cells-red-blood",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-exhaled-oxygen",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-blood-plasma",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-brain-neurons",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-rainforest-land",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-ring-quakes",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-ring-volcanoes",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-sahara-africa",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-saturn-planet-mass",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-pluto-vs-moon",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-mars-mass",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-venus-mass",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-mercury-mass",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-earth-albedo",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-moon-maria",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-moon-reflect",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-jupiter-hydrogen",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-earth-iron",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-crust-silicon",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-troposphere-air",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-iceland-glaciers",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-japan-mountains",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-dead-sea-salt",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-earth-clouds",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-beetle-share",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-core-radius",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-denali-height",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-olympus-mons",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-grand-canyon-length",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tw-moon-diameter",
+  "action": "cut",
+  "reason": "anchor test: Specialist stat, no anchor"
+ },
+ {
+  "id": "tf-monty-hall-switch",
+  "action": "cut",
+  "reason": "niche: needs to know the puzzle"
+ },
+ {
+  "id": "ab-oxygen-absorbed",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-plasma-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-blood-plasma",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-water-from-food",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-bmr-share",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-digestion-calories",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-sugar-limit",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-salt-sodium",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-hr-moderate",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-hr-vigorous",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-sanitizer-alcohol",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-body-carbon",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-body-hydrogen",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-body-nitrogen",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-sleep-light",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-sleep-cycle",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-toenail-months",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-exhale-co2",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ab-blood-red-cells",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-pear-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-broccoli-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-mushroom-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-pineapple-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-sweet-potato-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-spaghetti-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-cooked-rice-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-raw-rice-carbs",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-flour-carbs",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-chicken-breast-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-heavy-cream-fat",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-guinness-abv",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-budweiser-abv",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-vodka-abv",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-maple-syrup-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-milk-sugar",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-hershey-cal",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-red-wine-cal",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-rice-cup-cal",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-chicken-protein",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-cheddar-100g-cal",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-milk-cup-cal",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "af-grape-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-no-six-three-rolls",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-six-in-four-rolls",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-dice-two-or-twelve",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-two-cards-same-suit",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-deal-pair",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-ace-in-five-cards",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-heart-or-face",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-two-face-cards",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-three-dice-different",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-monopoly-rail-util",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-monopoly-chance-chest",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-keypad-digit-keys",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-soccer-goalkeeper",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-widescreen-wider",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-qwerty-middle-row",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-best-of-seven",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-pool-stripes",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-scrabble-one-point",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-domino-doubles",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-domino-set-size",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-chess-first-moves",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-4k-pixel-multiple",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-cd-minutes",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-laps-5000m",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ag-blackjack-ten-cards",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "tf-deck-spade-or-ace",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "tf-chess-edge-squares",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "tf-dice-sum-eight-plus",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "tf-soccer-ball-pentagons",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "tf-scrabble-board-squares",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "tf-standard-gauge",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "tf-tennis-singles-width",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "te-birthday-23",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-area-code",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-two-week-vacation",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-school-day",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-pint-gallon",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-inch-foot",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-february-year",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-december-year",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-julaug-year",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-summer-days",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-hour-of-day",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-work-week",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-lap-mile",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-e10-ethanol",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-indoor-humidity",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-octane-regular",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-toilet-gpf",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-quarter-width",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-card-width",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-nickel-grams",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-uk-motorway",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-hurricane-wind",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ah-stop-sign-sides",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-onion-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-spinach-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-peach-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-pumpkin-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-blueberry-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-mango-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-peas-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-sweet-corn-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-garlic-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-egg-white-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-egg-yolk-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-coconut-fat",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-walnut-fat",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-potato-carbs",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-banana-carbs",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-reef-marine-life",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-cow-milk-share",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-tide-interval",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "an-giraffe-pregnancy",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ap-jupiter-mass-share",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ap-saturn-density",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ap-mars-mass",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ap-earth-reflects",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ap-sun-hydrogen",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ap-jupiter-sun-width",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ap-mercury-width",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ap-swiss-alps",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ap-russia-asia",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ap-amazon-river-flow",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ap-great-lakes-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "ap-iss-length",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "cul-taj-mahal-height",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "cul-queen-victoria-reign",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "cul-michelangelo-david-height",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "cul-eu-official-languages",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "cul-spanish-native-speakers",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "cul-ethnologue-living-languages",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "cul-nobel-literature-women",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "eve-coke-330-sugar",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "eve-olive-oil-tbsp-kcal",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "eve-sugar-100g-kcal",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "eve-who-salt-limit",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "eve-dollar-bill-lifespan",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "eve-us-gdp-2023",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "eve-panama-canal-length",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "eve-suez-canal-length",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "eve-trans-siberian-length",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "eve-tgv-speed-record",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "eve-tokaido-shinkansen-speed",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "eve-pct-ag-water",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "geo-mont-blanc-height",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "geo-gotthard-tunnel-length",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "geo-england-population-share",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "geo-africa-population-share",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "geo-world-agri-land-share",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "hea-dutch-male-height",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "hea-world-median-age",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "hea-max-heart-rate-40",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "hea-normal-systolic-bp",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "nat-brain-body-weight",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "nat-angel-falls",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "nat-komodo-length",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "nat-glacier-freshwater",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "nat-seabed-mapped",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "nat-atmosphere-oxygen",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "nat-atmosphere-nitrogen",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "nat-bat-share-mammals",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "nat-rodent-share-mammals",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "nat-plant-biomass",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "nat-body-oxygen",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "nat-baikal-freshwater",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "sci-proxima-distance",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "sci-mars-sol",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "sci-moonlight-delay",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "sci-land-ice",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "sci-everest-height",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "sci-venus-surface-temp",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "tec-bolt-100m-record",
+  "action": "cut",
+  "reason": "final pass: niche, odd or repetitive"
+ },
+ {
+  "id": "fw-jupiter-hydrogen",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-sun-hydrogen",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-land-ice",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-russia-in-asia",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-seoul-share",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-mercury-diameter",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-africa-pop",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-iceland-glaciers",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-finland-forest",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-earth-albedo",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-tokyo-share",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-indonesia-pop",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-venus-gravity",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-nyc-water",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-sun-helium",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-land-north",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-core-mass",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-rain-over-ocean",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-great-lakes-water",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-north-america-land",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-crust-oxygen",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-mars-volume",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-mars-day",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-venus-temp",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-apollo11-length",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-wind-record",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-baikal-depth",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-milky-way-width",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-moon-light",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-mercury-year",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-jupiter-day",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-pluto-vs-moon",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fw-k2-height",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-heavy-cream-fat",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-maple-syrup-sugar",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-dry-pasta-carbs",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-ev-to-wheels",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-workweek-share",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-milk-sugar",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-walnut-fat",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-burger-max-fat",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-icecream-milkfat",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-crude-to-gasoline",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-outdoor-water",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-ramp-slope",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-pmi-down-payment",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-bread-carbs",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-egg-yolk-calories",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-peanut-protein",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-egg-protein",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-rice-carbs",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-water-heating-energy",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-ground-beef-temp",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-water-heater-temp",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-lane-width",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-nickel-grams",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-olive-oil-tbsp",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-rice-cup-cal",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fh-stud-spacing",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-molars",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-incisors",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-water-from-food",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-hair-protein",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-skull-bones",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-thigh-bone-height",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-cow-milk-share",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-egg-yolk",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-coastal-people",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-farmed-seafood",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-sea-trade",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-southern-hemisphere-ocean",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-farmland-share",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-tropical-forests",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-freshwater-fish",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-horse-forelegs",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-pig-pregnancy",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fl-falcon-dive",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-titanic-third-class-survive",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-titanic-crew-share",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-goalkeeper-share",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-epl-relegated",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-pitch-width-pct",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-magellan-ships-returned",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-titanic-vs-eiffel",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-statue-vs-eiffel",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-roman-empire-land",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-pyramid-height-lost",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-mongol-empire-land",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-soccer-ball-pentagons",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-apollo-landing-success",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-pompeii-excavated",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-wc-qualifiers",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-empire-vs-burj",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-pyramid-vs-eiffel",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-pyramid-vs-burj",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-statue-vs-pyramid",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-mlb-playoff-share",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "fc-roman-legion-size",
+  "action": "cut",
+  "reason": "final vet: niche, dry or duplicate"
+ },
+ {
+  "id": "ab-butter-fat",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "af-strawberry-water",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "af-carrot-water",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "af-orange-water",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "af-avocado-fat",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "af-peanut-butter-fat",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "af-cheddar-fat",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "af-milk-chocolate-sugar",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "af-ketchup-sugar",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "af-mayo-fat",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "af-almond-fat",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "af-raisin-sugar",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "af-banana-sugar",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "af-apple-sugar",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "af-whole-milk-fat",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "ah-grape-water",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "ah-rice-water",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "ah-avocado-water",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "an-pineapple-water",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "an-pear-water",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "an-sweet-potato-water",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "an-chicken-breast-water",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "fh-honey-sugar",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "fh-chip-fat",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "nat-apple-water",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "nat-banana-water",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "te-whole-milk-water",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "te-honey-water",
+  "action": "cut",
+  "reason": "boring: food composition"
+ },
+ {
+  "id": "te-raw-egg-water",
+  "action": "cut",
+  "reason": "boring: food composition"
+ }
+]
