@@ -11,6 +11,39 @@ import { BANK } from './rules/content';
 import { play, sfx } from './game/sfx';
 
 const app = document.getElementById('app')!;
+// Mobile keyboards: size the UI to the *visible* viewport and pin it there, so the panel sits right
+// above the keyboard and the page itself never scrolls (which used to reveal empty space below the scene).
+const vv = window.visualViewport;
+function fitViewport() {
+  const h = vv ? vv.height : innerHeight, top = vv ? vv.offsetTop : 0;
+  app.style.height = `${h}px`;
+  app.style.transform = top ? `translateY(${top}px)` : '';
+  if (scrollY || scrollX) scrollTo(0, 0);
+}
+vv?.addEventListener('resize', fitViewport); vv?.addEventListener('scroll', fitViewport);
+addEventListener('resize', fitViewport); addEventListener('orientationchange', fitViewport);
+fitViewport();
+
+// Screen transitions: every time the app's content is replaced, the outgoing screen is cloned into a
+// non-interactive ghost that fades/drifts out while the new screen rises in. One hook covers all screens.
+const htmlDesc = Object.getOwnPropertyDescriptor(Element.prototype, 'innerHTML')!;
+Object.defineProperty(app, 'innerHTML', {
+  get() { return htmlDesc.get!.call(this) },
+  set(v: string) {
+    const calm = document.body.classList.contains('rm');
+    if (!calm && app.childElementCount) {
+      const g = app.cloneNode(true) as HTMLElement;
+      g.removeAttribute('id'); g.classList.add('ghost'); g.setAttribute('aria-hidden', 'true'); g.inert = true;
+      g.querySelectorAll('[id]').forEach(n => n.removeAttribute('id'));
+      g.style.height = app.style.height; g.style.transform = app.style.transform;
+      document.body.appendChild(g);
+      requestAnimationFrame(() => g.classList.add('out'));
+      setTimeout(() => g.remove(), 220);
+    }
+    htmlDesc.set!.call(this, v);
+    if (!calm) { app.classList.remove('enter'); void app.offsetWidth; app.classList.add('enter') }
+  },
+});
 const live = document.getElementById('live')!;
 // Dev aid: ?sandbox keeps a throwaway game in sessionStorage so testing never touches real progress.
 const params = new URLSearchParams(location.search);
@@ -136,6 +169,7 @@ function roundView() {
     e.preventDefault();
     try {
       const rc = auth.lockAnswer(a, opId, input.value);
+      input.blur(); // close the mobile keyboard before the reveal
       play.lock();
       clearInterval(timerId); reveal(rc);
     } catch (x) {

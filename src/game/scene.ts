@@ -124,13 +124,13 @@ export class Scene {
   private speed = 0.2;
   private travel = 0;
   private region = 0; private prevRegion = 0; private fade = 1; private pendingRegion = -1;
-  private layers = new Map<string, { bg: HTMLCanvasElement | null; q: number; body: HTMLCanvasElement | null; bloom: HTMLCanvasElement | null }>();
+  private layers = new Map<string, { bg: HTMLCanvasElement | null; readyAt?: number; q: number; body: HTMLCanvasElement | null; bloom: HTMLCanvasElement | null }>();
   private worker: Worker | null = null;
   private rift = new Rift();
   private t = 0; private last = 0;
   private dust: { x: number; y: number; z: number }[] = [];
   private sparks: Spark[] = [];
-  private ship: HTMLCanvasElement; private goldShip: HTMLCanvasElement;
+  private ship!: HTMLCanvasElement; private goldShip!: HTMLCanvasElement;
   private glows: HTMLCanvasElement[];
   private sparkles: HTMLCanvasElement[];
   private shipY = 0; private shipVY = 0; private shake = 0; private flash = 0; private flashColor = '255,255,255';
@@ -148,7 +148,6 @@ export class Scene {
       this.stars.push({ x: rnd() * 4000, y: rnd(), z, tw: rnd() * 6.28, c: Math.floor(rnd() * 3), big: rnd() < 0.04 });
     }
     for (let i = 0; i < 50; i++) this.dust.push({ x: rnd() * 4000, y: rnd(), z: 1 + rnd() });
-    this.ship = forge(DESIGNS[0], RED); this.goldShip = forge(DESIGNS[0], GOLD);
     this.glows = [hex('#9ff0ff'), hex('#b04ce0'), hex('#ff7ab8'), hex('#ffffff'), hex('#ffd27a'), hex('#ff4a4a')].map(c => glowSprite(c));
     this.sparkles = [hex('#bff4ff'), hex('#e0c8ff'), hex('#ffc8e4')].map(c => sparkleSprite(c));
     addEventListener('resize', () => this.resize());
@@ -157,11 +156,26 @@ export class Scene {
     this.warmLayers();
   }
 
+  private cssW = 0; private cssH = 0; private shipK = 1;
+  /**
+   * The canvas covers the LARGEST viewport seen at this width (so it is never cut off when a
+   * mobile keyboard or browser bar changes the visible height), and is only rebuilt when the
+   * width changes or the height grows — opening the keyboard never triggers a repaint.
+   */
   private resize() {
+    const w = innerWidth, h = Math.max(innerHeight, document.documentElement.clientHeight, screen.height || 0);
+    const sameWidth = w === this.cssW;
+    if (sameWidth && h <= this.cssH) return;
+    this.cssH = sameWidth ? Math.max(h, this.cssH) : h; this.cssW = w;
     const dpr = devicePixelRatio || 1;
-    const scale = Math.max(2, Math.round(Math.min(innerWidth / 480, innerHeight / 300)));
-    this.W = innerWidth / scale; this.H = innerHeight / scale; this.px = scale * dpr;
-    this.canvas.width = Math.round(innerWidth * dpr); this.canvas.height = Math.round(innerHeight * dpr);
+    // phones: 1 art pixel per CSS pixel so the ship, planets and nebula share one pixel density
+    const scale = w < 700 ? 1 : Math.max(2, Math.round(Math.min(w / 480, innerHeight / 300)));
+    this.W = w / scale; this.H = this.cssH / scale; this.px = scale * dpr;
+    this.canvas.width = Math.round(w * dpr); this.canvas.height = Math.round(this.cssH * dpr);
+    this.canvas.style.height = `${this.cssH}px`;
+    // finer-detail ship on phones so it stays a good size at the same pixel density as the scene
+    this.shipK = scale === 1 ? 1.6 : 1;
+    this.ship = forge(DESIGNS[0], RED, this.shipK); this.goldShip = forge(DESIGNS[0], GOLD, this.shipK);
     this.layers.clear();
     if (this.last) this.warmLayers();
   }
@@ -208,7 +222,7 @@ export class Scene {
         const l = this.layers.get(e.data.key); if (!l) return;
         const c = document.createElement('canvas'); c.width = e.data.w; c.height = e.data.h;
         c.getContext('2d')!.putImageData(new ImageData(e.data.px as unknown as Uint8ClampedArray<ArrayBuffer>, e.data.w, e.data.h), 0, 0);
-        l.bg = c;
+        l.bg = c; l.readyAt = performance.now();
       };
     }
     this.worker.postMessage({ key, spec: BG[i], w, h, seed: i + 1, unit: 120 * q });
@@ -285,7 +299,7 @@ export class Scene {
       const on = !bad || Math.sin(this.t * 40) > 0.4;
       const n = on ? (0.5 + this.speed * 1.6) * (bad ? 0.6 : 1) : 0;
       for (let i = 0; i < n * dt / 16; i++) {
-        const lane = 11 + (Math.random() - 0.5) * 2;
+        const lane = this.ship.height / 2 + (Math.random() - 0.5) * 2 * this.shipK;
         const back = Math.random() * (0.6 + this.speed * 0.9) * dt * 0.06; // spread along the frame's travel → continuous ribbon
         this.sparks.push({ x: x + 1 - back, y: y + lane + (Math.random() - 0.5) * (bad ? 3 : 1),
           vx: -(0.6 + this.speed * 0.9 + Math.random() * 0.5), vy: (Math.random() - 0.5) * (bad ? 0.8 : 0.15),
@@ -378,15 +392,18 @@ export class Scene {
     const l = this.layer(i);
     ctx.globalAlpha = alpha;
     if (part === 'bg') {
+    const fadeIn = l.bg && l.readyAt ? Math.min(1, (performance.now() - l.readyAt) / 700) : 0;
+    if (!l.bg || fadeIn < 1) { // plain sky gradient while the nebula paints, cross-faded once ready
+      const sky = BG[i].sky, g = ctx.createLinearGradient(0, 0, 0, this.H);
+      sky.forEach((c, k) => g.addColorStop(k / (sky.length - 1), `rgb(${c})`)); ctx.fillStyle = g; ctx.fillRect(0, 0, W, this.H);
+    }
     if (l.bg) {
+      ctx.globalAlpha = alpha * ease(fadeIn);
       const tw = l.bg.width / l.q, th = l.bg.height / l.q; // tile is two screens wide
       const off = (this.travel * 0.05) % tw;
       ctx.imageSmoothingEnabled = true;
       ctx.drawImage(l.bg, -off, 0, tw, th); ctx.drawImage(l.bg, tw - off, 0, tw, th);
       ctx.imageSmoothingEnabled = false;
-    } else { // still painting: plain sky gradient
-      const sky = BG[i].sky, g = ctx.createLinearGradient(0, 0, 0, this.H);
-      sky.forEach((c, k) => g.addColorStop(k / (sky.length - 1), `rgb(${c})`)); ctx.fillStyle = g; ctx.fillRect(0, 0, W, this.H);
     }
     ctx.globalAlpha = 1; return;
     }
@@ -419,24 +436,25 @@ export class Scene {
     const gold = this.fx?.kind === 'gold';
     const tilt = this.reducedMotion ? 0 : Math.max(-0.18, Math.min(0.18, this.shipVY * 0.25));
     const stretch = 1 + hyper * 0.12;
-    ctx.save(); ctx.translate(x + 21, y + 11); ctx.rotate(tilt); ctx.scale(stretch, 1 / Math.sqrt(stretch));
+    const k = this.shipK, hw = this.ship.width / 2, hh = this.ship.height / 2;
+    ctx.save(); ctx.translate(x + hw, y + hh); ctx.rotate(tilt); ctx.scale(stretch, 1 / Math.sqrt(stretch));
     ctx.globalCompositeOperation = 'lighter';
     const pulse = bad ? (Math.sin(this.t * 40) > 0.4 ? 0.9 : 0.15) : 0.75 + 0.25 * Math.sin(this.t * 22);
-    const eg = 6 + this.speed * 1.4;
+    const eg = (6 + this.speed * 1.4) * k;
     const eng = bad ? 5 : gold ? 4 : 0;
-    ctx.globalAlpha = 0.9 * pulse; ctx.drawImage(this.glows[eng], -20 - eg, -eg / 2, eg * 2, eg);
-    ctx.globalAlpha = 0.5 * pulse; ctx.drawImage(this.glows[gold ? 4 : bad ? 5 : 1], -20 - eg * 1.6, -eg * 0.8, eg * 2.6, eg * 1.6);
+    ctx.globalAlpha = 0.9 * pulse; ctx.drawImage(this.glows[eng], -hw + k - eg, -eg / 2, eg * 2, eg);
+    ctx.globalAlpha = 0.5 * pulse; ctx.drawImage(this.glows[gold ? 4 : bad ? 5 : 1], -hw + k - eg * 1.6, -eg * 0.8, eg * 2.6, eg * 1.6);
     // aura: gold for perfect, cool shield for hyperdrive
     const aura = gold ? 0.9 * this.env() + 0.35 * this.goldGlow : this.goldGlow * 0.35 + hyper * 0.35 + (this.golden ? 0.22 : 0);
-    if (aura > 0.02) { ctx.globalAlpha = aura * (0.8 + 0.2 * Math.sin(this.t * 9)); const R = 28 + hyper * 10; ctx.drawImage(this.glows[gold || this.golden || this.goldGlow > 0.3 ? 4 : 0], -R, -R * 0.75, R * 2, R * 1.5) }
+    if (aura > 0.02) { ctx.globalAlpha = aura * (0.8 + 0.2 * Math.sin(this.t * 9)); const R = (28 + hyper * 10) * k; ctx.drawImage(this.glows[gold || this.golden || this.goldGlow > 0.3 ? 4 : 0], -R, -R * 0.75, R * 2, R * 1.5) }
     ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
     const goldMix = gold ? this.env() : this.goldGlow * 0.6;
-    ctx.drawImage(this.golden ? this.goldShip : this.ship, -21, -11);
-    if (goldMix > 0.01) { ctx.globalAlpha = Math.min(1, goldMix); ctx.drawImage(this.goldShip, -21, -11); ctx.globalAlpha = 1 }
+    ctx.drawImage(this.golden ? this.goldShip : this.ship, -hw, -hh);
+    if (goldMix > 0.01) { ctx.globalAlpha = Math.min(1, goldMix); ctx.drawImage(this.goldShip, -hw, -hh); ctx.globalAlpha = 1 }
     if (bad && Math.sin(this.t * 30) > 0) { ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = 0.35 * this.shake; ctx.drawImage(this.glows[5], -14, -10, 28, 20) }
     ctx.globalCompositeOperation = 'lighter';
-    ctx.globalAlpha = 0.25 + 0.15 * Math.sin(this.t * 3); ctx.drawImage(this.glows[0], 3.5, -8, 7, 5);
-    if (this.reducedMotion || Math.sin(this.t * 4) > 0) { ctx.globalAlpha = 0.9; ctx.drawImage(this.glows[2], -17, -12.5, 6, 6) }
+    ctx.globalAlpha = 0.25 + 0.15 * Math.sin(this.t * 3); ctx.drawImage(this.glows[0], 3.5 * k, -8 * k, 7 * k, 5 * k);
+    if (this.reducedMotion || Math.sin(this.t * 4) > 0) { ctx.globalAlpha = 0.9; ctx.drawImage(this.glows[2], -17 * k, -12.5 * k, 6 * k, 6 * k) }
     ctx.restore();
     ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
   }

@@ -18,7 +18,12 @@ export const GOLD: Palette = {
   metal: ['#6a4a1a', '#a8803a', '#e8c87a'], canopy: ['#0c3a68', '#2290d8', '#6ad0ff'], accent: ['#b0401a', '#e8682a', '#ff9a5a'], dark: ['#2a1a08', '#4a3010', '#6a4a1a'],
 };
 
-export function forge(d: ShipDesign, pal: Palette): HTMLCanvasElement {
+/** k > 1 rasterises the same vector design at higher detail (finer pixels, same shape). */
+export function forge(d0: ShipDesign, pal: Palette, k = 1): HTMLCanvasElement {
+  const d: ShipDesign = k === 1 ? d0 : {
+    ...d0, w: Math.ceil(d0.w * k), h: Math.ceil(d0.h * k), engines: d0.engines.map(([x, y]) => [x * k, y * k] as [number, number]),
+    layers: d0.layers.map(L => ({ ...L, pts: L.pts?.map(([x, y]) => [x * k, y * k] as [number, number]), circle: L.circle ? [L.circle[0] * k, L.circle[1] * k, L.circle[2] * k] as [number, number, number] : undefined })),
+  };
   const { w, h } = d;
   // 1. rasterise each material into an id map (later layers win)
   const ids = new Int8Array(w * h).fill(-1);
