@@ -30,3 +30,7 @@ Daily challenges roll over at midnight Pacific time. All question facts are unve
 ## Deploy
 
 Pushing to `main` builds and deploys to GitHub Pages via `.github/workflows/deploy.yml`.
+
+## Notices
+
+Statistica is a free, independent, non-commercial game. It is not affiliated with, endorsed by, or connected to STATISTICA® software, TIBCO, Cloud Software Group, or any of their products; all trademarks belong to their respective owners. See also `THIRD_PARTY_NOTICES.md`.

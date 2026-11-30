@@ -470,3 +470,9 @@ body::after { content: ''; position: fixed; inset: 0; pointer-events: none; z-in
 .qrow { border-top: 0; }
 .qline { left: 0; background: var(--hair); }
 .qrow:last-child .qline { display: none; }
+
+/* terms & notices: deliberately quiet */
+.tos-link { display: block; margin: 18px auto 0; font-size: 13px !important; color: rgba(154,163,207,.5) !important; letter-spacing: .08em; }
+.tos { max-height: 52vh; overflow-y: auto; padding-right: 4px; }
+.tos p { margin: 0 0 12px; font-size: 13px; line-height: 1.55; color: #c9c2ee; }
+.tos b { color: #e6e2ff; font-weight: 600; }
