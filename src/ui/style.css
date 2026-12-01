@@ -572,3 +572,11 @@ input.vol:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
   animation: toastIn 220ms var(--ease-out) both, toastOut 300ms ease 2.8s forwards; }
 @keyframes toastIn { from { opacity: 0; transform: translate(-50%, -8px); } }
 @keyframes toastOut { to { opacity: 0; transform: translate(-50%, -8px); } }
+
+/* score chip: full-width bar so it sits in the corner, and bigger on desktop */
+.topbar { max-width: none; }
+@media (min-width: 561px) {
+  .chip { min-width: 150px; padding: 12px 20px 14px; }
+  .chip small { font-size: 15px !important; }
+  .chip b { font-size: 42px; }
+}
