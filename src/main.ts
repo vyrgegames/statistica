@@ -8,7 +8,7 @@ import { DESTINATIONS, destinationFor, MAX_TOTAL, scoreGuess } from './rules/sco
 import { DESIGNS as SHIPS, forge as forgeShip, RED as RED_PAL, GOLD as GOLD_PAL } from './game/shipforge';
 import { Scene } from './game/scene';
 import { BANK } from './rules/content';
-import { play, sfx } from './game/sfx';
+import { play, sfx, music, musicPrefs, applyLevels, intensityFor } from './game/sfx';
 
 const app = document.getElementById('app')!;
 // Mobile keyboards: size the UI to the *visible* viewport and pin it there, so the panel sits right
@@ -64,8 +64,13 @@ const auth = new Authority(demo ? {
   keys: () => Object.keys(sessionStorage).filter(k => k.startsWith('statistica:attempt:')),
 } as ReturnType<typeof browserStorage> : browserStorage());
 const scene = new Scene(document.getElementById('space') as HTMLCanvasElement);
-const prefs = JSON.parse(localStorage.getItem('statistica:prefs') ?? '{}') as { reducedMotion?: boolean; sound?: boolean };
-sfx.enabled = prefs.sound ?? true;
+const prefs = JSON.parse(localStorage.getItem('statistica:prefs') ?? '{}') as { reducedMotion?: boolean; sound?: boolean; music?: boolean; sfxVol?: number; musicVol?: number };
+sfx.enabled = prefs.sound ?? true; sfx.volume = prefs.sfxVol ?? 0.8;
+musicPrefs.enabled = prefs.music ?? true; musicPrefs.volume = prefs.musicVol ?? 0.55;
+const savePrefs = () => { localStorage.setItem('statistica:prefs', JSON.stringify(prefs)); applyLevels() };
+// Browsers only allow audio after a user gesture: the first tap or key starts the music.
+const unlockAudio = () => { play.unlock(); removeEventListener('pointerdown', unlockAudio); removeEventListener('keydown', unlockAudio) };
+addEventListener('pointerdown', unlockAudio); addEventListener('keydown', unlockAudio);
 const applyPrefs = () => {
   const rm = prefs.reducedMotion ?? matchMedia('(prefers-reduced-motion: reduce)').matches;
   scene.reducedMotion = rm; document.body.classList.toggle('rm', rm);
@@ -98,7 +103,7 @@ function home() {
   const d = auth.getDaily();
   const a = d.resumable ?? d.today;
   attempt = null;
-  scene.setTotal(a?.totalPoints ?? 0); syncGold(a);
+  scene.setTotal(a?.totalPoints ?? 0); syncGold(a); music.setIntensity(1);
   const label = !a ? 'Play Daily Challenge' : a.state === 'completed' ? 'View Results' : a.state === 'expired' ? 'Challenge Closed' : 'Resume';
   const resetIn = () => { const ms = d.nextResetAt - Date.now(); const hh = Math.floor(ms / 3.6e6), mm = Math.floor(ms / 6e4) % 60; return `${hh}h ${String(mm).padStart(2, '0')}m` };
   app.innerHTML = `${hud(`<button class="icon-btn" data-go="settings" aria-label="Settings">⚙</button>`)}
@@ -168,7 +173,7 @@ function roundView() {
         if (dec !== undefined && dec.length >= prompt.decimalPlaces) return;
         input.value = v === '0' ? k : v + k;
       }
-      if ('vibrate' in navigator) navigator.vibrate?.(6);
+      if ('vibrate' in navigator && (navigator as Navigator & { userActivation?: { hasBeenActive: boolean } }).userActivation?.hasBeenActive) navigator.vibrate?.(6);
       input.dispatchEvent(new Event('input'));
     };
   });
@@ -248,6 +253,7 @@ function reveal(rc: AnswerReceipt) {
   };
   syncGold(a);
   const fb = scene.feedback(rc.points, rc.cumulativeTotal);
+  music.setIntensity(intensityFor(rc.cumulativeTotal));
   scene.flashWith(TIER_RGB[tier], rc.points >= 85 ? 0.55 : rc.points < 40 ? 0.45 : 0.25);
   play.feedback(fb);
   const label = rc.normalizedGuess === null ? 'NO ANSWER' : rc.accuracyLabel.toUpperCase();
@@ -345,6 +351,7 @@ function results() {
     </div>`;
   bindNav();
   play.final(total);
+  music.setIntensity(intensityFor(total));
   say(`Final score ${total} out of ${MAX_TOTAL}. Destination ${dest.name}.`);
   const big = document.getElementById('big')!, meter = document.getElementById('summeter')!;
   const stop = (DESTINATIONS.indexOf(dest) / 7) * 100;
@@ -384,12 +391,19 @@ function terms() {
 
 function settings() {
   const wasPlaying = attempt && attempt.state === 'active';
-  panel('Settings', `<label class="opt">Sound effects <input type="checkbox" id="snd" ${sfx.enabled ? 'checked' : ''}></label><label class="opt">Reduced motion <input type="checkbox" id="rm" ${scene.reducedMotion ? 'checked' : ''}></label>
+  panel('Settings', `<div class="audio-row"><label class="opt">Music <input type="checkbox" id="mus" ${musicPrefs.enabled ? 'checked' : ''}></label><input type="range" class="vol" id="musVol" min="0" max="100" value="${Math.round(musicPrefs.volume * 100)}" aria-label="Music volume"></div>
+    <div class="audio-row"><label class="opt">Sound effects <input type="checkbox" id="snd" ${sfx.enabled ? 'checked' : ''}></label><input type="range" class="vol" id="sndVol" min="0" max="100" value="${Math.round(sfx.volume * 100)}" aria-label="Sound effects volume"></div>
+    <label class="opt">Reduced motion <input type="checkbox" id="rm" ${scene.reducedMotion ? 'checked' : ''}></label>
     <p class="src">${wasPlaying ? 'Your timer keeps running while this is open. ' : ''}</p>
     <button class="link" id="reset" style="color:var(--bad)">Reset local data…</button>
     <button class="link tos-link" data-go="terms">Terms &amp; notices</button>`);
   (document.getElementById('rm') as HTMLInputElement).onchange = e => { prefs.reducedMotion = (e.target as HTMLInputElement).checked; localStorage.setItem('statistica:prefs', JSON.stringify(prefs)); applyPrefs() };
-  (document.getElementById('snd') as HTMLInputElement).onchange = e => { prefs.sound = sfx.enabled = (e.target as HTMLInputElement).checked; localStorage.setItem('statistica:prefs', JSON.stringify(prefs)) };
+  const el = (id: string) => document.getElementById(id) as HTMLInputElement;
+  el('snd').onchange = () => { prefs.sound = sfx.enabled = el('snd').checked; savePrefs(); if (sfx.enabled) play.tick() };
+  el('mus').onchange = () => { prefs.music = musicPrefs.enabled = el('mus').checked; savePrefs(); if (musicPrefs.enabled) music.start() };
+  el('musVol').oninput = () => { prefs.musicVol = musicPrefs.volume = +el('musVol').value / 100; savePrefs() };
+  el('sndVol').oninput = () => { prefs.sfxVol = sfx.volume = +el('sndVol').value / 100; savePrefs() };
+  el('sndVol').onchange = () => play.key();
   document.getElementById('reset')!.onclick = () => { if (confirm('Erase all local progress and statistics on this device?')) { Object.keys(localStorage).filter(k => k.startsWith('statistica:')).forEach(k => localStorage.removeItem(k)); location.reload() } };
   if (wasPlaying) app.querySelector<HTMLElement>('[data-go="home"]')!.onclick = () => roundView();
 }
