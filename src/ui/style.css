@@ -533,3 +533,6 @@ body.kb .hud, body.kb .topbar { opacity: .85; }
   .dock.err { min-height: 18px; margin: 2px auto 0; font-size: 13px; }
 }
 @media (pointer: coarse) and (max-height: 700px) { .key { min-height: 38px; font-size: 22px; } .keypad { gap: 5px; } }
+/* the skip link floats over the (still hidden) Next area, so the panel never changes height */
+.morewrap { position: relative; }
+.skipover { position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%); }

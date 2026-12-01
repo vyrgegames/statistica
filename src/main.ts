@@ -223,11 +223,13 @@ function reveal(rc: AnswerReceipt) {
         <div class="actual fade-in"><small>ACTUAL ANSWER</small><b>${fmt(rc.actualAnswer)}</b> <span class="src">${h(rc.unitLabel)}</span></div></div>
       <div class="award"><span class="pts" id="pts">+0</span><span class="tierpill">${rc.normalizedGuess === null ? 'No Answer' : rc.accuracyLabel}</span></div>
       <div class="meterrow"><div class="meter" aria-hidden="true"><i id="meter"></i></div>${offText ? `<span class="off">${offText}</span>` : ''}</div>
-      <div id="more" style="opacity:0;transition:opacity .3s">
-        <p class="src srcline"><a href="${h(rc.source.url)}" target="_blank" rel="noopener">${h(rc.source.publisher)} — ${h(rc.source.title)} ↗</a><span>unverified draft</span></p>
-        <button class="btn" id="next" style="margin-top:12px">${last ? 'View Results' : 'Next Question'}</button>
+      <div class="morewrap">
+        <div id="more" style="opacity:0;transition:opacity .3s">
+          <p class="src srcline"><a href="${h(rc.source.url)}" target="_blank" rel="noopener">${h(rc.source.publisher)} — ${h(rc.source.title)} ↗</a><span>unverified draft</span></p>
+          <button class="btn" id="next" style="margin-top:12px">${last ? 'View Results' : 'Next Question'}</button>
+        </div>
+        <button class="link skipover" id="skip">Skip animation</button>
       </div>
-      <div style="text-align:center"><button class="link" id="skip">Skip animation</button></div>
     </section>`;
   say(`Actual answer ${fmt(rc.actualAnswer)} ${rc.unitLabel}. ${rc.points} points, ${rc.accuracyLabel}. Total ${rc.cumulativeTotal}.`);
   const pts = document.getElementById('pts')!, more = document.getElementById('more')!, score = document.getElementById('hud-score')!;

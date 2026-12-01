@@ -82,6 +82,8 @@ function glowSprite(rgb: RGB, size = 64) {
   g.fillStyle = gr; g.fillRect(0, 0, size, size); return c;
 }
 const ease = (k: number) => k * k * (3 - 2 * k);
+/** Fraction of a warp effect at which the destination changes (the veil is opaque around it). */
+const WARP_PEAK = 0.42;
 function sparkleSprite(rgb: RGB, size = 64) {
   const c = document.createElement('canvas'); c.width = c.height = size; const g = c.getContext('2d')!; const m = size / 2;
   const core = g.createRadialGradient(m, m, 0, m, m, m * 0.45);
@@ -259,13 +261,22 @@ export class Scene {
     return k < 0.12 ? ease(k / 0.12) : k > 0.6 ? ease(1 - (k - 0.6) / 0.4) : 1;
   }
 
+  /** 0..1 warp veil: rises to fully opaque at the swap, holds briefly, then opens onto the new place. */
+  private veil() {
+    if (!this.fx?.warp || this.reducedMotion) return 0;
+    const k = this.fx.t / this.fx.duration, d = k - WARP_PEAK;
+    if (d < 0) return ease(Math.max(0, 1 + d / 0.2));          // ramp up over the 20% before the peak
+    if (d < 0.06) return 1;                                     // hold fully covered while the scene changes
+    return ease(Math.max(0, 1 - (d - 0.06) / 0.3));             // open up over the next 30%
+  }
+
   private frame(ts: number) {
     const dt = Math.min(40, ts - (this.last || ts)); this.last = ts; this.t += dt / 1000;
     if (this.fx) {
       this.fx.t += dt;
-      if (this.pendingRegion >= 0 && this.fx.t > this.fx.duration * 0.4) { // warp into new region at peak
-        this.prevRegion = this.region; this.region = this.pendingRegion; this.pendingRegion = -1; this.fade = 0;
-        this.flash = 1; this.flashColor = this.fx.kind === 'gold' ? '255,230,160' : '230,250,255';
+      // swap destinations at the veil's peak, instantly, while the warp light fully covers the screen
+      if (this.pendingRegion >= 0 && this.fx.t > this.fx.duration * WARP_PEAK) {
+        this.prevRegion = this.region; this.region = this.pendingRegion; this.pendingRegion = -1; this.fade = 1;
       }
       if (this.fx.t >= this.fx.duration) this.fx = null;
     }
@@ -379,6 +390,17 @@ export class Scene {
     this.drawShip(hyper);
     // screen-space polish: vignette, tier tint, flash
     ctx.setTransform(1, 0, 0, 1, 0, 0);
+    const vl = this.veil();
+    if (vl > 0.001) {
+      const cw0 = this.canvas.width, ch0 = this.canvas.height, gold = this.fx?.kind === 'gold';
+      const vx = cw0 * 0.92, vy = ch0 * 0.32;
+      const gr = ctx.createRadialGradient(vx, vy, 0, vx, vy, Math.hypot(cw0, ch0));
+      gr.addColorStop(0, gold ? 'rgb(255,250,230)' : 'rgb(245,252,255)');
+      gr.addColorStop(0.35, gold ? 'rgb(255,214,120)' : 'rgb(190,235,255)');
+      gr.addColorStop(1, gold ? 'rgb(190,110,30)' : 'rgb(120,100,240)');
+      ctx.globalAlpha = Math.min(1, vl * 1.05); ctx.fillStyle = gr; ctx.fillRect(0, 0, cw0, ch0);
+      ctx.globalAlpha = 1;
+    }
     const cw = this.canvas.width, ch = this.canvas.height;
     const v = ctx.createRadialGradient(cw / 2, ch * 0.45, Math.min(cw, ch) * (0.35 - hyper * 0.1), cw / 2, ch * 0.45, Math.max(cw, ch) * 0.75);
     const edge = kind === 'bad' ? `rgba(60,0,20,${0.55 + this.shake * 0.3})` : kind === 'gold' ? `rgba(80,40,0,${0.4 + hyper * 0.3})` : `rgba(5,3,20,${0.55 + hyper * 0.2})`;
