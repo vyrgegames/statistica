@@ -3,6 +3,17 @@ import { accuracyLabel, destinationFor, parseGuess, scoreGuess } from '../src/ru
 import { Authority, RuleError, Storage, challengeFor } from '../src/rules/authority';
 import { BANK } from '../src/rules/content';
 
+describe('percentage scoring', () => {
+  it('scores on absolute points, stricter than ratio', () => {
+    expect(scoreGuess(75, 75, 0, '%')).toBe(100);
+    expect(scoreGuess(74, 75, 0, '%')).toBe(95);
+    expect(scoreGuess(65, 75, 0, '%')).toBe(61);
+    expect(scoreGuess(50, 75, 0, '%')).toBeLessThan(40);
+    expect(scoreGuess(50, 75, 0, '%')).toBeLessThan(scoreGuess(50, 75));
+    expect(scoreGuess(40, 50, 0, '%')).toBe(scoreGuess(60, 50, 0, '%'));
+  });
+});
+
 describe('T01 scoring', () => {
   it.each([[100, 18], [250, 35], [500, 59], [800, 85], [900, 92], [1000, 100], [1100, 93], [1500, 74], [2000, 59]])(
     'guess %i vs 1000 -> %i', (g, p) => expect(scoreGuess(g, 1000)).toBe(p));

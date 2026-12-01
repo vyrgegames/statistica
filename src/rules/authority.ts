@@ -186,7 +186,7 @@ export class Authority {
   private finalize(a: Attempt, i: number, guess: number | null, timedOut = false): AnswerReceipt {
     const r = a.rounds[i];
     const q = byRevision.get(r.revisionId)!;
-    const points = guess === null ? 0 : scoreGuess(guess, q.canonicalAnswer, q.decimalPlaces);
+    const points = guess === null ? 0 : scoreGuess(guess, q.canonicalAnswer, q.decimalPlaces, q.unitLabel);
     a.totalPoints += points;
     r.receipt = {
       outcome: guess === null ? 'no_answer' : timedOut ? 'timeout' : 'submitted',

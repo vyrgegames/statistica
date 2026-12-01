@@ -235,7 +235,10 @@ function reveal(rc: AnswerReceipt) {
   const g = rc.normalizedGuess;
   const offPct = g === null ? 0 : Math.abs(g - rc.actualAnswer) / rc.actualAnswer * 100;
   const ratio = g === null ? 1 : Math.max(g / rc.actualAnswer, rc.actualAnswer / g);
+  const isPct = BANK.find(x => x.revisionId === a.rounds[a.currentIndex].revisionId)?.unitLabel === '%';
+  const offPts = g === null ? 0 : Math.round(Math.abs(g - rc.actualAnswer));
   const offText = g === null ? '' : g === rc.actualAnswer ? 'Exact!'
+    : isPct ? `${offPts} point${offPts === 1 ? '' : 's'} ${g > rc.actualAnswer ? 'high' : 'low'}`
     : ratio >= 2 ? `${ratio < 10 ? ratio.toFixed(1) : Math.round(ratio)}× too ${g > rc.actualAnswer ? 'high' : 'low'}`
     : `${offPct < 1 ? offPct.toFixed(1) : Math.round(offPct)}% ${g > rc.actualAnswer ? 'high' : 'low'}`;
   app.innerHTML = `${hud('')}
@@ -443,10 +446,12 @@ function demoRound(pts: number) {
   const f = 10 ** q.decimalPlaces, A = q.canonicalAnswer, r = (pts / 100) ** (4 / 3);
   // try low/high guesses at the question's precision; keep whichever scores closest to the target
   let g = A, best = Infinity;
-  for (const base of [A * r, A / r]) for (let k = -3; k <= 3; k++) {
-    const c = Math.min(q.inputMax, Math.max(q.inputMin, Math.round(base * f + k) / f));
+  const cands = q.unitLabel === '%' ? Array.from({ length: 100 }, (_, i) => i + 1)
+    : [A * r, A / r].flatMap(base => [-3, -2, -1, 0, 1, 2, 3].map(k => Math.round(base * f + k) / f));
+  for (const raw of cands) {
+    const c = Math.min(q.inputMax, Math.max(q.inputMin, raw));
     if (c <= 0) continue;
-    const d = Math.abs(scoreGuess(c, A, q.decimalPlaces) - pts);
+    const d = Math.abs(scoreGuess(c, A, q.decimalPlaces, q.unitLabel) - pts);
     if (d < best) { best = d; g = c }
   }
   return auth.lockAnswer(a, `demo-${a.currentIndex}`, g.toLocaleString('en-US', { useGrouping: false, maximumFractionDigits: q.decimalPlaces }));
