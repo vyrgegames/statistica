@@ -139,3 +139,17 @@ describe('T05 content schedule', () => {
     }
   });
 });
+
+import topics from '../src/content/topics.json';
+describe('T05b no repeated topic within a day', () => {
+  it('never puts two questions on the same subject (e.g. alcohol) in one day', () => {
+    const t = topics as Record<string, string[]>;
+    SCHEDULE.forEach((day, n) => {
+      const seen = new Map<string, string>();
+      for (const id of day) for (const topic of t[id] ?? []) {
+        expect(seen.has(topic), `day ${n + 1}: "${topic}" in both ${seen.get(topic)} and ${id}`).toBe(false);
+        seen.set(topic, id);
+      }
+    });
+  });
+});

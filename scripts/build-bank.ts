@@ -76,6 +76,22 @@ const bank = kept.map(q => ({
   explanation: '', source: q.source, referenceYear: q.referenceYear ?? null, confidence: q.confidence ?? 'medium', reviewStatus: 'draft' as const,
 }));
 
+// topics: questions about the same subject never share a day, even across categories
+const TOPICS: [string, RegExp][] = [
+  ['alcohol', /alcohol|beer|wine|vodka|whisk|spirit|proof|budweiser|guinness|standard drink/i],
+  ['moon', /\bmoon\b|lunar|apollo/i], ['sun', /\bsun'?s?\b|sunlight|solar/i], ['mars', /\bmars\b/i], ['jupiter', /jupiter/i],
+  ['iss', /space station|\biss\b/i], ['titanic', /titanic/i], ['eiffel', /eiffel/i], ['pyramid', /pyramid/i],
+  ['cards', /\bcards?\b|\bdeck\b|poker|blackjack/i], ['dice', /\bdice\b|\bdie\b|roll/i], ['chess', /chess/i], ['monopoly', /monopoly/i],
+  ['cat', /\bcats?\b|kitten/i], ['dog', /\bdogs?\b|puppy|greyhound/i], ['horse', /horse/i], ['cow', /\bcows?\b|dairy/i],
+  ['elephant', /elephant/i], ['giraffe', /giraffe/i], ['shark', /shark/i], ['whale', /whale/i],
+  ['teeth', /\bteeth\b|tooth/i], ['bones', /\bbones?\b|skeleton|skull/i], ['heart', /\bheart\b|heartbeat/i], ['blood', /\bblood\b/i],
+  ['sleep', /\bsleep|asleep/i], ['brain', /\bbrain/i], ['baby', /baby|newborn|pregnan/i],
+  ['coffee', /coffee|caffeine/i], ['egg', /\beggs?\b|yolk/i], ['mcdonalds', /mcdonald|big mac/i], ['cola', /coca-cola|\bcola\b|\bcoke\b/i],
+  ['ocean', /\bocean|seafloor|sea level/i], ['everest', /everest/i], ['great-wall', /great wall/i], ['moneyus', /\bdollar|\bpenny|\bnickel|\bdime|\bquarter\b/i],
+  ['soccer', /soccer|football pitch|fifa/i], ['basketball', /basketball|\bnba\b/i], ['olympic', /olympic/i], ['marathon', /marathon/i],
+];
+const topicsOf = (p: string) => TOPICS.filter(([, re]) => re.test(p)).map(([t]) => t);
+
 // schedule
 let seed = 20261130; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
 const pool = [...bank].sort(() => rnd() - 0.5);
@@ -88,6 +104,8 @@ for (;;) {
     const kind = slot % 2 === 1 ? 'stat' : 'scale'; // 3 statistics + 4 scale every day
     const prev = day[slot - 1]?.categoryId;
     const cats = new Set(day.map(q => q.categoryId));
+    const taken = new Set(day.flatMap(q => topicsOf(q.prompt)));
+    const fresh = (q: (typeof bank)[0]) => topicsOf(q.prompt).every(t => !taken.has(t));
     const tries: ((q: (typeof bank)[0]) => boolean)[] = [
       q => q.difficulty === TEMPLATE[slot] && q.kind === kind && !cats.has(q.categoryId),
       q => q.difficulty === TEMPLATE[slot] && q.kind === kind && q.categoryId !== prev,
@@ -96,7 +114,7 @@ for (;;) {
       q => q.categoryId !== prev,
     ];
     let pick: (typeof bank)[0] | undefined;
-    for (const ok of tries) { pick = pool.find(q => !used.has(q.questionId) && !day.includes(q) && ok(q)); if (pick) break }
+    for (const ok of tries) { pick = pool.find(q => !used.has(q.questionId) && !day.includes(q) && fresh(q) && ok(q)); if (pick) break }
     if (!pick) break;
     day.push(pick);
   }
@@ -109,6 +127,7 @@ for (;;) {
 
 mkdirSync(root, { recursive: true });
 writeFileSync(join(root, 'bank.json'), JSON.stringify(bank, null, 1));
+writeFileSync(join(root, 'topics.json'), JSON.stringify(Object.fromEntries(bank.map(q => [q.revisionId, topicsOf(q.prompt)])), null, 1));
 writeFileSync(join(root, 'schedule.json'), JSON.stringify({ generatedAt: new Date().toISOString(), note: 'Frozen daily sets. Day N (1-based ordinal, Pacific calendar from 2026-11-30) = days[(N-1) % days.length].', days }, null, 1));
 const kinds = bank.reduce((a, q) => ((a[q.kind] = (a[q.kind] ?? 0) + 1), a), {} as Record<string, number>);
 console.log(JSON.stringify({ accepted: bank.length, kinds, days: days.length, unused: bank.length - used.size, issues: issues.length }, null, 1));

@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-11-30T22:23:04.846Z",
+ "generatedAt": "2026-12-01T00:07:08.917Z",
  "note": "Frozen daily sets. Day N (1-based ordinal, Pacific calendar from 2026-11-30) = days[(N-1) % days.length].",
  "days": [
   [
    "af-budweiser-cal@1",
-   "ah-beer-abv@1",
-   "ab-breaths-minute@1",
+   "ab-air-nitrogen@1",
+   "eve-penny-cost-2024@1",
    "an-rainforest-land@1",
    "ap-iss-altitude@1",
    "ap-japan-mountains@1",
@@ -13,9 +13,9 @@
   ],
   [
    "af-glazed-donut-cal@1",
-   "ab-air-nitrogen@1",
-   "eve-penny-cost-2024@1",
-   "ah-bulb-light@1",
+   "ah-beer-abv@1",
+   "ab-breaths-minute@1",
+   "ap-iss-gravity@1",
    "an-thunder-mile@1",
    "ap-russia-land@1",
    "fc-terracotta-army@1"
@@ -24,10 +24,10 @@
    "af-cheeseburger-cal@1",
    "s-forest@1",
    "ap-grand-canyon-length@1",
-   "ap-iss-gravity@1",
+   "ah-bulb-light@1",
    "ab-body-temp@1",
    "ag-dice-eight-plus@1",
-   "fh-two-by-four@1"
+   "fc-caesar-stab-wounds@1"
   ],
   [
    "af-apple-cal@1",
@@ -36,12 +36,12 @@
    "fc-golf-ball-vs-hole@1",
    "an-cow-pregnancy@1",
    "ap-south-america-land@1",
-   "fc-caesar-stab-wounds@1"
+   "q-titanic@1"
   ],
   [
    "af-egg-protein@1",
    "ag-monopoly-properties@1",
-   "an-egg-hatch@1",
+   "ap-iss-speed@1",
    "cul-letter-e-frequency@1",
    "ag-shot-clock@1",
    "ab-brain-energy@1",
@@ -50,11 +50,11 @@
   [
    "q-bigmac@1",
    "ag-red-face-cards@1",
-   "ap-iss-speed@1",
-   "fl-octopus-arm-neurons@1",
+   "an-egg-hatch@1",
+   "ag-ten-k-of-marathon@1",
    "eve-us-federal-min-wage@1",
    "ab-brain-water@1",
-   "ap-golden-gate-length@1"
+   "fh-two-by-four@1"
   ],
   [
    "ap-china-people@1",
@@ -63,7 +63,7 @@
    "ag-two-red-cards@1",
    "ab-adult-teeth@1",
    "s-urban@1",
-   "q-titanic@1"
+   "ah-hurricane-mph@1"
   ],
   [
    "af-oreo-cal@1",
@@ -72,7 +72,7 @@
    "fl-hand-bones@1",
    "ag-monopoly-start-cash@1",
    "fc-wall-vs-equator@1",
-   "ah-hurricane-mph@1"
+   "ap-golden-gate-length@1"
   ],
   [
    "fc-soccer-match-length@1",
@@ -87,55 +87,55 @@
    "ag-rubiks-stickers@1",
    "fl-elephant-eating@1",
    "ah-100kmh-mph@1",
-   "ag-ten-k-of-marathon@1",
+   "ah-banknote-cotton@1",
    "hea-oldest-person-age@1",
-   "fh-led-savings@1",
-   "fl-small-intestine@1"
+   "s-asia@1",
+   "ag-half-marathon-km@1"
   ],
   [
    "ag-darts-max@1",
-   "s-lefthanded@1",
+   "fh-led-savings@1",
    "an-greyhound-speed@1",
    "ab-cousin-dna@1",
    "tec-fifa-pitch-length@1",
-   "s-asia@1",
-   "fc-rotk-length@1"
+   "sci-glacier-freshwater@1",
+   "ap-rushmore-face@1"
   ],
   [
    "ab-calories-women@1",
    "ag-chess-knights@1",
    "fh-dollar-length@1",
-   "s-freshwater@1",
+   "fl-octopus-arm-neurons@1",
    "tw-human-chromosomes@1",
-   "sci-glacier-freshwater@1",
-   "ag-half-marathon-km@1"
+   "te-original-colonies@1",
+   "geo-ocean-average-depth@1"
   ],
   [
    "fc-minecraft-day@1",
-   "fl-skin-weight@1",
+   "s-lefthanded@1",
    "geo-brazil-population@1",
-   "fl-beetle-share@1",
+   "s-freshwater@1",
    "tec-basketball-hoop-height@1",
-   "te-original-colonies@1",
-   "fh-dollar-lifespan@1"
+   "fl-skin-weight@1",
+   "fc-rotk-length@1"
   ],
   [
    "eve-coke-can-us-kcal@1",
    "an-avocado-water@1",
    "tw-earth-sun-dist@1",
-   "ah-banknote-cotton@1",
-   "ap-big-ben-height@1",
+   "ap-alaska-share@1",
+   "fc-fortnite-players@1",
    "s-insects@1",
-   "fc-apollo-11-duration@1"
+   "fl-small-intestine@1"
   ],
   [
-   "fc-fortnite-players@1",
+   "ap-big-ben-height@1",
    "s-internet@1",
    "af-butter-stick-tbsp@1",
-   "ap-alaska-share@1",
+   "fl-beetle-share@1",
    "ah-feet-mile@1",
    "fl-newborn-head@1",
-   "q-grizzly@1"
+   "fh-dollar-lifespan@1"
   ],
   [
    "nat-lion-male-weight@1",
@@ -144,7 +144,7 @@
    "ab-feet-bones@1",
    "fc-baseball-innings@1",
    "sci-seawater-salinity@1",
-   "fc-mario-levels@1"
+   "fc-apollo-11-duration@1"
   ],
   [
    "af-wine-bottle-ml@1",
@@ -152,7 +152,7 @@
    "ap-grand-canyon-depth@1",
    "tf-roulette-green@1",
    "nat-cheetah-speed@1",
-   "ah-spirits-abv@1",
+   "te-14k-gold@1",
    "fc-titanic-sinking-time@1"
   ],
   [
@@ -166,12 +166,12 @@
   ],
   [
    "sci-mars-year@1",
-   "te-14k-gold@1",
+   "ah-spirits-abv@1",
    "ag-bowling-perfect@1",
    "ap-dead-sea-salt@1",
    "ab-calories-men@1",
    "tw-water-expands@1",
-   "an-snow-to-water@1"
+   "q-grizzly@1"
   ],
   [
    "ap-canada-area@1",
@@ -180,7 +180,7 @@
    "fl-backbone-species@1",
    "sci-speed-of-sound@1",
    "ag-roulette-red@1",
-   "an-newborn-giraffe@1"
+   "an-snow-to-water@1"
   ],
   [
    "ap-empire-state-height@1",
@@ -189,7 +189,7 @@
    "af-salt-sodium@1",
    "sci-earth-age@1",
    "ap-moon-visible@1",
-   "an-earth-tilt@1"
+   "an-newborn-giraffe@1"
   ],
   [
    "tw-africa-countries@1",
@@ -198,7 +198,7 @@
    "tf-birthday-23@1",
    "sci-elements-count@1",
    "ap-mars-gravity@1",
-   "fl-bamboo-growth@1"
+   "fc-mario-levels@1"
   ],
   [
    "ap-pisa-height@1",
@@ -207,7 +207,7 @@
    "fw-europe-land@1",
    "nat-giraffe-height@1",
    "ah-orange-water@1",
-   "ap-rushmore-face@1"
+   "an-earth-tilt@1"
   ],
   [
    "ab-resting-hr@1",
@@ -216,7 +216,7 @@
    "eve-pct-cucumber-water@1",
    "fh-counter-height@1",
    "fc-hoop-ball-width@1",
-   "an-emperor-penguin-height@1"
+   "fl-bamboo-growth@1"
   ],
   [
    "ab-baby-teeth@1",
@@ -225,7 +225,7 @@
    "fc-titanic-died-pct@1",
    "hea-recommended-sleep-hours@1",
    "fh-nickel-is-nickel@1",
-   "fl-strawberry-seeds@1"
+   "an-emperor-penguin-height@1"
   ],
   [
    "ab-exercise-minutes@1",
@@ -234,7 +234,7 @@
    "ah-coins-sum@1",
    "fl-cat-lifespan@1",
    "te-km-of-mile@1",
-   "geo-ocean-average-depth@1"
+   "fw-eiffel-steps@1"
   ],
   [
    "geo-antarctica-area@1",
@@ -243,7 +243,7 @@
    "ap-everest-oxygen@1",
    "ab-handwash-seconds@1",
    "tf-scrabble-vowel-tiles@1",
-   "fw-eiffel-steps@1"
+   "fl-strawberry-seeds@1"
   ],
   [
    "fw-russia-timezones@1",
@@ -252,7 +252,7 @@
    "s-ocean@1",
    "ah-aa-volts@1",
    "nat-muscle-weight@1",
-   "fw-dead-sea-depth@1"
+   "geo-tokyo-urban-population@1"
   ],
   [
    "ab-ribs@1",
@@ -270,7 +270,7 @@
    "fw-cloud-cover@1",
    "af-chicken-temp@1",
    "ah-carrot-water@1",
-   "geo-tokyo-urban-population@1"
+   "fw-dead-sea-depth@1"
   ],
   [
    "eve-snickers-kcal@1",
@@ -467,22 +467,22 @@
    "hea-bolt-top-speed@1",
    "geo-atlantic-ocean-share@1",
    "tf-piano-key-count@1",
-   "fl-dog-sleep@1",
-   "geo-challenger-deep-depth@1"
+   "tw-land-asia@1",
+   "fl-horse-pregnancy@1"
   ],
   [
    "tec-messi-ballon-dor-count@1",
-   "tw-land-asia@1",
-   "fl-horse-pregnancy@1",
-   "te-deck-face-cards@1",
-   "hea-heartbeats-per-day@1",
+   "fl-dog-sleep@1",
+   "geo-challenger-deep-depth@1",
    "fl-hen-laying-days@1",
-   "fl-newborn-bones@1"
+   "hea-heartbeats-per-day@1",
+   "te-deck-face-cards@1",
+   "fl-cow-milk-daily@1"
   ],
   [
    "fw-nyc-london@1",
    "te-two-dice-seven@1",
-   "fl-cow-milk-daily@1",
+   "fl-newborn-bones@1",
    "nat-watermelon-water@1",
    "sci-moonwalkers@1",
    "fw-washington-monument@1",
