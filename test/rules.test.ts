@@ -153,3 +153,12 @@ describe('T05b no repeated topic within a day', () => {
     });
   });
 });
+
+describe('T05c whole numbers only', () => {
+  it('every scheduled answer is a whole number with no decimal input', () => {
+    for (let n = 1; n <= SCHEDULE.length; n++) for (const q of dailySet(n)) {
+      expect(Number.isInteger(q.canonicalAnswer), `${q.revisionId} = ${q.canonicalAnswer}`).toBe(true);
+      expect(q.decimalPlaces).toBe(0);
+    }
+  });
+});

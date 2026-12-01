@@ -5,8 +5,9 @@ import { DRAFT_BANK, QuestionRevision, STAT_BANK } from './content-core';
 export * from './content-core';
 
 const generated = bankJson as unknown as QuestionRevision[];
-/** Every question a live or past attempt might reference. Hand-written core first, generated after. */
-export const BANK: QuestionRevision[] = [...DRAFT_BANK, ...STAT_BANK, ...generated.filter(g => ![...DRAFT_BANK, ...STAT_BANK].some(c => c.revisionId === g.revisionId))];
+// the built bank wins (it carries editorial rewording and whole-number answers); hand-written
+// originals are kept only for ids it no longer contains, so old saved games still resolve
+export const BANK: QuestionRevision[] = [...generated, ...[...DRAFT_BANK, ...STAT_BANK].filter(c => !generated.some(g => g.revisionId === c.revisionId))];
 const byId = new Map(BANK.map(q => [q.revisionId, q]));
 export const SCHEDULE: string[][] = (scheduleJson as { days: string[][] }).days;
 

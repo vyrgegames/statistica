@@ -145,7 +145,7 @@ function roundView() {
       <h2 class="prompt" id="q" tabindex="-1">${h(prompt.prompt)}</h2></section>
     <form class="dock inputbar fade-in" id="f" novalidate>
       <div class="ring" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" class="track"/><circle cx="20" cy="20" r="17" class="arc" id="ring"/></svg><span id="timer" role="timer">30</span></div>
-      <div class="field"><input id="g" ${touch ? 'readonly inputmode="none" tabindex="-1"' : 'inputmode="decimal"'} autocomplete="off" aria-label="Your guess in ${h(prompt.unitLabel)}" aria-describedby="err" placeholder="your estimate…" /><span class="unit">${h(prompt.unitLabel)}</span></div>
+      <div class="field"><input id="g" ${touch ? 'readonly inputmode="none" tabindex="-1"' : 'inputmode="numeric" pattern="[0-9,]*"'} autocomplete="off" aria-label="Your guess in ${h(prompt.unitLabel)}" aria-describedby="err" placeholder="your estimate…" /><span class="unit">${h(prompt.unitLabel)}</span></div>
       <button class="btn lock" id="lock">LOCK IN</button>
       ${touch ? `<div class="keypad" role="group" aria-label="Number pad">${['1', '2', '3', '4', '5', '6', '7', '8', '9', prompt.decimalPlaces > 0 ? '.' : '', '0', 'del']
         .map(k => k ? `<button type="button" class="key${k === 'del' ? ' del' : ''}" data-k="${k}" aria-label="${k === 'del' ? 'Delete' : k}">${k === 'del' ? '⌫' : k}</button>` : '<span></span>').join('')}</div>` : ''}

@@ -17,7 +17,6 @@
  ],
  "q-grizzly@1": [],
  "s-insects@1": [],
- "s-freshwater@1": [],
  "s-asia@1": [],
  "s-bodywater@1": [],
  "s-ocean@1": [
@@ -29,6 +28,7 @@
  "s-urban@1": [],
  "ab-air-oxygen@1": [],
  "ab-air-nitrogen@1": [],
+ "ab-left-handed@1": [],
  "ab-life-asleep@1": [
   "sleep"
  ],
@@ -200,7 +200,6 @@
  "ah-tsa-liquids@1": [],
  "ah-fridge-temp@1": [],
  "ah-smoke-alarm-life@1": [],
- "ah-aa-volts@1": [],
  "ah-hurricane-mph@1": [],
  "an-strawberry-water@1": [],
  "an-grapes-water@1": [],
@@ -330,12 +329,6 @@
   "cola"
  ],
  "eve-snickers-kcal@1": [],
- "eve-us-federal-min-wage@1": [
-  "moneyus"
- ],
- "eve-penny-cost-2024@1": [
-  "moneyus"
- ],
  "eve-dollar-bill-weight@1": [
   "moneyus"
  ],
@@ -585,7 +578,6 @@
  "hea-world-life-expectancy@1": [],
  "hea-japan-life-expectancy@1": [],
  "hea-world-population@1": [],
- "hea-bolt-100m-record@1": [],
  "hea-bolt-top-speed@1": [],
  "hea-oldest-person-age@1": [],
  "hea-blinks-per-minute@1": [],
@@ -657,7 +649,6 @@
  ],
  "sci-antarctica-ice@1": [],
  "sci-glacier-freshwater@1": [],
- "sci-seawater-salinity@1": [],
  "tec-ps5-us-launch-price@1": [
   "moneyus"
  ],

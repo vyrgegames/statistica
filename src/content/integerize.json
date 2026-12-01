@@ -1,0 +1,27 @@
+{
+ "_note": "Whole-number answers only. Unit conversions applied by scripts/build-bank.ts; anything else with a fractional answer is rounded if the change is <=6%, otherwise cut.",
+ "convert": {
+  "ap-china-people": { "prompt": "How many people live in China, in millions?", "answer": 1410, "unit": "million" },
+  "ap-london-people": { "prompt": "How many people live in London?", "answer": 8800000, "unit": "people" },
+  "ap-paris-people": { "prompt": "How many people live in the city of Paris itself?", "answer": 2100000, "unit": "people" },
+  "hea-world-population": { "prompt": "How many people live on Earth, in billions?", "answer": 8, "unit": "billion" },
+  "sci-earth-age": { "prompt": "How old is Earth, in millions of years?", "answer": 4540, "unit": "million years" },
+  "geo-russia-area": { "prompt": "What is the total area of Russia, in square kilometres?", "answer": 17100000, "unit": "km²" },
+  "geo-antarctica-area": { "prompt": "What is the area of Antarctica, in square kilometres?", "answer": 14200000, "unit": "km²" },
+  "geo-sahara-area": { "prompt": "What is the area of the Sahara Desert, in square kilometres?", "answer": 9200000, "unit": "km²" },
+  "geo-australia-area": { "prompt": "What is the total area of Australia, in square kilometres?", "answer": 7700000, "unit": "km²" },
+  "hea-brain-weight": { "prompt": "How much does an average adult human brain weigh, in grams?", "answer": 1400, "unit": "grams" },
+  "hea-newborn-birth-weight": { "prompt": "What is the average birth weight of a full-term baby, in grams?", "answer": 3300, "unit": "grams" },
+  "nat-giraffe-height": { "prompt": "How tall can an adult male giraffe grow, in centimetres?", "answer": 550, "unit": "cm" },
+  "an-newborn-giraffe": { "prompt": "How tall is a newborn giraffe, in centimetres?", "answer": 180, "unit": "cm" },
+  "sci-sunlight-travel-time": { "prompt": "How many seconds does sunlight take to reach Earth?", "answer": 500, "unit": "seconds" },
+  "fc-bohemian-rhapsody-length": { "prompt": "How long is Queen's song Bohemian Rhapsody, in seconds?", "answer": 355, "unit": "seconds" },
+  "fc-apollo-11-duration": { "prompt": "How many hours did the Apollo 11 mission last, from launch to splashdown?", "answer": 195, "unit": "hours" },
+  "fh-dollar-length": { "prompt": "How long is a US dollar bill, in millimetres?", "answer": 156, "unit": "mm" },
+  "fh-two-by-four": { "prompt": "How wide is a standard 2x4 board actually, in millimetres?", "answer": 89, "unit": "mm" },
+  "fh-dollar-lifespan": { "prompt": "How many months does a US one-dollar bill last in circulation, on average?", "answer": 79, "unit": "months" },
+  "fl-hair-growth": { "prompt": "How many millimetres does scalp hair grow in a month?", "answer": 13, "unit": "mm" },
+  "ah-gallon-litres": { "prompt": "How many millilitres are in one US gallon?", "answer": 3785, "unit": "mL" }
+ },
+ "cut": ["hea-bolt-100m-record", "ah-aa-volts", "eve-us-federal-min-wage", "s-freshwater", "sci-seawater-salinity"]
+}

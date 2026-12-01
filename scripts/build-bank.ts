@@ -53,6 +53,24 @@ try {
   console.log(`editorial: ${cut} cut, ${reworded} reworded`);
 } catch { /* no editorial file yet */ }
 
+// whole numbers only: convert units where natural, round small changes, cut the rest
+{
+  const ig = JSON.parse(readFileSync(join(root, 'integerize.json'), 'utf8')) as { convert: Record<string, { prompt: string; answer: number; unit: string }>; cut: string[] };
+  let conv = 0, rounded = 0, dropped = 0;
+  for (let i = items.length - 1; i >= 0; i--) {
+    const q = items[i], c = ig.convert[q.id];
+    if (ig.cut.includes(q.id)) { items.splice(i, 1); dropped++; continue }
+    if (c) { items[i] = { ...q, prompt: c.prompt, answer: c.answer, unit: c.unit, decimals: 0 }; conv++; continue }
+    if (!Number.isInteger(q.answer)) {
+      const r = Math.round(q.answer);
+      if (r >= 1 && Math.abs(r - q.answer) / q.answer <= 0.06) { items[i] = { ...q, answer: r, decimals: 0 }; rounded++ }
+      else { items.splice(i, 1); dropped++; issues.push(`cut ${q.id}: ${q.answer} can't become a whole number cleanly`); continue }
+    }
+    items[i].decimals = 0;
+  }
+  console.log(`whole numbers: ${conv} converted, ${rounded} rounded, ${dropped} cut`);
+}
+
 // de-duplicate: exact id, then near-identical prompts (token Jaccard)
 const tok = (s: string) => new Set(s.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length > 3 && !['what', 'percentage', 'many', 'much', 'average', 'world', 'about', 'roughly', 'approximately'].includes(w)));
 const kept: Raw[] = []; const seen = new Set<string>();
@@ -72,7 +90,7 @@ for (const q of items) {
 const bank = kept.map(q => ({
   questionId: q.id, revisionId: `${q.id}@1`, prompt: q.prompt, categoryId: q.category, difficulty: q.difficulty, kind: q.kind,
   canonicalAnswer: q.answer, unitLabel: q.unit, decimalPlaces: q.decimals,
-  inputMin: q.kind === 'stat' ? 0.1 : 10 ** -q.decimals, inputMax: q.kind === 'stat' ? 100 : Math.max(1e6, 10 ** Math.ceil(Math.log10(q.answer) + 3)),
+  inputMin: 1, inputMax: q.kind === 'stat' ? 100 : Math.max(1e6, 10 ** Math.ceil(Math.log10(q.answer) + 3)),
   explanation: '', source: q.source, referenceYear: q.referenceYear ?? null, confidence: q.confidence ?? 'medium', reviewStatus: 'draft' as const,
 }));
 
