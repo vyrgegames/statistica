@@ -500,3 +500,7 @@ html, body { position: fixed; inset: 0; overscroll-behavior: none; touch-action:
 .inputbar .field input { width: 100%; min-width: 0; }
 .inputbar .btn.lock, .inputbar .ring { flex: none; }
 @media (max-width: 420px) { .btn.lock { padding: 0 12px; } .inputbar .field .unit { font-size: 13px; padding-left: 6px; } }
+#space { will-change: transform; }
+body.kb #app { padding-bottom: 8px; }
+body.kb .qpanel { margin-bottom: 8px; }
+body.kb .hud, body.kb .topbar { opacity: .85; }

@@ -17,7 +17,12 @@ const vv = window.visualViewport;
 function fitViewport() {
   const h = vv ? vv.height : innerHeight, top = vv ? vv.offsetTop : 0;
   app.style.height = `${h}px`;
-  app.style.transform = top ? `translateY(${top}px)` : '';
+  const shift = top ? `translateY(${top}px)` : '';
+  app.style.transform = shift;
+  // the scene follows the visible area too, so it always fills the space behind the keyboard
+  const space = document.getElementById('space'); if (space) space.style.transform = shift;
+  // keyboard open: it covers the home-indicator inset, so drop that padding and sit right above it
+  document.body.classList.toggle('kb', h < innerHeight * 0.85 || h < (screen.height || innerHeight) * 0.7);
   if (scrollY || scrollX) scrollTo(0, 0);
 }
 vv?.addEventListener('resize', fitViewport); vv?.addEventListener('scroll', fitViewport);

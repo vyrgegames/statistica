@@ -163,7 +163,7 @@ export class Scene {
    * width changes or the height grows — opening the keyboard never triggers a repaint.
    */
   private resize() {
-    const w = innerWidth, h = Math.max(innerHeight, document.documentElement.clientHeight, screen.height || 0);
+    const w = innerWidth, h = Math.max(innerHeight, document.documentElement.clientHeight, screen.height || 0) + (w < 700 ? 120 : 0); // spare height for iOS keyboard animation
     const sameWidth = w === this.cssW;
     if (sameWidth && h <= this.cssH) return;
     this.cssH = sameWidth ? Math.max(h, this.cssH) : h; this.cssW = w;
