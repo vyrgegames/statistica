@@ -87,7 +87,6 @@ function hud(right: string) {
   return `<header class="topbar">
     <div class="chip"><small>SCORE</small><b id="hud-score">${total}</b></div>
     <div class="prog" aria-label="Question ${a.currentIndex + 1} of 7"><div class="pips">${pips}</div><small>QUESTION ${a.currentIndex + 1} OF 7</small></div>
-    <div></div>
     <div class="corner">${right}</div></header>`;
 }
 

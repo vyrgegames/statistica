@@ -504,3 +504,7 @@ html, body { position: fixed; inset: 0; overscroll-behavior: none; touch-action:
 body.kb #app { padding-bottom: 8px; }
 body.kb .qpanel { margin-bottom: 8px; }
 body.kb .hud, body.kb .topbar { opacity: .85; }
+/* settings gear sits in the top bar's right column, level with the Score box */
+.topbar .corner { position: static; justify-self: end; align-self: start; display: flex; align-items: center; min-height: 52px; }
+.topbar .corner .icon-btn { width: 44px; height: 44px; display: grid; place-items: center; padding: 0; font-size: 22px; }
+@media (max-width: 560px) { .topbar .corner { min-height: 46px; } .topbar .corner { top: auto; right: auto; } }
