@@ -328,7 +328,7 @@ function results() {
         const t = tierOf(x.rc.points, x.rc.normalizedGuess !== null);
         return `<div class="bar t-${t}"><b>${x.rc.points}</b><span class="col"><i style="height:${Math.max(4, x.rc.points)}%;animation-delay:${300 + i * 80}ms"></i></span><small>Q${i + 1}</small></div>`;
       }).join('')}</div>
-      <div class="row"><button class="btn" id="share">Share</button><button class="btn ghost" id="copy">Copy Result</button></div>
+      <div class="row"><button class="btn" id="share">Share</button></div>
       <div class="err" id="copied" role="status" style="color:var(--muted);text-align:center"></div>
     </section>
     <section class="answers">
@@ -360,7 +360,6 @@ function results() {
   else { const t0 = performance.now(); const step = (t: number) => { const k = Math.min(1, (t - t0) / 1600); big.textContent = String(Math.round(total * (1 - (1 - k) ** 3))); if (k < 1) requestAnimationFrame(step); else big.classList.add('pulse') }; requestAnimationFrame(step) }
   const copied = document.getElementById('copied')!;
   const copy = async () => { try { await navigator.clipboard.writeText(share); copied.textContent = 'Copied.' } catch { copied.innerHTML = `<textarea readonly style="width:100%;background:none;color:inherit;border:0" onclick="this.select()">${h(share)}</textarea>` } };
-  document.getElementById('copy')!.onclick = copy;
   document.getElementById('share')!.onclick = () => (navigator.share ? navigator.share({ text: share }).catch(() => {}) : copy());
 }
 
