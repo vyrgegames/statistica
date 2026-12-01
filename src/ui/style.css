@@ -484,17 +484,17 @@ html, body { position: fixed; inset: 0; overscroll-behavior: none; touch-action:
 .field input { font-size: max(16px, 1em); }  /* ≥16px stops iOS zooming into the field */
 
 /* ===== v11: screen transitions ===== */
-.ghost { position: fixed; top: 0; left: 0; right: 0; display: flex; flex-direction: column; z-index: 3; pointer-events: none;
+.screen-ghost { position: fixed; top: 0; left: 0; right: 0; display: flex; flex-direction: column; z-index: 3; pointer-events: none;
   padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom));
   transition: opacity 180ms var(--ease-out), transform 180ms var(--ease-out), filter 180ms ease; }
-.ghost.out { opacity: 0; transform: translateY(8px) !important; filter: blur(2px); }
+.screen-ghost.out { opacity: 0; transform: translateY(8px) !important; filter: blur(2px); }
 #app.enter > * { animation: screenIn 260ms var(--ease-out) both; }
 #app.enter > *:nth-child(2) { animation-delay: 40ms; }
 #app.enter > *:nth-child(3) { animation-delay: 70ms; }
 #app.enter > *:nth-child(4) { animation-delay: 90ms; }
 @keyframes screenIn { from { opacity: 0; transform: translateY(10px); filter: blur(2px); } to { opacity: 1; transform: none; filter: none; } }
 .fade-in { animation: none; }  /* superseded by the screen transition above */
-@media (max-width: 560px) { .ghost { padding-left: 12px; padding-right: 12px; } }
+@media (max-width: 560px) { .screen-ghost { padding-left: 12px; padding-right: 12px; } }
 .inputbar { min-width: 0; width: 100%; }
 .inputbar .field { min-width: 0; flex: 1 1 0; }
 .inputbar .field input { width: 100%; min-width: 0; }
@@ -536,3 +536,22 @@ body.kb .hud, body.kb .topbar { opacity: .85; }
 /* the skip link floats over the (still hidden) Next area, so the panel never changes height */
 .morewrap { position: relative; }
 .skipover { position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%); }
+
+/* ===== v13: polish pass ===== */
+/* toggles instead of native checkboxes */
+label.opt { cursor: pointer; font-size: 15px; color: #e6e2ff; }
+label.opt input[type=checkbox] { appearance: none; -webkit-appearance: none; width: 44px; height: 26px; margin: 0; flex: none; position: relative; cursor: pointer;
+  background: rgba(255,255,255,.1); border: 1.5px solid var(--brand-edge); border-radius: 14px; transition: background-color 160ms ease, border-color 160ms ease; }
+label.opt input[type=checkbox]::after { content: ''; position: absolute; top: 3px; left: 3px; width: 17px; height: 17px; border-radius: 50%; background: #c9c2ee;
+  transition: transform 180ms var(--ease-out), background-color 160ms ease; }
+label.opt input[type=checkbox]:checked { background: rgba(66,191,228,.35); border-color: var(--cyan); }
+label.opt input[type=checkbox]:checked::after { transform: translateX(18px); background: #fff; }
+label.opt input[type=checkbox]:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+.panel .src { margin: 6px 0 0; }
+/* home: two clean lines instead of a wrapped sentence */
+.home .fine .brk { display: none; }
+@media (max-width: 560px) { .home .fine .sep { display: none; } .home .fine .brk { display: inline; } .home .fine { line-height: 1.6; } }
+/* statistics: tidy 2-column grid, last tile spans */
+.stats { grid-template-columns: 1fr 1fr; }
+.stats div:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.stats b { font: 30px/1 var(--num); }

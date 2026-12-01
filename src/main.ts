@@ -38,7 +38,7 @@ Object.defineProperty(app, 'innerHTML', {
     const calm = document.body.classList.contains('rm');
     if (!calm && app.childElementCount) {
       const g = app.cloneNode(true) as HTMLElement;
-      g.removeAttribute('id'); g.classList.add('ghost'); g.setAttribute('aria-hidden', 'true'); g.inert = true;
+      g.removeAttribute('id'); g.classList.add('screen-ghost'); g.setAttribute('aria-hidden', 'true'); g.inert = true;
       g.querySelectorAll('[id]').forEach(n => n.removeAttribute('id'));
       g.style.height = app.style.height; g.style.transform = app.style.transform;
       document.body.appendChild(g);
@@ -107,10 +107,12 @@ function home() {
       <h1 class="title" data-text="STATISTICA">STATISTICA</h1>
       <p class="tag">HOW FAR CAN YOUR KNOWLEDGE TAKE YOU?</p><p class="fine top">7 questions · 30 seconds each · closer guesses fly farther</p>
       <button class="btn" id="play" ${a?.state === 'expired' ? 'disabled' : ''}>${label}</button>
-      <p class="fine">DAILY CHALLENGE #${String(d.ordinal).padStart(3, '0')} · 7 questions · resets in <span id="reset">${resetIn()}</span></p>
+      <p class="fine">DAILY CHALLENGE #${String(d.ordinal).padStart(3, '0')}<span class="sep"> · </span><br class="brk">Next challenge in <span id="reset">${resetIn()}</span></p>
       ${d.damaged ? `<p class="err">Saved progress for today is damaged and can’t be replayed officially.</p>` : ''}
       <nav class="nav"><button class="link" data-go="how">How to Play</button><button class="link" data-go="stats">Statistics</button></nav>
     </section>`;
+  clearInterval(timerId);
+  timerId = window.setInterval(() => { const el = document.getElementById('reset'); if (el) el.textContent = resetIn(); else clearInterval(timerId) }, 20_000);
   const play = document.getElementById('play') as HTMLButtonElement;
   play.disabled = play.disabled || d.damaged;
   play.onclick = () => {
@@ -383,7 +385,7 @@ function terms() {
 function settings() {
   const wasPlaying = attempt && attempt.state === 'active';
   panel('Settings', `<label class="opt">Sound effects <input type="checkbox" id="snd" ${sfx.enabled ? 'checked' : ''}></label><label class="opt">Reduced motion <input type="checkbox" id="rm" ${scene.reducedMotion ? 'checked' : ''}></label>
-    <p class="src">${wasPlaying ? 'Your timer keeps running while this is open. ' : ''}Music arrives with the audio pass.</p>
+    <p class="src">${wasPlaying ? 'Your timer keeps running while this is open. ' : ''}</p>
     <button class="link" id="reset" style="color:var(--bad)">Reset local data…</button>
     <button class="link tos-link" data-go="terms">Terms &amp; notices</button>`);
   (document.getElementById('rm') as HTMLInputElement).onchange = e => { prefs.reducedMotion = (e.target as HTMLInputElement).checked; localStorage.setItem('statistica:prefs', JSON.stringify(prefs)); applyPrefs() };

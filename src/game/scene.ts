@@ -159,6 +159,7 @@ export class Scene {
   }
 
   private cssW = 0; private cssH = 0; private shipK = 1;
+  private vigKey = ''; private vigGrad: CanvasGradient | null = null;
   /**
    * The canvas covers the LARGEST viewport seen at this width (so it is never cut off when a
    * mobile keyboard or browser bar changes the visible height), and is only rebuilt when the
@@ -402,9 +403,15 @@ export class Scene {
       ctx.globalAlpha = 1;
     }
     const cw = this.canvas.width, ch = this.canvas.height;
-    const v = ctx.createRadialGradient(cw / 2, ch * 0.45, Math.min(cw, ch) * (0.35 - hyper * 0.1), cw / 2, ch * 0.45, Math.max(cw, ch) * 0.75);
-    const edge = kind === 'bad' ? `rgba(60,0,20,${0.55 + this.shake * 0.3})` : kind === 'gold' ? `rgba(80,40,0,${0.4 + hyper * 0.3})` : `rgba(5,3,20,${0.55 + hyper * 0.2})`;
-    v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, edge);
+    const vq = Math.round(hyper * 20) / 20;
+    const edge = kind === 'bad' ? `rgba(60,0,20,${(0.55 + this.shake * 0.3).toFixed(2)})` : kind === 'gold' ? `rgba(80,40,0,${(0.4 + vq * 0.3).toFixed(2)})` : `rgba(5,3,20,${(0.55 + vq * 0.2).toFixed(2)})`;
+    const vKey = `${cw}x${ch}:${vq}:${edge}`;
+    if (this.vigKey !== vKey) {
+      this.vigKey = vKey;
+      this.vigGrad = ctx.createRadialGradient(cw / 2, ch * 0.45, Math.min(cw, ch) * (0.35 - vq * 0.1), cw / 2, ch * 0.45, Math.max(cw, ch) * 0.75);
+      this.vigGrad.addColorStop(0, 'rgba(0,0,0,0)'); this.vigGrad.addColorStop(1, edge);
+    }
+    const v = this.vigGrad!;
     ctx.fillStyle = v; ctx.fillRect(0, 0, cw, ch);
     if (this.flash > 0) { ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = this.flash * 0.35; ctx.fillStyle = `rgb(${this.flashColor})`; ctx.fillRect(0, 0, cw, ch); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over' }
   }
