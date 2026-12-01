@@ -76,6 +76,8 @@ let attempt: Attempt | null = null;
 const syncGold = (a: Attempt | null) => (scene.golden = !!a?.rounds.some(r => r.receipt?.points === 100));
 let timerId = 0;
 const fmt = (n: number) => n.toLocaleString('en-US');
+/** Phones and tablets get the in-game number pad instead of the native keyboard. */
+const touch = matchMedia('(pointer: coarse)').matches;
 const h = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 const say = (s: string) => { live.textContent = ''; setTimeout(() => (live.textContent = s), 30) };
 const markColor = (p: number) => `rgb(${p >= 100 ? '255,210,90' : p >= 95 ? '90,216,255' : p >= 85 ? '90,255,176' : p >= 65 ? '184,240,74' : p >= 40 ? '255,162,74' : '255,72,96'})`; // tier colours
@@ -136,8 +138,10 @@ function roundView() {
       <h2 class="prompt" id="q" tabindex="-1">${h(prompt.prompt)}</h2></section>
     <form class="dock inputbar fade-in" id="f" novalidate>
       <div class="ring" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" class="track"/><circle cx="20" cy="20" r="17" class="arc" id="ring"/></svg><span id="timer" role="timer">30</span></div>
-      <div class="field"><input id="g" inputmode="decimal" autocomplete="off" aria-label="Your guess in ${h(prompt.unitLabel)}" aria-describedby="err" placeholder="your estimate…" /><span class="unit">${h(prompt.unitLabel)}</span></div>
+      <div class="field"><input id="g" ${touch ? 'readonly inputmode="none" tabindex="-1"' : 'inputmode="decimal"'} autocomplete="off" aria-label="Your guess in ${h(prompt.unitLabel)}" aria-describedby="err" placeholder="your estimate…" /><span class="unit">${h(prompt.unitLabel)}</span></div>
       <button class="btn lock" id="lock">LOCK IN</button>
+      ${touch ? `<div class="keypad" role="group" aria-label="Number pad">${['1', '2', '3', '4', '5', '6', '7', '8', '9', prompt.decimalPlaces > 0 ? '.' : '', '0', 'del']
+        .map(k => k ? `<button type="button" class="key${k === 'del' ? ' del' : ''}" data-k="${k}" aria-label="${k === 'del' ? 'Delete' : k}">${k === 'del' ? '⌫' : k}</button>` : '<span></span>').join('')}</div>` : ''}
     </form>
     <div class="dock err" id="err" role="alert"></div>`;
   bindNav();
@@ -149,7 +153,23 @@ function roundView() {
   const { deadlineAt } = auth.beginRound(a);
   let rev = r.draft?.rev ?? 0;
   if (r.draft) input.value = r.draft.raw;
-  input.focus();
+  if (!touch) input.focus();
+  // Built-in number pad on touch screens: the native keyboard would scroll the page and hide the scene.
+  document.querySelectorAll<HTMLButtonElement>('.keypad .key').forEach(b => {
+    b.onpointerdown = e => e.preventDefault(); // keep focus where it is
+    b.onclick = () => {
+      const k = b.dataset.k!, v = input.value;
+      if (k === 'del') input.value = v.slice(0, -1);
+      else if (k === '.') { if (!v.includes('.')) input.value = (v || '0') + '.' }
+      else if (v.replace('.', '').length < 12) {
+        const dec = v.split('.')[1];
+        if (dec !== undefined && dec.length >= prompt.decimalPlaces) return;
+        input.value = v === '0' ? k : v + k;
+      }
+      if ('vibrate' in navigator) navigator.vibrate?.(6);
+      input.dispatchEvent(new Event('input'));
+    };
+  });
   input.oninput = () => {
     input.value = input.value.replace(/[^\d.,]/g, '');
     err.textContent = '';
@@ -177,7 +197,7 @@ function roundView() {
       play.lock();
       clearInterval(timerId); reveal(rc);
     } catch (x) {
-      if (x instanceof RuleError && x.code === 'INVALID_INPUT') { err.textContent = x.message; input.focus(); }
+      if (x instanceof RuleError && x.code === 'INVALID_INPUT') { err.textContent = x.message; if (!touch) input.focus(); }
       else alertErr(x);
     }
   };

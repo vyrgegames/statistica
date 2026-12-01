@@ -508,3 +508,28 @@ body.kb .hud, body.kb .topbar { opacity: .85; }
 .topbar .corner { position: static; justify-self: end; align-self: start; display: flex; align-items: center; min-height: 52px; }
 .topbar .corner .icon-btn { width: 44px; height: 44px; display: grid; place-items: center; padding: 0; font-size: 22px; }
 @media (max-width: 560px) { .topbar .corner { min-height: 46px; } .topbar .corner { top: auto; right: auto; } }
+
+/* ===== v12: in-game number pad (touch devices) ===== */
+.inputbar:has(.keypad) { flex-wrap: wrap; row-gap: 8px; }
+.inputbar:has(.keypad) .ring { order: 1; width: 48px; height: 48px; }
+.inputbar:has(.keypad) .field { order: 2; }
+.inputbar:has(.keypad) .field input { caret-color: transparent; cursor: default; user-select: none; -webkit-user-select: none; }
+.inputbar:has(.keypad) .keypad { order: 3; }
+.inputbar:has(.keypad) .btn.lock { order: 4; width: 100%; min-height: 52px; }
+.keypad { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.keypad > span { min-height: 44px; }
+.key { min-height: 44px; border: 0; color: #f2f5ff; font: 26px/1 var(--num); cursor: pointer; touch-action: manipulation;
+  background: rgba(14, 10, 40, .88); box-shadow: inset 0 0 0 1.5px var(--brand-edge), inset 0 -3px 0 rgba(0,0,0,.25);
+  clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px);
+  transition: transform 100ms var(--ease-out), background-color 100ms ease; -webkit-tap-highlight-color: transparent; }
+.key:active { transform: scale(0.95); background: rgba(66, 191, 228, .22); }
+.key.del { font: 22px/1 var(--read); color: var(--muted); }
+/* compact question panel so the ship and scene stay visible above it */
+@media (pointer: coarse) {
+  .qpanel { padding: 12px 14px 14px; margin-bottom: 8px; }
+  .qpanel .prompt { font-size: 17px; line-height: 1.3; }
+  .kicker { margin-bottom: 6px; }
+  .inputbar .field input { padding: 10px 0; font-size: 22px; }
+  .dock.err { min-height: 18px; margin: 2px auto 0; font-size: 13px; }
+}
+@media (pointer: coarse) and (max-height: 700px) { .key { min-height: 38px; font-size: 22px; } .keypad { gap: 5px; } }
