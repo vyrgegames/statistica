@@ -57,20 +57,28 @@ const sandbox = import.meta.env.DEV && params.has('sandbox');
 // Dev aid: ?demo=<screen> renders any screen from throwaway in-memory data (used by screens.html)
 const demo = import.meta.env.DEV ? params.get('demo') : null;
 const mem = new Map<string, string>();
+/** localStorage, or an in-memory stand-in when the browser blocks storage (private modes, disabled cookies). */
+function safeStorage() {
+  try { const k = 'statistica:probe'; localStorage.setItem(k, '1'); localStorage.removeItem(k); return browserStorage() }
+  catch { const m = new Map<string, string>(); return { get: (k: string) => m.get(k) ?? null, set: (k: string, v: string) => void m.set(k, v), remove: (k: string) => void m.delete(k), keys: () => [...m.keys()] } as ReturnType<typeof browserStorage> }
+}
+const readPrefs = () => { try { const v = JSON.parse(localStorage.getItem('statistica:prefs') ?? '{}'); return v && typeof v === 'object' ? v : {} } catch { return {} } };
 const auth = new Authority(demo ? {
   get: k => mem.get(k) ?? null, set: (k, v) => void mem.set(k, v), remove: k => void mem.delete(k), keys: () => [...mem.keys()],
 } as ReturnType<typeof browserStorage> : sandbox ? {
   get: k => sessionStorage.getItem(k), set: (k, v) => sessionStorage.setItem(k, v), remove: k => sessionStorage.removeItem(k),
   keys: () => Object.keys(sessionStorage).filter(k => k.startsWith('statistica:attempt:')),
-} as ReturnType<typeof browserStorage> : browserStorage());
+} as ReturnType<typeof browserStorage> : safeStorage());
 const scene = new Scene(document.getElementById('space') as HTMLCanvasElement);
-const prefs = JSON.parse(localStorage.getItem('statistica:prefs') ?? '{}') as { reducedMotion?: boolean; sound?: boolean; music?: boolean; sfxVol?: number; musicVol?: number };
+const prefs = readPrefs() as { reducedMotion?: boolean; sound?: boolean; music?: boolean; sfxVol?: number; musicVol?: number };
 sfx.enabled = prefs.sound ?? true; sfx.volume = prefs.sfxVol ?? 0.8;
 musicPrefs.enabled = prefs.music ?? true; musicPrefs.volume = prefs.musicVol ?? 0.55;
-const savePrefs = () => { localStorage.setItem('statistica:prefs', JSON.stringify(prefs)); applyLevels() };
+const savePrefs = () => { try { localStorage.setItem('statistica:prefs', JSON.stringify(prefs)) } catch { /* storage blocked */ } applyLevels() };
 // Browsers only allow audio after a user gesture: the first tap or key starts the music.
-const unlockAudio = () => { play.unlock(); removeEventListener('pointerdown', unlockAudio); removeEventListener('keydown', unlockAudio) };
-addEventListener('pointerdown', unlockAudio); addEventListener('keydown', unlockAudio);
+// (pointerdown is not a user activation for touch on iOS; pointerup/touchend/click are)
+const UNLOCK_EVENTS = ['pointerup', 'touchend', 'click', 'keydown'] as const;
+const unlockAudio = () => { play.unlock(); if (play.running()) UNLOCK_EVENTS.forEach(ev => removeEventListener(ev, unlockAudio)) };
+UNLOCK_EVENTS.forEach(ev => addEventListener(ev, unlockAudio, { passive: true }));
 const applyPrefs = () => {
   const rm = prefs.reducedMotion ?? matchMedia('(prefers-reduced-motion: reduce)').matches;
   scene.reducedMotion = rm; document.body.classList.toggle('rm', rm);
@@ -112,12 +120,17 @@ function home() {
       <h1 class="title" data-text="STATISTICA">STATISTICA</h1>
       <p class="tag">HOW FAR CAN YOUR KNOWLEDGE TAKE YOU?</p><p class="fine top">7 questions · 30 seconds each · closer guesses fly farther</p>
       <button class="btn" id="play" ${a?.state === 'expired' ? 'disabled' : ''}>${label}</button>
-      <p class="fine">DAILY CHALLENGE #${String(d.ordinal).padStart(3, '0')}<span class="sep"> · </span><br class="brk">Next challenge in <span id="reset">${resetIn()}</span></p>
+      <p class="fine">DAILY CHALLENGE #${String(a?.ordinal ?? d.ordinal).padStart(3, '0')}<span class="sep"> · </span><br class="brk">Next challenge in <span id="reset">${resetIn()}</span></p>
       ${d.damaged ? `<p class="err">Saved progress for today is damaged and can’t be replayed officially.</p>` : ''}
       <nav class="nav"><button class="link" data-go="how">How to Play</button><button class="link" data-go="stats">Statistics</button></nav>
     </section>`;
   clearInterval(timerId);
-  timerId = window.setInterval(() => { const el = document.getElementById('reset'); if (el) el.textContent = resetIn(); else clearInterval(timerId) }, 20_000);
+  // tick the countdown; once midnight Pacific passes, rebuild the home screen for the new day
+  timerId = window.setInterval(() => {
+    const el = document.getElementById('reset'); if (!el) return clearInterval(timerId);
+    if (Date.now() >= d.nextResetAt) return home();
+    el.textContent = resetIn();
+  }, 15_000);
   const play = document.getElementById('play') as HTMLButtonElement;
   play.disabled = play.disabled || d.damaged;
   play.onclick = () => {
@@ -145,7 +158,7 @@ function roundView() {
       <h2 class="prompt" id="q" tabindex="-1">${h(prompt.prompt)}</h2></section>
     <form class="dock inputbar fade-in" id="f" novalidate>
       <div class="ring" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" class="track"/><circle cx="20" cy="20" r="17" class="arc" id="ring"/></svg><span id="timer" role="timer">30</span></div>
-      <div class="field"><input id="g" ${touch ? 'readonly inputmode="none" tabindex="-1"' : 'inputmode="numeric" pattern="[0-9,]*"'} autocomplete="off" aria-label="Your guess in ${h(prompt.unitLabel)}" aria-describedby="err" placeholder="your estimate…" /><span class="unit">${h(prompt.unitLabel)}</span></div>
+      <div class="field"><input id="g" ${touch ? 'readonly inputmode="none" tabindex="-1"' : 'inputmode="numeric" pattern="[0-9,]*"'} autocomplete="off" aria-label="Your guess in ${h(prompt.unitLabel)}" aria-describedby="q err" placeholder="your estimate…" /><span class="unit">${h(prompt.unitLabel)}</span></div>
       <button class="btn lock" id="lock">LOCK IN</button>
       ${touch ? `<div class="keypad" role="group" aria-label="Number pad">${['1', '2', '3', '4', '5', '6', '7', '8', '9', prompt.decimalPlaces > 0 ? '.' : '', '0', 'del']
         .map(k => k ? `<button type="button" class="key${k === 'del' ? ' del' : ''}" data-k="${k}" aria-label="${k === 'del' ? 'Delete' : k}">${k === 'del' ? '⌫' : k}</button>` : '<span></span>').join('')}</div>` : ''}
@@ -157,7 +170,9 @@ function roundView() {
   const timer = document.getElementById('timer')!;
   const ring = document.getElementById('ring')!;
   // Deadline starts only now that prompt + input are on screen.
-  const { deadlineAt } = auth.beginRound(a);
+  let deadlineAt: number;
+  try { ({ deadlineAt } = auth.beginRound(a)) } catch (e) { return alertErr(e) }
+  say(`Question ${prompt.position} of 7. ${prompt.prompt} Answer in ${prompt.unitLabel}.`);
   let rev = r.draft?.rev ?? 0;
   if (r.draft) input.value = r.draft.raw;
   if (!touch) input.focus();
@@ -242,13 +257,14 @@ function reveal(rc: AnswerReceipt) {
   const pts = document.getElementById('pts')!, more = document.getElementById('more')!, score = document.getElementById('hud-score')!;
   const next = document.getElementById('next') as HTMLButtonElement;
   let done = false;
+  more.inert = true; // hidden Next/source can't be tapped or tabbed to until the reveal settles
   const settle = () => {
     if (done) return; done = true;
     pts.textContent = `+${rc.points}`; score.textContent = String(rc.cumulativeTotal);
     (document.getElementById('meter') as HTMLElement).style.width = `${rc.points}%`;
     if (rc.points < 40 && !scene.reducedMotion) document.getElementById('rv')?.classList.add('shake');
     
-    more.style.opacity = '1';
+    more.style.opacity = '1'; more.inert = false;
     document.getElementById('skip')?.remove(); next.focus();
   };
   syncGold(a);
@@ -281,7 +297,7 @@ function reveal(rc: AnswerReceipt) {
     requestAnimationFrame(step);
   }
   document.getElementById('skip')!.onclick = () => { scene.settle(); settle() };
-  next.onclick = () => { document.querySelectorAll('.banner').forEach(b => b.remove()); scene.settle(); settle(); if (last) return results(); auth.next(a); roundView(); };
+  next.onclick = () => { if (!done) return; document.querySelectorAll('.banner').forEach(b => b.remove()); scene.settle(); if (last) return results(); try { auth.next(a) } catch (e) { return alertErr(e) } roundView(); };
 }
 
 const TIER_RGB: Record<string, string> = { bullseye: '255,210,90', 'dead-on': '90,216,255', sharp: '90,255,176', close: '184,240,74', ballpark: '255,162,74', 'way-off': '255,72,96' };
@@ -315,7 +331,7 @@ function results() {
   app.innerHTML = `<header class="hud"><div class="logo">STATISTICA</div><div></div></header>
     <div class="results-page">
     <section class="sumcard fade-in tier-${tierOf(avg)}">
-      <div class="sumhead"><span>DAILY CHALLENGE #${num}</span><span>${new Date(a.completedAt ?? Date.now()).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}</span></div>
+      <div class="sumhead"><span>DAILY CHALLENGE #${num}</span><span>${new Date(`${a.challengeId}T12:00:00Z`).toLocaleDateString(undefined, { month: 'short', day: 'numeric', timeZone: 'UTC' })}</span></div>
       <div class="sumscore" role="img" aria-label="Score ${total} out of ${MAX_TOTAL}"><b id="big">0</b><span>/ ${MAX_TOTAL}</span></div>
       <div class="sumdest">${dest.name.toUpperCase()}</div>
       <div class="journey" aria-label="Reached ${dest.name}, ${DESTINATIONS.indexOf(dest) + 1} of 8 destinations">
@@ -360,7 +376,7 @@ function results() {
   else { const t0 = performance.now(); const step = (t: number) => { const k = Math.min(1, (t - t0) / 1600); big.textContent = String(Math.round(total * (1 - (1 - k) ** 3))); if (k < 1) requestAnimationFrame(step); else big.classList.add('pulse') }; requestAnimationFrame(step) }
   const copied = document.getElementById('copied')!;
   const copy = async () => { try { await navigator.clipboard.writeText(share); copied.textContent = 'Copied.' } catch { copied.innerHTML = `<textarea readonly style="width:100%;background:none;color:inherit;border:0" onclick="this.select()">${h(share)}</textarea>` } };
-  document.getElementById('share')!.onclick = () => (navigator.share ? navigator.share({ text: share }).catch(() => {}) : copy());
+  document.getElementById('share')!.onclick = () => (navigator.share ? navigator.share({ text: share }).catch(e => { if (e?.name !== 'AbortError') copy() }) : copy());
 }
 
 // ---------- Secondary ----------
@@ -399,7 +415,7 @@ function settings() {
   (document.getElementById('rm') as HTMLInputElement).onchange = e => { prefs.reducedMotion = (e.target as HTMLInputElement).checked; localStorage.setItem('statistica:prefs', JSON.stringify(prefs)); applyPrefs() };
   const el = (id: string) => document.getElementById(id) as HTMLInputElement;
   el('snd').onchange = () => { prefs.sound = sfx.enabled = el('snd').checked; savePrefs(); if (sfx.enabled) play.tick() };
-  el('mus').onchange = () => { prefs.music = musicPrefs.enabled = el('mus').checked; savePrefs(); if (musicPrefs.enabled) music.start() };
+  el('mus').onchange = () => { prefs.music = musicPrefs.enabled = el('mus').checked; savePrefs(); musicPrefs.enabled ? music.start() : music.stop() };
   el('musVol').oninput = () => { prefs.musicVol = musicPrefs.volume = +el('musVol').value / 100; savePrefs() };
   el('sndVol').oninput = () => { prefs.sfxVol = sfx.volume = +el('sndVol').value / 100; savePrefs() };
   el('sndVol').onchange = () => play.key();
@@ -408,8 +424,15 @@ function settings() {
 }
 
 function alertErr(e: unknown) {
+  if (e instanceof RuleError && ['ATTEMPT_EXPIRED', 'STALE_REVISION', 'NOT_READY', 'ALREADY_FINALIZED'].includes(e.code)) { home(); toast(e.message); return }
   const msg = e instanceof Error ? e.message : 'Something went wrong.';
   app.insertAdjacentHTML('beforeend', `<p class="err" role="alert" style="text-align:center">${h(msg)}</p>`);
+}
+
+/** A short message that floats above whatever screen is showing. */
+function toast(msg: string) {
+  const t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = msg;
+  document.body.appendChild(t); setTimeout(() => t.remove(), 3200);
 }
 
 /** Play one round to land near a target award (demo only). */

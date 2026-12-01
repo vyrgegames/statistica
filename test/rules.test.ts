@@ -162,3 +162,34 @@ describe('T05c whole numbers only', () => {
     }
   });
 });
+
+describe('audit regressions', () => {
+  const day1 = Date.UTC(2026, 11, 5, 20); // 12:00 PT on 5 Dec
+  it('a stale "View Results" after midnight never starts a different day', () => {
+    let now = day1; const s = memStore(); const auth = new Authority(s, () => now);
+    const a = auth.startOrResume();
+    for (let i = 0; i < 7; i++) { auth.beginRound(a); auth.lockAnswer(a, `o${i}`, '50'); auth.next(a) }
+    expect(a.state).toBe('completed');
+    now = day1 + 86_400_000; // next day
+    const back = auth.startOrResume(a.challengeId);
+    expect(back.challengeId).toBe(a.challengeId);
+    expect(back.state).toBe('completed');
+    expect(s.keys().length).toBe(1); // no new attempt was created
+  });
+  it('an attempt past its 48h window expires instead of scoring or advancing', () => {
+    let now = day1; const auth = new Authority(memStore(), () => now);
+    const a = auth.startOrResume(); auth.beginRound(a); auth.saveDraft(a, 1, '50');
+    now = a.expiresAt + 1;
+    expect(() => auth.resolveTimeout(a)).toThrow(RuleError);
+    expect(a.state).toBe('expired');
+    expect(a.rounds[0].receipt).toBeNull();
+  });
+  it('a stale tab cannot overwrite newer progress', () => {
+    const now = day1; const s = memStore();
+    const tabA = new Authority(s, () => now), tabB = new Authority(s, () => now);
+    const a = tabA.startOrResume();
+    const b = tabB.startOrResume();          // same attempt, loaded in a second tab
+    tabB.beginRound(b); tabB.lockAnswer(b, 'x', '50'); // tab B moves ahead
+    expect(() => tabA.beginRound(a)).toThrow(RuleError); // tab A's copy is stale
+  });
+});

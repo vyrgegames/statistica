@@ -152,7 +152,7 @@ export class Scene {
     for (let i = 0; i < 50; i++) this.dust.push({ x: rnd() * 4000, y: rnd(), z: 1 + rnd() });
     this.glows = [hex('#9ff0ff'), hex('#b04ce0'), hex('#ff7ab8'), hex('#ffffff'), hex('#ffd27a'), hex('#ff4a4a')].map(c => glowSprite(c));
     this.sparkles = [hex('#bff4ff'), hex('#e0c8ff'), hex('#ffc8e4')].map(c => sparkleSprite(c));
-    addEventListener('resize', () => this.resize());
+    let rt = 0; addEventListener('resize', () => { clearTimeout(rt); rt = window.setTimeout(() => this.resize(), 150) });
     this.resize();
     requestAnimationFrame(ts => this.frame(ts));
     this.warmLayers();
@@ -179,7 +179,7 @@ export class Scene {
     // finer-detail ship on phones so it stays a good size at the same pixel density as the scene
     this.shipK = scale === 1 ? 1.6 : 1;
     this.ship = forge(DESIGNS[0], RED, this.shipK); this.goldShip = forge(DESIGNS[0], GOLD, this.shipK);
-    this.layers.clear();
+    this.layers.forEach(l => this.release(l)); this.layers.clear(); this.bgQueue = [];
     if (this.last) this.warmLayers();
   }
 
@@ -189,7 +189,7 @@ export class Scene {
     const f = feedbackFor(points, idx !== this.region);
     if (this.reducedMotion) { this.setTotal(newTotal); this.travel += points * 4; this.flash = f.kind === 'bad' ? 0 : 0.25; this.flashColor = f.kind === 'gold' ? '255,214,110' : '159,240,255'; return f }
     this.fx = { ...f, t: 0 };
-    if (idx !== this.region) this.pendingRegion = idx;
+    if (idx !== this.region) { this.pendingRegion = idx; this.layer(idx) }
     if (f.kind === 'bad') { this.shake = 1; this.flash = 0.35; this.flashColor = '255,60,90'; this.shipVY += 0.5 }
     else { this.shipVY -= f.intensity * 0.9; this.flash = f.kind === 'gold' ? 0.9 : f.intensity * 0.45; this.flashColor = f.kind === 'gold' ? '255,214,110' : '196,244,255' }
     if (f.kind === 'gold') this.goldGlow = 1;
@@ -202,7 +202,7 @@ export class Scene {
 
   setTotal(total: number) {
     const idx = regionIndex(total);
-    if (idx !== this.region) { this.prevRegion = this.region; this.region = idx; this.fade = this.reducedMotion ? 1 : 0 }
+    if (idx !== this.region) { this.prevRegion = this.region; this.region = idx; this.fade = this.reducedMotion ? 1 : 0; this.warmLayers() }
   }
 
   /** Jump any running effect to its settled state (Skip Animation). */
@@ -211,24 +211,45 @@ export class Scene {
     this.fx = null; this.shake = 0; this.flash = 0;
   }
 
+  /** Keep only the current and next destination in memory (≈ 2 × 12 MB on a 3× phone, not 8×). */
   private warmLayers() {
     const idle = (cb: () => void) => ('requestIdleCallback' in window ? requestIdleCallback(cb, { timeout: 2000 }) : setTimeout(cb, 200));
-    let i = 0;
-    const next = () => { if (i < REGIONS.length) { this.layer(i++); idle(next) } };
-    idle(next);
+    idle(() => {
+      const keep = new Set([this.region, this.prevRegion, Math.min(REGIONS.length - 1, this.region + 1), this.pendingRegion].filter(r => r >= 0));
+      for (const [key, l] of this.layers) if (!keep.has(+key.split(':')[0])) { this.release(l); this.layers.delete(key) }
+      keep.forEach(r => this.layer(r));
+    });
+  }
+  private release(l: { bg: HTMLCanvasElement | null; body: HTMLCanvasElement | null; bloom: HTMLCanvasElement | null }) {
+    for (const c of [l.bg, l.body, l.bloom]) if (c) { c.width = 0; c.height = 0 } // free backing memory now, not at GC
   }
 
+  private bgQueue: { key: string; msg: object }[] = []; private bgBusy = false;
   private requestBg(key: string, i: number, w: number, h: number, q: number) {
     if (!this.worker) {
       this.worker = new BgWorker();
       this.worker.onmessage = (e: MessageEvent<{ key: string; w: number; h: number; px: Uint8ClampedArray }>) => {
-        const l = this.layers.get(e.data.key); if (!l) return;
-        const c = document.createElement('canvas'); c.width = e.data.w; c.height = e.data.h;
-        c.getContext('2d')!.putImageData(new ImageData(e.data.px as unknown as Uint8ClampedArray<ArrayBuffer>, e.data.w, e.data.h), 0, 0);
-        l.bg = c; l.readyAt = performance.now();
+        this.bgBusy = false;
+        const l = this.layers.get(e.data.key);
+        if (l) {
+          const c = document.createElement('canvas'); c.width = e.data.w; c.height = e.data.h;
+          const cx = c.getContext('2d');
+          if (cx) { cx.putImageData(new ImageData(e.data.px as unknown as Uint8ClampedArray<ArrayBuffer>, e.data.w, e.data.h), 0, 0); l.bg = c; l.readyAt = performance.now() }
+        }
+        this.pumpBg();
       };
     }
-    this.worker.postMessage({ key, spec: BG[i], w, h, seed: i + 1, unit: 120 * q });
+    this.bgQueue = this.bgQueue.filter(j => j.key !== key);
+    // current region first, so the scene you are looking at paints before the prefetch
+    const job = { key, msg: { key, spec: BG[i], w, h, seed: i + 1, unit: 120 * q } };
+    i === this.region ? this.bgQueue.unshift(job) : this.bgQueue.push(job);
+    this.pumpBg();
+  }
+  private pumpBg() {
+    if (this.bgBusy || !this.worker) return;
+    this.bgQueue = this.bgQueue.filter(j => this.layers.has(j.key)); // drop jobs for sizes we no longer show
+    const job = this.bgQueue.shift(); if (!job) return;
+    this.bgBusy = true; this.worker.postMessage(job.msg);
   }
 
   private layer(i: number) {
@@ -247,7 +268,7 @@ export class Scene {
           b.beginPath(); b.arc(Wi * 0.68, Hi * 0.36, Rs * 0.98, 0, Math.PI * 2); b.fill();
         }
       }
-      const q = Math.min(2, Math.max(1, this.px / 1.5));
+      const q = this.cssW < 700 ? 1 : Math.min(2, Math.max(1, this.px / 1.5));
       l = { bg: null, q, body, bloom }; this.layers.set(key, l);
       this.requestBg(key, i, Math.round(Wi * 2 * q), Math.round(Hi * q), q);
     }
@@ -272,6 +293,11 @@ export class Scene {
   }
 
   private frame(ts: number) {
+    requestAnimationFrame(t => this.frame(t)); // schedule first: one bad frame must never stop the scene
+    try { this.step(ts) } catch (e) { if (!this.warned) { this.warned = true; console.error('scene frame failed', e) } }
+  }
+  private warned = false;
+  private step(ts: number) {
     const dt = Math.min(40, ts - (this.last || ts)); this.last = ts; this.t += dt / 1000;
     if (this.fx) {
       this.fx.t += dt;
@@ -293,7 +319,6 @@ export class Scene {
     this.shipVY += (-this.shipY * 0.004 - this.shipVY * 0.010) * dt; this.shipY += this.shipVY * dt * 0.06;
     this.updateSparks(dt, hyper);
     this.draw(hyper);
-    requestAnimationFrame(t => this.frame(t));
   }
 
   private shipPos() {

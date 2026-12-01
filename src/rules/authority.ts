@@ -73,7 +73,15 @@ export class Authority {
       throw new RuleError('ATTEMPT_EXPIRED', 'Saved progress for this challenge is damaged and cannot be replayed officially.');
     }
   }
-  private save(a: Attempt) { a.revision++; this.store.set(this.key(a.challengeId), JSON.stringify(a)) }
+  /** Optimistic concurrency: refuse to overwrite a newer copy written by another tab. */
+  private save(a: Attempt) {
+    const raw = this.store.get(this.key(a.challengeId));
+    if (raw) { try { const cur = JSON.parse(raw) as Attempt; if (cur.attemptId === a.attemptId && cur.revision > a.revision) throw new RuleError('STALE_REVISION', 'This game was updated in another tab.') } catch (e) { if (e instanceof RuleError) throw e } }
+    a.revision++; this.store.set(this.key(a.challengeId), JSON.stringify(a));
+  }
+  private expireIfClosed(a: Attempt) {
+    if (a.state === 'active' && this.clock() >= a.expiresAt) { a.state = 'expired'; this.save(a); throw new RuleError('ATTEMPT_EXPIRED', 'This challenge has closed.') }
+  }
 
   getDaily() {
     const c = challengeFor(this.clock());
@@ -89,6 +97,13 @@ export class Authority {
     const now = this.clock();
     const daily = this.getDaily();
     if (challengeId && daily.resumable?.challengeId === challengeId) return this.settle(daily.resumable);
+    // asked for a specific challenge that is no longer today's (e.g. a tab left open past midnight):
+    // never silently start a different one — return it if it exists (completed/expired), else refuse
+    if (challengeId && challengeId !== daily.challengeId) {
+      const old = (() => { try { return this.load(challengeId) } catch { return null } })();
+      if (old) return this.settle(old);
+      throw new RuleError('ATTEMPT_EXPIRED', 'That challenge has closed.');
+    }
     if (daily.damaged) throw new RuleError('ATTEMPT_EXPIRED', 'Saved progress is damaged.');
     if (daily.today) return this.settle(daily.today);
     const qs = questionsFor(daily.ordinal);
@@ -153,6 +168,7 @@ export class Authority {
   resolveTimeout(a: Attempt): AnswerReceipt {
     const r = a.rounds[a.currentIndex];
     if (r.receipt) return r.receipt;
+    this.expireIfClosed(a);
     const q = byRevision.get(r.revisionId)!;
     const p = r.draft?.valid ? parseGuess(r.draft.raw, q) : null;
     return this.finalize(a, a.currentIndex, p && p.ok ? p.value : null, true);
@@ -161,6 +177,7 @@ export class Authority {
   /** Advance after the reveal. Completes the attempt after round seven. */
   next(a: Attempt): Attempt {
     if (!a.rounds[a.currentIndex].receipt) throw new RuleError('NOT_READY', 'Round still open.');
+    if (a.state === 'active') this.expireIfClosed(a);
     if (a.currentIndex < QUESTIONS_PER_DAY - 1) a.currentIndex++;
     this.save(a);
     return a;

@@ -565,3 +565,10 @@ input.vol::-moz-range-track { height: 6px; background: linear-gradient(90deg, #7
 input.vol::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; margin-top: -7px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px rgba(66,191,228,.35); }
 input.vol::-moz-range-thumb { width: 20px; height: 20px; border: 0; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px rgba(66,191,228,.35); }
 input.vol:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+
+/* small floating notice (e.g. "That challenge has closed.") */
+.toast { position: fixed; left: 50%; top: max(20px, env(safe-area-inset-top)); transform: translateX(-50%); z-index: 9; padding: 10px 16px;
+  background: rgba(14,10,40,.96); border: 1.5px solid var(--brand-edge); color: #e6e2ff; font-size: 14px; border-radius: 10px;
+  animation: toastIn 220ms var(--ease-out) both, toastOut 300ms ease 2.8s forwards; }
+@keyframes toastIn { from { opacity: 0; transform: translate(-50%, -8px); } }
+@keyframes toastOut { to { opacity: 0; transform: translate(-50%, -8px); } }

@@ -30,7 +30,8 @@ function boot(): AudioContext | null {
     applyLevels();
     document.addEventListener('visibilitychange', () => { if (!ac) return; document.hidden ? void ac.suspend() : void ac.resume() });
   }
-  if (ac.state === 'suspended' && !document.hidden) void ac.resume();
+  // resume from 'suspended' and iOS's non-standard 'interrupted' (e.g. after a phone call)
+  if ((ac.state as string) !== 'running' && !document.hidden) void ac.resume().catch(() => {});
   return ac;
 }
 
@@ -70,7 +71,7 @@ function note(a: AudioContext, v: Voice) {
 }
 function burst(a: AudioContext, o: { at?: number; dur: number; vol: number; type?: BiquadFilterType; from: number; to?: number; q?: number; bus?: AudioNode; wet?: number }) {
   const t0 = a.currentTime + (o.at ?? 0), src = a.createBufferSource(), f = a.createBiquadFilter(), g = a.createGain();
-  src.buffer = noise(a); f.type = o.type ?? 'bandpass'; f.Q.value = o.q ?? 1;
+  src.buffer = noise(a); src.loop = true; f.type = o.type ?? 'bandpass'; f.Q.value = o.q ?? 1;
   f.frequency.setValueAtTime(o.from, t0); if (o.to) f.frequency.exponentialRampToValueAtTime(o.to, t0 + o.dur);
   g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(o.vol, t0 + Math.min(0.02, o.dur / 4)); g.gain.exponentialRampToValueAtTime(0.0001, t0 + o.dur);
   src.connect(f).connect(g).connect(o.bus ?? sfxBus);
@@ -95,6 +96,7 @@ function ensureLayers(a: AudioContext) {
 export const music = {
   /** Start (or keep) the loop. Safe to call repeatedly; requires a prior user gesture. */
   start() {
+    if (!musicPrefs.enabled) return;
     const a = boot(); if (!a || playing) return;
     ensureLayers(a); playing = true; step = 0; nextT = a.currentTime + 0.1;
     setLayerGains(a, true);
@@ -141,6 +143,8 @@ const C5 = [72, 76, 79, 84, 88, 91]; // C major arpeggio notes (MIDI)
 export const play = {
   /** Call from any user gesture to unlock audio and start the music. */
   unlock() { boot(); music.start() },
+  /** True once the browser has actually let audio start. */
+  running() { return ac?.state === 'running' },
   key() { const a = boot(); if (!a) return; note(a, { type: 'square', f: 1500 + Math.random() * 180, dur: 0.035, vol: 0.035, filter: 3500 }) },
   lock() {
     const a = boot(); if (!a) return;
