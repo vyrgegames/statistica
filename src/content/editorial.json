@@ -5401,5 +5401,10 @@
   "action": "reword",
   "prompt": "Of all described animal species, what percentage are insects?",
   "reason": "fact-check Dec 8: disambiguate"
+ },
+ {
+  "id": "ap-great-wall",
+  "action": "cut",
+  "reason": "same fact as the scheduled Great Wall branches stat; 21,196 km only holds counting all branches"
  }
 ]

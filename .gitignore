@@ -4,3 +4,5 @@ dist/
 *.log
 .claude/settings.local.json
 perf/*/lighthouse.json
+marketing/queue/
+marketing/log/

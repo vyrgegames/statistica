@@ -249,9 +249,6 @@
  "an-snow-to-water@1": [],
  "an-earth-tilt@1": [],
  "an-emperor-penguin-height@1": [],
- "ap-great-wall@1": [
-  "great-wall"
- ],
  "ap-big-ben-height@1": [],
  "ap-grand-canyon-depth@1": [],
  "ap-grand-canyon-length@1": [],
@@ -309,6 +306,67 @@
  "ap-iss-gravity@1": [
   "iss"
  ],
+ "b27-mercury-diameter@1": [],
+ "b27-pluto-vs-moon@1": [
+  "moon"
+ ],
+ "b27-jupiter-mass-share@1": [
+  "jupiter"
+ ],
+ "b27-saturn-density@1": [],
+ "b27-venus-gravity@1": [],
+ "b27-saturn-vs-jupiter@1": [
+  "jupiter"
+ ],
+ "b27-moon-density@1": [
+  "moon"
+ ],
+ "b27-crust-oxygen@1": [],
+ "b27-water-hydrogen@1": [],
+ "b27-tennis-net@1": [],
+ "b27-soccer-goal-shape@1": [
+  "soccer"
+ ],
+ "b27-nfl-end-zones@1": [],
+ "b27-mound-vs-bases@1": [],
+ "b27-hockey-goal-shape@1": [],
+ "b27-bill-of-rights-share@1": [],
+ "b27-constitution-signers@1": [],
+ "b27-quarter-copper@1": [
+  "moneyus"
+ ],
+ "b27-gps-orbit-day@1": [],
+ "b27-superior-share@1": [],
+ "b27-permafrost-share@1": [],
+ "b27-venus-temp@1": [],
+ "b27-jupiter-day@1": [
+  "jupiter"
+ ],
+ "b27-neptune-distance@1": [
+  "sun"
+ ],
+ "b27-mercury-year@1": [
+  "sun"
+ ],
+ "b27-iron-melting@1": [],
+ "b27-rugby-team@1": [],
+ "b27-cricket-pitch@1": [],
+ "b27-volleyball-net@1": [],
+ "b27-indy-laps@1": [],
+ "b27-hundred-years-war@1": [],
+ "b27-declaration-signers@1": [],
+ "b27-wright-first-flight@1": [],
+ "b27-iphone-price@1": [
+  "moneyus"
+ ],
+ "b27-intel-4004@1": [],
+ "b27-shakespeare-sonnets@1": [],
+ "b27-euro-largest-note@1": [],
+ "b27-fort-knox-gold@1": [],
+ "b27-baikal-depth@1": [],
+ "b27-angel-falls@1": [],
+ "b27-germany-neighbours@1": [],
+ "b27-hubble-mirror@1": [],
  "cul-pyramid-giza-height@1": [
   "pyramid"
  ],

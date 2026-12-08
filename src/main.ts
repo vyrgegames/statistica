@@ -8,6 +8,7 @@ import { DESTINATIONS, destinationFor, MAX_TOTAL, scoreGuess } from './rules/sco
 import { DESIGNS as SHIPS, forge as forgeShip, RED as RED_PAL, GOLD as GOLD_PAL } from './game/shipforge';
 import { Scene } from './game/scene';
 import { BANK } from './rules/content';
+import { collectSave, decodeSave, encodeSave } from './rules/savecode';
 import { play, sfx, music, musicPrefs, applyLevels, intensityFor } from './game/sfx';
 
 const app = document.getElementById('app')!;
@@ -101,7 +102,7 @@ const markColor = (p: number) => `rgb(${p >= 100 ? '255,210,90' : p >= 95 ? '90,
 function hud(right: string) {
   const prac = attempt?.mode === 'practice';
   if (!attempt) return `<header class="hud"><div class="logo">STATISTICA</div><div>${right}</div></header>`;
-  const a = attempt, total = a.totalPoints;
+  const a = attempt, total = Number(a.totalPoints) || 0;
   const pips = a.rounds.map((r, i) => `<i class="${r.receipt ? 'done' : i === a.currentIndex ? 'now' : ''}"></i>`).join('');
   return `<header class="topbar">
     <div class="chip"><small>SCORE</small><b id="hud-score">${total}</b></div>
@@ -125,7 +126,7 @@ function home() {
       <h1 class="title" data-text="STATISTICA">STATISTICA</h1>
       <p class="tag">HOW FAR CAN YOUR KNOWLEDGE TAKE YOU?</p><p class="fine top"><span class="nw">7 questions · 30 seconds each.</span> <span class="nw">Closer guesses fly farther.</span></p>
       <button class="btn" id="play" ${a?.state === 'expired' ? 'disabled' : ''}>${label}</button>
-      <p class="fine">DAILY CHALLENGE #${String(a?.ordinal ?? d.ordinal).padStart(3, '0')}<span class="sep"> · </span><br class="brk">Next challenge in <span id="reset">${resetIn()}</span></p>
+      <p class="fine">DAILY CHALLENGE #${String(Number(a?.ordinal ?? d.ordinal) || 0).padStart(3, '0')}<span class="sep"> · </span><br class="brk">Next challenge in <span id="reset">${resetIn()}</span></p>
       ${d.damaged ? `<p class="err">Saved progress for today is damaged and can’t be replayed officially.</p>` : ''}
       <nav class="nav"><button class="link" data-go="how">How to Play</button><button class="link" data-go="stats">Statistics</button><button class="link" data-go="practice" aria-label="Practice past days">Practice<span class="long"> past days</span></button></nav>
     </section>`;
@@ -337,7 +338,7 @@ function results() {
   const shipIcon = forgeShip(SHIPS[0], scene.golden ? GOLD_PAL : RED_PAL).toDataURL();
   clearInterval(timerId);
   const prac = a.mode === 'practice';
-  const total = a.totalPoints, dest = destinationFor(total), num = String(a.ordinal).padStart(3, '0');
+  const total = Number(a.totalPoints) || 0, dest = destinationFor(total), num = String(Number(a.ordinal) || 0).padStart(3, '0');
   scene.setTotal(total);
   const recs = a.rounds.map(r => ({ rc: r.receipt!, q: BANK.find(x => x.revisionId === r.revisionId)! }));
   const bulls = recs.filter(x => x.rc.points === 100).length;
@@ -408,6 +409,36 @@ function stats() {
   const s = auth.stats();
   panel('Statistics', s.played ? `<div class="stats"><div><b>${s.played}</b><small>Played</small></div><div><b>${s.mean}</b><small>Average</small></div><div><b>${s.best}</b><small>Best</small></div><div><b>${s.streak}</b><small>Streak</small></div><div><b>${s.bestStreak}</b><small>Best streak</small></div></div>`
     : `<p class="fact">No completed challenges yet. Play today’s to start your record.</p>`);
+  const body = document.querySelector('.dock.panel')!;
+  body.querySelector('.row')!.insertAdjacentHTML('beforebegin', `<div class="row"><button class="link" id="savecopy">Copy save code</button><button class="link" id="saveload">Load save code</button></div><div id="savemsg" class="src" role="status"></div>`);
+  const msg = document.getElementById('savemsg')!;
+  document.getElementById('savecopy')!.onclick = async () => {
+    const all: Record<string, string> = {};
+    try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i)!; all[k] = localStorage.getItem(k) ?? '' } } catch { /* storage blocked */ }
+    const code = encodeSave(collectSave(all));
+    try { await navigator.clipboard.writeText(code); msg.textContent = 'Copied'; }
+    catch { msg.innerHTML = '<textarea readonly rows="4" style="width:100%"></textarea>'; const t = msg.querySelector('textarea')!; t.value = code; t.focus(); t.select(); }
+  };
+  document.getElementById('saveload')!.onclick = () => {
+    const code = prompt('Paste your save code'); if (code === null) return;
+    const data = decodeSave(code);
+    // Every saved round must point at a question this build knows, or the results screen can't render it.
+    const known = new Set(BANK.map(q => q.revisionId));
+    if (data && Object.entries(data).some(([k, v]) => k.startsWith('statistica:attempt:') && (JSON.parse(v).rounds as { revisionId: string }[]).some(r => !known.has(r.revisionId)))) { alert("That save code didn't work."); return; }
+    if (!data) { alert("That save code didn't work."); return; }
+    if (!confirm('Replace progress on this device?')) return;
+    const mine = () => Object.keys(localStorage).filter(k => k.startsWith('statistica:') && !k.startsWith('statistica:practice:'));
+    const snap: Record<string, string> = {};
+    try {
+      for (const k of mine()) snap[k] = localStorage.getItem(k) ?? '';
+      mine().forEach(k => localStorage.removeItem(k));
+      for (const [k, v] of Object.entries(data)) localStorage.setItem(k, v);
+    } catch {
+      try { mine().forEach(k => localStorage.removeItem(k)); for (const [k, v] of Object.entries(snap)) localStorage.setItem(k, v) } catch { /* best effort */ }
+      alert("That save code didn't work."); return;
+    }
+    location.reload();
+  };
 }
 function practice() {
   const today = mainAuth.getDaily().ordinal;
@@ -516,7 +547,7 @@ function runDemo(kind: string) {
     default: return home();
   }
 }
-if (demo) runDemo(demo); else home();
+if (demo) runDemo(demo); else if (params.has('practice')) { history.replaceState(null, '', location.pathname); practice() } else home(); // ?practice opens the past-days list (linked from /day/ pages)
 if (import.meta.env.PROD && 'serviceWorker' in navigator) addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(() => { /* offline support is optional */ }) });
 
 // Dev aid: ?region=0-7 previews a destination's art.

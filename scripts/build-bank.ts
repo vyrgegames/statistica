@@ -116,6 +116,16 @@ const pool = [...bank].sort(() => rnd() - 0.5);
 const used = new Set<string>();
 const TEMPLATE: Diff[] = ['accessible', 'moderate', 'moderate', 'challenging', 'accessible', 'moderate', 'challenging'];
 const days: string[][] = [];
+// append-only: days already in schedule.json are frozen (players have seen them); new days only use unused questions
+try {
+  const prev = JSON.parse(readFileSync(join(root, 'schedule.json'), 'utf8')) as { days: string[][] };
+  const ids = new Set(bank.map(q => q.revisionId));
+  for (const d of prev.days) {
+    const missing = d.filter(id => !ids.has(id));
+    if (missing.length) throw new Error(`frozen schedule references missing questions: ${missing.join(', ')}`);
+    days.push(d); d.forEach(id => used.add(id.replace(/@\d+$/, '')));
+  }
+} catch (e) { if ((e as NodeJS.ErrnoException).code !== 'ENOENT') throw e }
 for (;;) {
   const day: typeof bank = [];
   for (let slot = 0; slot < 7; slot++) {

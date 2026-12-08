@@ -1,0 +1,42 @@
+# Daily marketing: builds today's posts from the question schedule and auto-posts them where credentials exist.
+name: Daily marketing posts
+
+on:
+  schedule:
+    - cron: '30 15 * * *' # 7:30 am Pacific (PST), when people check their phones
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: 'Dry run (print, do not post)'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: marketing
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node marketing/generate.mjs --days 7
+      - name: Post today's items
+        env:
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+          MASTODON_INSTANCE: ${{ secrets.MASTODON_INSTANCE }}
+        run: node marketing/publish.mjs ${{ (github.event_name == 'workflow_dispatch' && inputs.dry) && '--dry' || '' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: marketing-queue
+          path: marketing/queue/
+          retention-days: 14

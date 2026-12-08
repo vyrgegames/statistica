@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T01:26:06.722Z",
+ "generatedAt": "2026-12-08T20:23:51.871Z",
  "note": "Frozen daily sets. Day N (1-based ordinal, Pacific calendar from 2026-11-30) = days[(N-1) % days.length].",
  "days": [
   [
@@ -478,6 +478,69 @@
    "ab-pregnancy-weeks@1",
    "ap-london-uk-share@1",
    "hea-japan-life-expectancy@1"
+  ],
+  [
+   "b27-indy-laps@1",
+   "b27-constitution-signers@1",
+   "b27-angel-falls@1",
+   "b27-jupiter-mass-share@1",
+   "cul-statue-liberty-height@1",
+   "b27-gps-orbit-day@1",
+   "b27-shakespeare-sonnets@1"
+  ],
+  [
+   "nat-giraffe-height@1",
+   "b27-nfl-end-zones@1",
+   "b27-mercury-year@1",
+   "b27-crust-oxygen@1",
+   "b27-iphone-price@1",
+   "b27-superior-share@1",
+   "b27-fort-knox-gold@1"
+  ],
+  [
+   "b27-wright-first-flight@1",
+   "b27-soccer-goal-shape@1",
+   "geo-sahara-area@1",
+   "b27-pluto-vs-moon@1",
+   "b27-declaration-signers@1",
+   "b27-quarter-copper@1",
+   "b27-iron-melting@1"
+  ],
+  [
+   "fw-un-members@1",
+   "b27-mercury-diameter@1",
+   "b27-hubble-mirror@1",
+   "b27-mound-vs-bases@1",
+   "b27-euro-largest-note@1",
+   "b27-bill-of-rights-share@1",
+   "b27-intel-4004@1"
+  ],
+  [
+   "b27-jupiter-day@1",
+   "b27-tennis-net@1",
+   "fh-dollar-length@1",
+   "b27-permafrost-share@1",
+   "b27-germany-neighbours@1",
+   "b27-venus-gravity@1",
+   "b27-baikal-depth@1"
+  ],
+  [
+   "b27-cricket-pitch@1",
+   "b27-saturn-density@1",
+   "b27-hundred-years-war@1",
+   "b27-water-hydrogen@1",
+   "fh-queen-width@1",
+   "b27-hockey-goal-shape@1",
+   "b27-neptune-distance@1"
+  ],
+  [
+   "b27-rugby-team@1",
+   "b27-moon-density@1",
+   "fl-great-white-length@1",
+   "b27-saturn-vs-jupiter@1",
+   "b27-volleyball-net@1",
+   "fc-burj-vs-everest@1",
+   "b27-venus-temp@1"
   ]
  ]
 }

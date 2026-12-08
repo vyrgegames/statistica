@@ -1,0 +1,733 @@
+[
+  {
+    "id": "b27-mercury-diameter",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "Mercury's diameter is what percentage of Earth's?",
+    "answer": 38,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-pluto-vs-moon",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "Pluto's diameter is what percentage of our Moon's diameter?",
+    "answer": 68,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-jupiter-mass-share",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "Jupiter's mass is what percentage of the combined mass of all eight planets?",
+    "answer": 71,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-saturn-density",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "Saturn's average density is what percentage of the density of water?",
+    "answer": 69,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-venus-gravity",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "Surface gravity on Venus is what percentage of surface gravity on Earth?",
+    "answer": 91,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-saturn-vs-jupiter",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "Saturn's equatorial diameter is what percentage of Jupiter's?",
+    "answer": 84,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-moon-density",
+    "kind": "stat",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "The Moon's average density is what percentage of Earth's average density?",
+    "answer": 61,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-crust-oxygen",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "challenging",
+    "prompt": "By mass, what percentage of Earth's crust is oxygen?",
+    "answer": 46,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Oxygen",
+      "url": "https://www.britannica.com/science/oxygen"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "b27-water-hydrogen",
+    "kind": "stat",
+    "category": "Science",
+    "difficulty": "challenging",
+    "prompt": "By mass, what percentage of a water molecule (H2O) is hydrogen?",
+    "answer": 11,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Royal Society of Chemistry",
+      "title": "The Merck Index: Water",
+      "url": "https://merckindex.rsc.org/monographs/m11507"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-tennis-net",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "moderate",
+    "prompt": "A tennis net is 3 feet high at the centre. That is what percentage of its height at the posts?",
+    "answer": 86,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "International Tennis Federation",
+      "title": "Rules of Tennis 2026",
+      "url": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-soccer-goal-shape",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "moderate",
+    "prompt": "A regulation soccer goal's height is what percentage of its width?",
+    "answer": 33,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "IFAB",
+      "title": "Laws of the Game: Law 1, The Field of Play",
+      "url": "https://www.theifab.com/laws/chapter/4"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-nfl-end-zones",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "moderate",
+    "prompt": "Counting both end zones, what percentage of an NFL field's total length is end zone?",
+    "answer": 17,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NFL Football Operations",
+      "title": "NFL Rulebook",
+      "url": "https://operations.nfl.com/the-rules/nfl-rulebook/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-mound-vs-bases",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "challenging",
+    "prompt": "In Major League Baseball, the distance from the pitcher's plate to home plate is what percentage of the distance between bases?",
+    "answer": 67,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "MLB",
+      "title": "Glossary: Field Dimensions",
+      "url": "https://www.mlb.com/glossary/rules/field-dimensions"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-hockey-goal-shape",
+    "kind": "stat",
+    "category": "Sports",
+    "difficulty": "moderate",
+    "prompt": "An NHL goal's height is what percentage of its width?",
+    "answer": 67,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "NHL",
+      "title": "Official Rules 2024-25 (Rule 2)",
+      "url": "https://media.nhl.com/site/asset/public/ext/2024-25/2024-25Rules.pdf"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-bill-of-rights-share",
+    "kind": "stat",
+    "category": "History",
+    "difficulty": "moderate",
+    "prompt": "The Bill of Rights makes up what percentage of all 27 amendments to the US Constitution?",
+    "answer": 37,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "US National Archives",
+      "title": "The Bill of Rights: A Transcription",
+      "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-constitution-signers",
+    "kind": "stat",
+    "category": "History",
+    "difficulty": "moderate",
+    "prompt": "What percentage of the 55 delegates to the 1787 Constitutional Convention signed the US Constitution?",
+    "answer": 71,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "US National Archives",
+      "title": "Meet the Framers of the Constitution",
+      "url": "https://www.archives.gov/founding-docs/founding-fathers"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-quarter-copper",
+    "kind": "stat",
+    "category": "Economics",
+    "difficulty": "moderate",
+    "prompt": "By weight, what percentage of a modern US quarter is copper?",
+    "answer": 92,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "United States Mint",
+      "title": "Coin Specifications",
+      "url": "https://www.usmint.gov/learn/coin-and-medal-programs/coin-specifications"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-gps-orbit-day",
+    "kind": "stat",
+    "category": "Technology",
+    "difficulty": "moderate",
+    "prompt": "A GPS satellite's time to orbit Earth once is what percentage of a 24-hour day?",
+    "answer": 50,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "US government (GPS.gov)",
+      "title": "GPS Space Segment",
+      "url": "https://www.gps.gov/systems/gps/space/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-superior-share",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "Lake Superior covers what percentage of the total surface area of the five Great Lakes?",
+    "answer": 34,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Areas and Volumes of the Great Lakes",
+      "url": "https://www.britannica.com/topic/Areas-and-Volumes-of-the-Great-Lakes-1800353"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-greenland-ice",
+    "kind": "stat",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "What percentage of Greenland is covered by its ice sheet?",
+    "answer": 80,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "National Snow and Ice Data Center",
+      "title": "Ice Sheets: Quick Facts",
+      "url": "https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-permafrost-share",
+    "kind": "stat",
+    "category": "Nature",
+    "difficulty": "challenging",
+    "prompt": "Permafrost lies under what percentage of the Northern Hemisphere's exposed (ice-free) land?",
+    "answer": 24,
+    "unit": "%",
+    "decimals": 0,
+    "source": {
+      "publisher": "National Snow and Ice Data Center",
+      "title": "Frozen Ground and Permafrost",
+      "url": "https://nsidc.org/learn/parts-cryosphere/frozen-ground-permafrost"
+    },
+    "referenceYear": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "b27-venus-temp",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "What is the average surface temperature on Venus, in °C?",
+    "answer": 464,
+    "unit": "°C",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-jupiter-day",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "accessible",
+    "prompt": "How many hours long is one day on Jupiter?",
+    "answer": 10,
+    "unit": "hours",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-neptune-distance",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "challenging",
+    "prompt": "How far is Neptune from the Sun on average, in millions of kilometres?",
+    "answer": 4515,
+    "unit": "million km",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-mercury-year",
+    "kind": "scale",
+    "category": "Space",
+    "difficulty": "moderate",
+    "prompt": "How many Earth days does Mercury take to orbit the Sun once?",
+    "answer": 88,
+    "unit": "days",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Mercury Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-iron-melting",
+    "kind": "scale",
+    "category": "Science",
+    "difficulty": "challenging",
+    "prompt": "At what temperature does pure iron melt, in °C?",
+    "answer": 1538,
+    "unit": "°C",
+    "decimals": 0,
+    "source": {
+      "publisher": "Royal Society of Chemistry",
+      "title": "Periodic Table: Iron",
+      "url": "https://periodic-table.rsc.org/element/26/iron"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-rugby-team",
+    "kind": "scale",
+    "category": "Sports",
+    "difficulty": "accessible",
+    "prompt": "How many players does each team have on the field in a rugby union match?",
+    "answer": 15,
+    "unit": "players",
+    "decimals": 0,
+    "source": {
+      "publisher": "World Rugby",
+      "title": "Laws of the Game: Law 3, Team",
+      "url": "https://passport.world.rugby/laws-of-the-game/laws-by-number/3-team/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-cricket-pitch",
+    "kind": "scale",
+    "category": "Sports",
+    "difficulty": "accessible",
+    "prompt": "How long is a cricket pitch, in yards?",
+    "answer": 22,
+    "unit": "yards",
+    "decimals": 0,
+    "source": {
+      "publisher": "MCC",
+      "title": "Laws of Cricket: Law 6, The Pitch",
+      "url": "https://www.lords.org/mcc/the-laws/the-pitch"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-volleyball-net",
+    "kind": "scale",
+    "category": "Sports",
+    "difficulty": "moderate",
+    "prompt": "How high is the top of a men's indoor volleyball net, in centimetres?",
+    "answer": 243,
+    "unit": "cm",
+    "decimals": 0,
+    "source": {
+      "publisher": "Government of Western Australia",
+      "title": "Sports Dimensions Guide: Volleyball (FIVB rules)",
+      "url": "https://dlgsc.wa.gov.au/sport-and-recreation/sports-dimensions-guide/volleyball"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-indy-laps",
+    "kind": "scale",
+    "category": "Sports",
+    "difficulty": "accessible",
+    "prompt": "How many laps of the 2.5-mile oval make up the Indianapolis 500?",
+    "answer": 200,
+    "unit": "laps",
+    "decimals": 0,
+    "source": {
+      "publisher": "INDYCAR",
+      "title": "Indianapolis 500",
+      "url": "https://www.indycar.com/Schedule/2027/Indianapolis-500"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-hundred-years-war",
+    "kind": "scale",
+    "category": "History",
+    "difficulty": "moderate",
+    "prompt": "How many years did the Hundred Years' War between England and France actually last?",
+    "answer": 116,
+    "unit": "years",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Hundred Years' War",
+      "url": "https://www.britannica.com/event/Hundred-Years-War"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-declaration-signers",
+    "kind": "scale",
+    "category": "History",
+    "difficulty": "accessible",
+    "prompt": "How many people signed the US Declaration of Independence?",
+    "answer": 56,
+    "unit": "signers",
+    "decimals": 0,
+    "source": {
+      "publisher": "Harvard University Declaration Resources Project",
+      "title": "FAQs",
+      "url": "https://declaration.fas.harvard.edu/faqs"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-wright-first-flight",
+    "kind": "scale",
+    "category": "Technology",
+    "difficulty": "accessible",
+    "prompt": "How many seconds did the Wright brothers' first powered flight in 1903 last?",
+    "answer": 12,
+    "unit": "seconds",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "120 Years Ago: The First Powered Flight at Kitty Hawk",
+      "url": "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-iphone-price",
+    "kind": "scale",
+    "category": "Technology",
+    "difficulty": "accessible",
+    "prompt": "How much did the cheapest original iPhone cost at its 2007 US launch, in US dollars?",
+    "answer": 499,
+    "unit": "US dollars",
+    "decimals": 0,
+    "source": {
+      "publisher": "Apple Newsroom",
+      "title": "iPhone Premieres This Friday Night at Apple Retail Stores",
+      "url": "https://www.apple.com/newsroom/2007/06/28iPhone-Premieres-This-Friday-Night-at-Apple-Retail-Stores/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-intel-4004",
+    "kind": "scale",
+    "category": "Technology",
+    "difficulty": "challenging",
+    "prompt": "How many transistors were on Intel's first microprocessor, the 4004 from 1971?",
+    "answer": 2300,
+    "unit": "transistors",
+    "decimals": 0,
+    "source": {
+      "publisher": "Intel",
+      "title": "Intel's First Microprocessor",
+      "url": "https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-shakespeare-sonnets",
+    "kind": "scale",
+    "category": "Entertainment",
+    "difficulty": "challenging",
+    "prompt": "How many sonnets were in the 1609 collection of Shakespeare's sonnets?",
+    "answer": 154,
+    "unit": "sonnets",
+    "decimals": 0,
+    "source": {
+      "publisher": "Folger Shakespeare Library",
+      "title": "About Shakespeare's Sonnets",
+      "url": "https://www.folger.edu/explore/shakespeares-works/shakespeares-sonnets/about-shakespeares-sonnets/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-euro-largest-note",
+    "kind": "scale",
+    "category": "Economics",
+    "difficulty": "accessible",
+    "prompt": "What is the largest euro banknote the European Central Bank still issues, in euros?",
+    "answer": 200,
+    "unit": "euros",
+    "decimals": 0,
+    "source": {
+      "publisher": "European Central Bank",
+      "title": "ECB ends production and issuance of €500 banknote",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2016/html/pr160504.en.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-fort-knox-gold",
+    "kind": "scale",
+    "category": "Economics",
+    "difficulty": "challenging",
+    "prompt": "How much gold is stored at Fort Knox, in millions of troy ounces?",
+    "answer": 147,
+    "unit": "million troy oz",
+    "decimals": 0,
+    "source": {
+      "publisher": "United States Mint",
+      "title": "Fort Knox Bullion Depository",
+      "url": "https://www.usmint.gov/learn/tours-and-locations/fort-knox"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-baikal-depth",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "challenging",
+    "prompt": "How deep is Lake Baikal, the world's deepest lake, at its deepest point, in metres?",
+    "answer": 1642,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "Guinness World Records",
+      "title": "Deepest lake",
+      "url": "https://www.guinnessworldrecords.com/world-records/deepest-lake"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-angel-falls",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "moderate",
+    "prompt": "How tall is Angel Falls in Venezuela, the world's highest waterfall, in metres?",
+    "answer": 979,
+    "unit": "metres",
+    "decimals": 0,
+    "source": {
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Angel Falls",
+      "url": "https://www.britannica.com/place/Angel-Falls"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-germany-neighbours",
+    "kind": "scale",
+    "category": "Geography",
+    "difficulty": "accessible",
+    "prompt": "How many countries share a land border with Germany?",
+    "answer": 9,
+    "unit": "countries",
+    "decimals": 0,
+    "source": {
+      "publisher": "deutschland.de",
+      "title": "Germany's nine neighbours",
+      "url": "https://www.deutschland.de/en/topic/politics/germany-nine-neighbours-facts"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-chicken-incubation",
+    "kind": "scale",
+    "category": "Nature",
+    "difficulty": "accessible",
+    "prompt": "How many days does a chicken egg take to hatch?",
+    "answer": 21,
+    "unit": "days",
+    "decimals": 0,
+    "source": {
+      "publisher": "Oklahoma State University Extension",
+      "title": "Artificial Incubation",
+      "url": "https://extension.okstate.edu/fact-sheets/artificial-incubation.html"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  },
+  {
+    "id": "b27-hubble-mirror",
+    "kind": "scale",
+    "category": "Technology",
+    "difficulty": "moderate",
+    "prompt": "How wide is the Hubble Space Telescope's primary mirror, in centimetres?",
+    "answer": 240,
+    "unit": "cm",
+    "decimals": 0,
+    "source": {
+      "publisher": "NASA",
+      "title": "Hubble vs. Webb",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/hubble-vs-webb/"
+    },
+    "referenceYear": null,
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "_comment": "All marketing settings live here. Edit this file, not the scripts.",
+  "site": "https://playstatistica.com",
+  "name": "Statistica",
+  "epoch": "2026-11-30",
+  "timezone": "America/Los_Angeles",
+  "queueDays": 7,
+  "hashtags": ["Statistica", "dailygame"],
+  "channels": {
+    "bsky": "Bluesky",
+    "mastodon": "Mastodon",
+    "reddit": "Reddit",
+    "hn": "Hacker News",
+    "email": "Email / newsletter",
+    "shorts": "TikTok / Shorts / Reels",
+    "teachers": "Teacher outreach",
+    "discord": "Discord",
+    "streamers": "Streamers and YouTubers",
+    "directory": "Game directories",
+    "friends": "Friends and group chats"
+  },
+  "autopost": {
+    "_comment": "Posting runs only when the matching secrets exist (see README.md, Marketing). Without them it is a dry run.",
+    "bsky": true,
+    "mastodon": true,
+    "mastodonInstance": "https://mastodon.social"
+  },
+  "weekly": { "redditDay": "Monday", "emailDay": "Thursday", "shortsDays": ["Tuesday", "Thursday", "Saturday"] }
+}

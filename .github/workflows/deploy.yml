@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '10 8 * * *' # daily, just after midnight Pacific: publishes yesterday's answer page, feed and sitemap
 
 permissions:
   contents: read

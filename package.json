@@ -5,9 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && node marketing/site-pages.mjs",
     "test": "vitest run",
-    "perf": "node scripts/perf/run.mjs"
+    "perf": "node scripts/perf/run.mjs",
+    "marketing": "node marketing/generate.mjs",
+    "marketing:post": "node marketing/publish.mjs"
   },
   "devDependencies": {
     "lighthouse": "^13.7.0",
