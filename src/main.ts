@@ -330,7 +330,7 @@ function results() {
   const recs = a.rounds.map(r => ({ rc: r.receipt!, q: BANK.find(x => x.revisionId === r.revisionId)! }));
   const bulls = recs.filter(x => x.rc.points === 100).length;
   const avg = Math.round(total / 7);
-  const share = `STATISTICA · Daily Challenge #${num} · ${total}/${MAX_TOTAL} · ${dest.name}\n${recs.map(x => ({ bullseye: '🟨', 'dead-on': '🟦', sharp: '🟩', close: '🟩', ballpark: '🟧', 'way-off': '🟥' } as Record<string, string>)[tierOf(x.rc.points, x.rc.normalizedGuess !== null)]).join('')}`;
+  const share = `STATISTICA · Daily Challenge #${num} · ${total}/${MAX_TOTAL} · ${dest.name}\n${recs.map(x => ({ bullseye: '🟨', 'dead-on': '🟦', sharp: '🟩', close: '🟩', ballpark: '🟧', 'way-off': '🟥' } as Record<string, string>)[tierOf(x.rc.points, x.rc.normalizedGuess !== null)]).join('')}\nhttps://playstatistica.com`;
   app.innerHTML = `<header class="hud"><div class="logo">STATISTICA</div><div></div></header>
     <div class="results-page">
     <section class="sumcard fade-in tier-${tierOf(avg)}">

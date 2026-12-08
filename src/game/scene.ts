@@ -556,7 +556,7 @@ const SHIP_C: Record<string, string> = { o: '#2a0612', a: '#9a1830', b: '#e0384a
 
 function sphere(ctx: CanvasRenderingContext2D, cx: number, cy: number, R: number, seed: number,
   surface: (nx: number, ny: number, nz: number, lit: number, x: number, y: number) => RGB | null, atmo?: RGB) {
-  const size = Math.ceil(R * 2 + 12), x0 = Math.floor(cx - size / 2), y0 = Math.floor(cy - size / 2);
+  const size = Math.ceil(R * 2 * 1.08 + 12), x0 = Math.floor(cx - size / 2), y0 = Math.floor(cy - size / 2);
   const img = ctx.getImageData(x0, y0, size, size); const d = img.data;
   const L = [-0.55, -0.45, 0.7]; const ln = Math.hypot(...L);
   for (let py = 0; py < size; py++) for (let px = 0; px < size; px++) {
