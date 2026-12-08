@@ -34,12 +34,6 @@
   "reason": "tighten wording"
  },
  {
-  "id": "s-insects",
-  "action": "reword",
-  "prompt": "What percentage of all known animal species are insects?",
-  "reason": "tighten wording"
- },
- {
   "id": "s-freshwater",
   "action": "keep"
  },
@@ -5383,5 +5377,29 @@
   "id": "te-raw-egg-water",
   "action": "cut",
   "reason": "boring: food composition"
+ },
+ {
+  "id": "fc-wall-vs-equator",
+  "action": "reword",
+  "prompt": "Counting all of its branches, the Great Wall of China's total length is what percentage of Earth's circumference at the equator?",
+  "reason": "fact-check Dec 8: disambiguate"
+ },
+ {
+  "id": "fl-skin-weight",
+  "action": "reword",
+  "prompt": "Including the fat layer just beneath it, what percentage of an adult's body weight is skin?",
+  "reason": "fact-check Dec 8: disambiguate"
+ },
+ {
+  "id": "an-avocado-water",
+  "action": "reword",
+  "prompt": "What percentage of an avocado's weight is water?",
+  "reason": "fact-check Dec 8: disambiguate"
+ },
+ {
+  "id": "s-insects",
+  "action": "reword",
+  "prompt": "Of all described animal species, what percentage are insects?",
+  "reason": "fact-check Dec 8: disambiguate"
  }
 ]

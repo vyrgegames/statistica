@@ -156,11 +156,11 @@
  {
   "questionId": "s-insects",
   "revisionId": "s-insects@1",
-  "prompt": "What percentage of all known animal species are insects?",
+  "prompt": "Of all described animal species, what percentage are insects?",
   "categoryId": "Biology",
   "difficulty": "moderate",
   "kind": "stat",
-  "canonicalAnswer": 80,
+  "canonicalAnswer": 75,
   "unitLabel": "%",
   "decimalPlaces": 0,
   "inputMin": 1,
@@ -2312,7 +2312,7 @@
  {
   "questionId": "an-avocado-water",
   "revisionId": "an-avocado-water@1",
-  "prompt": "What percentage of a avocado's weight is water?",
+  "prompt": "What percentage of an avocado's weight is water?",
   "categoryId": "Nature",
   "difficulty": "moderate",
   "kind": "stat",
@@ -4138,7 +4138,7 @@
  {
   "questionId": "fc-wall-vs-equator",
   "revisionId": "fc-wall-vs-equator@1",
-  "prompt": "The Great Wall of China's length is what percentage of Earth's circumference at the equator?",
+  "prompt": "Counting all of its branches, the Great Wall of China's total length is what percentage of Earth's circumference at the equator?",
   "categoryId": "History",
   "difficulty": "moderate",
   "kind": "stat",
@@ -5128,7 +5128,7 @@
  {
   "questionId": "fl-skin-weight",
   "revisionId": "fl-skin-weight@1",
-  "prompt": "What percentage of an adult's body weight is skin?",
+  "prompt": "Including the fat layer just beneath it, what percentage of an adult's body weight is skin?",
   "categoryId": "Human Body",
   "difficulty": "moderate",
   "kind": "stat",

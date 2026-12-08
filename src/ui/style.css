@@ -600,3 +600,22 @@ input.vol:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 .panel .steps { line-height: 1.45; padding-left: 22px; margin: 0 0 14px; }
 .panel .steps li + li { margin-top: 10px; }
 .panel .src b { color: #e6e2ff; }
+
+/* v16 */
+.home .nav { grid-template-columns: repeat(3, 1fr); max-width: 640px; }
+@media (max-width: 560px) {
+  .home .nav { grid-template-columns: 1fr 1fr; }
+  .home .nav .link:nth-child(3) { grid-column: 1 / -1; }
+}
+.archive { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; max-height: 50vh; overflow-y: auto; margin: 6px 0 14px; padding-right: 4px; }
+.archive .link { font: 600 14px var(--pixel); letter-spacing: .1em; color: #fff; padding: 12px 8px; background: rgba(14,10,40,.78); border: 2px solid rgba(196,244,255,.28); }
+.archive .link:hover { border-color: var(--cyan); }
+.practice-note { text-align: center; color: var(--muted); margin: 10px 0 0; }
+.keypad .key[data-k="000"] { font-size: 22px; }
+/* phones: keep all three home actions on one row so the hero keeps its height (ship stays clear of the title) */
+@media (max-width: 560px) {
+  .home .nav { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .home .nav .link:nth-child(3) { grid-column: auto; }
+  .home .nav .link { font-size: 14px !important; padding: 12px 6px; letter-spacing: .06em; }
+  .home .nav .long { display: none; }
+}

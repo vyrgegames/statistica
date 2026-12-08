@@ -3,7 +3,7 @@ import '@fontsource/inter/400.css';
 import '@fontsource/inter/500.css';
 import '@fontsource/inter/600.css';
 import '@fontsource/inter/800.css';
-import { Attempt, Authority, AnswerReceipt, browserStorage, RuleError } from './rules/authority';
+import { Attempt, Authority, AnswerReceipt, browserStorage, dateForOrdinal, RuleError } from './rules/authority';
 import { DESTINATIONS, destinationFor, MAX_TOTAL, scoreGuess } from './rules/scoring';
 import { DESIGNS as SHIPS, forge as forgeShip, RED as RED_PAL, GOLD as GOLD_PAL } from './game/shipforge';
 import { Scene } from './game/scene';
@@ -63,14 +63,17 @@ function safeStorage() {
   catch { const m = new Map<string, string>(); return { get: (k: string) => m.get(k) ?? null, set: (k: string, v: string) => void m.set(k, v), remove: (k: string) => void m.delete(k), keys: () => [...m.keys()] } as ReturnType<typeof browserStorage> }
 }
 const readPrefs = () => { try { const v = JSON.parse(localStorage.getItem('statistica:prefs') ?? '{}'); return v && typeof v === 'object' ? v : {} } catch { return {} } };
-const auth = new Authority(demo ? {
+const mainAuth = new Authority(demo ? {
   get: k => mem.get(k) ?? null, set: (k, v) => void mem.set(k, v), remove: k => void mem.delete(k), keys: () => [...mem.keys()],
 } as ReturnType<typeof browserStorage> : sandbox ? {
   get: k => sessionStorage.getItem(k), set: (k, v) => sessionStorage.setItem(k, v), remove: k => sessionStorage.removeItem(k),
   keys: () => Object.keys(sessionStorage).filter(k => k.startsWith('statistica:attempt:')),
 } as ReturnType<typeof browserStorage> : safeStorage());
+/** Practice runs live in memory only: nothing about them reaches official storage. */
+const practiceAuth = new Authority({ get: k => mem.get(`p:${k}`) ?? null, set: (k, v) => void mem.set(`p:${k}`, v), remove: k => void mem.delete(`p:${k}`) });
+let auth = mainAuth;
 const scene = new Scene(document.getElementById('space') as HTMLCanvasElement);
-const prefs = readPrefs() as { reducedMotion?: boolean; sound?: boolean; music?: boolean; sfxVol?: number; musicVol?: number };
+const prefs = readPrefs() as { reducedMotion?: boolean; sound?: boolean; music?: boolean; sfxVol?: number; musicVol?: number; relaxed?: boolean };
 sfx.enabled = prefs.sound ?? true; sfx.volume = prefs.sfxVol ?? 0.8;
 musicPrefs.enabled = prefs.music ?? true; musicPrefs.volume = prefs.musicVol ?? 0.55;
 const savePrefs = () => { try { localStorage.setItem('statistica:prefs', JSON.stringify(prefs)) } catch { /* storage blocked */ } applyLevels() };
@@ -96,18 +99,20 @@ const say = (s: string) => { live.textContent = ''; setTimeout(() => (live.textC
 const markColor = (p: number) => `rgb(${p >= 100 ? '255,210,90' : p >= 95 ? '90,216,255' : p >= 85 ? '90,255,176' : p >= 65 ? '184,240,74' : p >= 40 ? '255,162,74' : '255,72,96'})`; // tier colours
 
 function hud(right: string) {
+  const prac = attempt?.mode === 'practice';
   if (!attempt) return `<header class="hud"><div class="logo">STATISTICA</div><div>${right}</div></header>`;
   const a = attempt, total = a.totalPoints;
   const pips = a.rounds.map((r, i) => `<i class="${r.receipt ? 'done' : i === a.currentIndex ? 'now' : ''}"></i>`).join('');
   return `<header class="topbar">
     <div class="chip"><small>SCORE</small><b id="hud-score">${total}</b></div>
-    <div class="prog" aria-label="Question ${a.currentIndex + 1} of 7"><div class="pips">${pips}</div><small>QUESTION ${a.currentIndex + 1} OF 7</small></div>
+    <div class="prog" aria-label="Question ${a.currentIndex + 1} of 7"><div class="pips">${pips}</div><small>${prac ? 'PRACTICE · ' : ''}QUESTION ${a.currentIndex + 1} OF 7</small></div>
     <div class="corner">${right}</div></header>`;
 }
 
 // ---------- Home ----------
 function home() {
   clearInterval(timerId);
+  auth = mainAuth;
   const d = auth.getDaily();
   const a = d.resumable ?? d.today;
   attempt = null;
@@ -122,7 +127,7 @@ function home() {
       <button class="btn" id="play" ${a?.state === 'expired' ? 'disabled' : ''}>${label}</button>
       <p class="fine">DAILY CHALLENGE #${String(a?.ordinal ?? d.ordinal).padStart(3, '0')}<span class="sep"> · </span><br class="brk">Next challenge in <span id="reset">${resetIn()}</span></p>
       ${d.damaged ? `<p class="err">Saved progress for today is damaged and can’t be replayed officially.</p>` : ''}
-      <nav class="nav"><button class="link" data-go="how">How to Play</button><button class="link" data-go="stats">Statistics</button></nav>
+      <nav class="nav"><button class="link" data-go="how">How to Play</button><button class="link" data-go="stats">Statistics</button><button class="link" data-go="practice" aria-label="Practice past days">Practice<span class="long"> past days</span></button></nav>
     </section>`;
   clearInterval(timerId);
   // tick the countdown; once midnight Pacific passes, rebuild the home screen for the new day
@@ -134,7 +139,7 @@ function home() {
   const play = document.getElementById('play') as HTMLButtonElement;
   play.disabled = play.disabled || d.damaged;
   play.onclick = () => {
-    try { attempt = auth.startOrResume(a?.challengeId); } catch (e) { return alertErr(e) }
+    try { attempt = auth.startOrResume(a?.challengeId, prefs.relaxed ? 60 : 30); } catch (e) { return alertErr(e) }
     attempt.state === 'completed' ? results() : roundView();
   };
   play.focus();
@@ -142,7 +147,7 @@ function home() {
 }
 
 function bindNav() {
-  app.querySelectorAll<HTMLElement>('[data-go]').forEach(el => (el.onclick = () => ({ home, how, stats, settings, terms } as Record<string, () => void>)[el.dataset.go!]()));
+  app.querySelectorAll<HTMLElement>('[data-go]').forEach(el => (el.onclick = () => ({ home, how, stats, settings, terms, practice } as Record<string, () => void>)[el.dataset.go!]()));
 }
 
 // ---------- Question ----------
@@ -154,14 +159,14 @@ function roundView() {
   const prompt = auth.prompt(a);
   app.innerHTML = `${hud(`<button class="icon-btn" data-go="settings" aria-label="Settings (timer keeps running)">⚙</button>`)}
     <div class="spacer"></div>
-    <section class="qpanel fade-in"><div class="kicker"><span>${h(prompt.categoryId.toUpperCase())}</span><span>QUESTION ${prompt.position} OF 7</span></div>
+    <section class="qpanel fade-in"><div class="kicker"><span>${a.mode === 'practice' ? 'PRACTICE · ' : ''}${h(prompt.categoryId.toUpperCase())}</span><span>QUESTION ${prompt.position} OF 7</span></div>
       <h2 class="prompt" id="q" tabindex="-1">${h(prompt.prompt)}</h2></section>
     <form class="dock inputbar fade-in" id="f" novalidate>
       <div class="ring" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" class="track"/><circle cx="20" cy="20" r="17" class="arc" id="ring"/></svg><span id="timer" role="timer">30</span></div>
-      <div class="field"><input id="g" ${touch ? 'readonly inputmode="none" tabindex="-1"' : 'inputmode="numeric" pattern="[0-9,]*"'} autocomplete="off" aria-label="Your guess in ${h(prompt.unitLabel)}" aria-describedby="q err" placeholder="your estimate…" /><span class="unit">${h(prompt.unitLabel)}</span></div>
+      <div class="field"><input id="g" ${touch ? 'readonly inputmode="none" tabindex="-1"' : 'inputmode="text"'} autocomplete="off" aria-label="Your guess in ${h(prompt.unitLabel)}" aria-describedby="q err" placeholder="your estimate…" /><span class="unit">${h(prompt.unitLabel)}</span></div>
       <button class="btn lock" id="lock">LOCK IN</button>
-      ${touch ? `<div class="keypad" role="group" aria-label="Number pad">${['1', '2', '3', '4', '5', '6', '7', '8', '9', prompt.decimalPlaces > 0 ? '.' : '', '0', 'del']
-        .map(k => k ? `<button type="button" class="key${k === 'del' ? ' del' : ''}" data-k="${k}" aria-label="${k === 'del' ? 'Delete' : k}">${k === 'del' ? '⌫' : k}</button>` : '<span></span>').join('')}</div>` : ''}
+      ${touch ? `<div class="keypad" role="group" aria-label="Number pad">${['1', '2', '3', '4', '5', '6', '7', '8', '9', prompt.decimalPlaces > 0 ? '.' : '000', '0', 'del']
+        .map(k => k ? `<button type="button" class="key${k === 'del' ? ' del' : ''}" data-k="${k}" aria-label="${k === 'del' ? 'Delete' : k === '000' ? 'Three zeros' : k}">${k === 'del' ? '⌫' : k}</button>` : '<span></span>').join('')}</div>` : ''}
     </form>
     <div class="dock err" id="err" role="alert"></div>`;
   bindNav();
@@ -180,20 +185,26 @@ function roundView() {
   document.querySelectorAll<HTMLButtonElement>('.keypad .key').forEach(b => {
     b.onpointerdown = e => e.preventDefault(); // keep focus where it is
     b.onclick = () => {
-      const k = b.dataset.k!, v = input.value;
-      if (k === 'del') input.value = v.slice(0, -1);
-      else if (k === '.') { if (!v.includes('.')) input.value = (v || '0') + '.' }
-      else if (v.replace('.', '').length < 12) {
+      const k = b.dataset.k!;
+      let v = input.value.replace(/,/g, '');
+      const add = (c: string) => {
+        if (v.replace('.', '').length >= 15) return;
         const dec = v.split('.')[1];
         if (dec !== undefined && dec.length >= prompt.decimalPlaces) return;
-        input.value = v === '0' ? k : v + k;
-      }
+        v = v === '0' ? c : v + c;
+      };
+      if (k === 'del') v = v.slice(0, -1);
+      else if (k === '.') { if (!v.includes('.')) v = (v || '0') + '.' }
+      else if (k === '000') { if (v && v !== '0') for (let i = 0; i < 3; i++) add('0') }
+      else add(k);
+      const [ip, dp] = v.split('.');
+      input.value = ip.replace(/\B(?=(\d{3})+(?!\d))/g, ',') + (dp !== undefined ? `.${dp}` : '');
       if ('vibrate' in navigator && (navigator as Navigator & { userActivation?: { hasBeenActive: boolean } }).userActivation?.hasBeenActive) navigator.vibrate?.(6);
       input.dispatchEvent(new Event('input'));
     };
   });
   input.oninput = () => {
-    input.value = input.value.replace(/[^\d.,]/g, '');
+    input.value = input.value.replace(touch ? /[^\d.,]/g : /[^\d.,a-zA-Z\s_^*+\u00d7]/g, '');
     err.textContent = '';
     play.key();
     try { auth.saveDraft(a, ++rev, input.value) } catch { /* deadline passed; tick handles it */ }
@@ -203,7 +214,7 @@ function roundView() {
     const left = Math.max(0, deadlineAt - Date.now());
     const s = Math.ceil(left / 1000);
     timer.textContent = String(s);
-    ring.style.strokeDashoffset = String(106.8 * (1 - left / 30000));
+    ring.style.strokeDashoffset = String(106.8 * (1 - left / (a.timerSeconds * 1000)));
     timer.parentElement!.classList.toggle('low', s <= 5);
     for (const m of [10, 5]) if (s === m && !announced.has(m)) { announced.add(m); say(`${m} seconds left`) }
     if (s <= 5 && s > 0 && s !== lastTick) { lastTick = s; play.tick() }
@@ -325,16 +336,17 @@ function results() {
   const a = attempt!;
   const shipIcon = forgeShip(SHIPS[0], scene.golden ? GOLD_PAL : RED_PAL).toDataURL();
   clearInterval(timerId);
+  const prac = a.mode === 'practice';
   const total = a.totalPoints, dest = destinationFor(total), num = String(a.ordinal).padStart(3, '0');
   scene.setTotal(total);
   const recs = a.rounds.map(r => ({ rc: r.receipt!, q: BANK.find(x => x.revisionId === r.revisionId)! }));
   const bulls = recs.filter(x => x.rc.points === 100).length;
   const avg = Math.round(total / 7);
-  const share = `STATISTICA · Daily Challenge #${num} · ${total}/${MAX_TOTAL} · ${dest.name}\n${recs.map(x => ({ bullseye: '🟨', 'dead-on': '🟦', sharp: '🟩', close: '🟩', ballpark: '🟧', 'way-off': '🟥' } as Record<string, string>)[tierOf(x.rc.points, x.rc.normalizedGuess !== null)]).join('')}\nhttps://playstatistica.com`;
+  const share = `STATISTICA #${num} · ${dest.name} · ${total}/${MAX_TOTAL}${a.timerSeconds === 60 ? ' · relaxed timer' : ''}\n${recs.map(x => ({ bullseye: '🟨', 'dead-on': '🟦', sharp: '🟩', close: '🟩', ballpark: '🟧', 'way-off': '🟥' } as Record<string, string>)[tierOf(x.rc.points, x.rc.normalizedGuess !== null)]).join('')}\nhttps://playstatistica.com`;
   app.innerHTML = `<header class="hud"><div class="logo">STATISTICA</div><div></div></header>
     <div class="results-page">
     <section class="sumcard fade-in tier-${tierOf(avg)}">
-      <div class="sumhead"><span>DAILY CHALLENGE #${num}</span><span>${new Date(`${a.challengeId}T12:00:00Z`).toLocaleDateString(undefined, { month: 'short', day: 'numeric', timeZone: 'UTC' })}</span></div>
+      <div class="sumhead"><span>${prac ? 'PRACTICE' : 'DAILY CHALLENGE'} #${num}</span><span>${new Date(`${dateForOrdinal(a.ordinal)}T12:00:00Z`).toLocaleDateString(undefined, { month: 'short', day: 'numeric', timeZone: 'UTC' })}</span></div>
       <div class="sumscore" role="img" aria-label="Score ${total} out of ${MAX_TOTAL}"><b id="big">0</b><span>/ ${MAX_TOTAL}</span></div>
       <div class="sumdest">${dest.name.toUpperCase()}</div>
       <div class="journey" aria-label="Reached ${dest.name}, ${DESTINATIONS.indexOf(dest) + 1} of 8 destinations">
@@ -347,8 +359,7 @@ function results() {
         const t = tierOf(x.rc.points, x.rc.normalizedGuess !== null);
         return `<div class="bar t-${t}"><b>${x.rc.points}</b><span class="col"><i style="height:${Math.max(4, x.rc.points)}%;animation-delay:${300 + i * 80}ms"></i></span><small>Q${i + 1}</small></div>`;
       }).join('')}</div>
-      <div class="row"><button class="btn" id="share">Share</button></div>
-      <div class="err" id="copied" role="status" style="color:var(--muted);text-align:center"></div>
+      ${prac ? '<p class="fine practice-note">PRACTICE · NOT SCORED OR SHARED</p>' : '<div class="row"><button class="btn" id="share">Share</button></div>\n      <div class="err" id="copied" role="status" style="color:var(--muted);text-align:center"></div>'}
     </section>
     <section class="answers">
       <h3 class="bdtitle">Your answers</h3>
@@ -366,7 +377,7 @@ function results() {
         </li>`;
       }).join('')}</ol>
     </section>
-    <button class="link homebtn" data-go="home">Back to Home</button>
+    <button class="link homebtn" data-go="home">${prac ? 'Back to home' : 'Back to Home'}</button>
     </div>`;
   bindNav();
   play.final(total);
@@ -377,6 +388,7 @@ function results() {
   requestAnimationFrame(() => { meter.style.width = `${stop}%`; (document.getElementById('jship') as HTMLElement).style.left = `${stop}%` });
   if (scene.reducedMotion) big.textContent = String(total);
   else { const t0 = performance.now(); const step = (t: number) => { const k = Math.min(1, (t - t0) / 1600); big.textContent = String(Math.round(total * (1 - (1 - k) ** 3))); if (k < 1) requestAnimationFrame(step); else big.classList.add('pulse') }; requestAnimationFrame(step) }
+  if (prac) return;
   const copied = document.getElementById('copied')!;
   const copy = async () => { try { await navigator.clipboard.writeText(share); copied.textContent = 'Copied.' } catch { copied.innerHTML = `<textarea readonly style="width:100%;background:none;color:inherit;border:0" onclick="this.select()">${h(share)}</textarea>` } };
   document.getElementById('share')!.onclick = () => (navigator.share ? navigator.share({ text: share }).catch(e => { if (e?.name !== 'AbortError') copy() }) : copy());
@@ -397,6 +409,19 @@ function stats() {
   panel('Statistics', s.played ? `<div class="stats"><div><b>${s.played}</b><small>Played</small></div><div><b>${s.mean}</b><small>Average</small></div><div><b>${s.best}</b><small>Best</small></div><div><b>${s.streak}</b><small>Streak</small></div><div><b>${s.bestStreak}</b><small>Best streak</small></div></div>`
     : `<p class="fact">No completed challenges yet. Play today’s to start your record.</p>`);
 }
+function practice() {
+  const today = mainAuth.getDaily().ordinal;
+  const items = Array.from({ length: Math.max(0, today - 1) }, (_, i) => today - 1 - i);
+  panel('Practice past days', items.length ? `<p class="src">Unscored. Nothing here changes your stats or streak.</p><div class="archive">${items.map(n =>
+    `<button class="link" data-ord="${n}">#${String(n).padStart(3, '0')} · ${new Date(`${dateForOrdinal(n)}T12:00:00Z`).toLocaleDateString(undefined, { month: 'short', day: 'numeric', timeZone: 'UTC' })}</button>`).join('')}</div>`
+    : `<p class="fact">No past days yet. Come back tomorrow.</p>`);
+  app.querySelectorAll<HTMLElement>('[data-ord]').forEach(el => (el.onclick = () => {
+    auth = practiceAuth;
+    try { attempt = practiceAuth.startPractice(Number(el.dataset.ord), prefs.relaxed ? 60 : 30) } catch (e) { auth = mainAuth; return alertErr(e) }
+    scene.setTotal(0); syncGold(null); music.setIntensity(1);
+    roundView();
+  }));
+}
 function terms() {
   panel('Terms & notices', `<div class="tos">
     <p><b>Free, independent game.</b> Statistica is a free, non-commercial indie game made for fun. It is provided as is, without warranties of any kind.</p>
@@ -412,11 +437,14 @@ function settings() {
   panel('Settings', `<div class="audio-row"><label class="opt">Music <input type="checkbox" id="mus" ${musicPrefs.enabled ? 'checked' : ''}></label><input type="range" class="vol" id="musVol" min="0" max="100" value="${Math.round(musicPrefs.volume * 100)}" aria-label="Music volume"></div>
     <div class="audio-row"><label class="opt">Sound effects <input type="checkbox" id="snd" ${sfx.enabled ? 'checked' : ''}></label><input type="range" class="vol" id="sndVol" min="0" max="100" value="${Math.round(sfx.volume * 100)}" aria-label="Sound effects volume"></div>
     <label class="opt">Reduced motion <input type="checkbox" id="rm" ${scene.reducedMotion ? 'checked' : ''}></label>
+    <label class="opt">Relaxed timer (60 seconds per question) <input type="checkbox" id="relaxed" ${prefs.relaxed ? 'checked' : ''}></label>
+    <p class="src">Applies to new attempts only.</p>
     <p class="src">${wasPlaying ? 'Your timer keeps running while this is open. ' : ''}</p>
     <button class="link" id="reset" style="color:var(--bad)">Reset local data…</button>
     <button class="link tos-link" data-go="terms">Terms &amp; notices</button>`);
   (document.getElementById('rm') as HTMLInputElement).onchange = e => { prefs.reducedMotion = (e.target as HTMLInputElement).checked; localStorage.setItem('statistica:prefs', JSON.stringify(prefs)); applyPrefs() };
   const el = (id: string) => document.getElementById(id) as HTMLInputElement;
+  el('relaxed').onchange = () => { prefs.relaxed = el('relaxed').checked; savePrefs() };
   el('snd').onchange = () => { prefs.sound = sfx.enabled = el('snd').checked; savePrefs(); if (sfx.enabled) play.tick() };
   el('mus').onchange = () => { prefs.music = musicPrefs.enabled = el('mus').checked; savePrefs(); musicPrefs.enabled ? music.start() : music.stop() };
   el('musVol').oninput = () => { prefs.musicVol = musicPrefs.volume = +el('musVol').value / 100; savePrefs() };
@@ -489,6 +517,7 @@ function runDemo(kind: string) {
   }
 }
 if (demo) runDemo(demo); else home();
+if (import.meta.env.PROD && 'serviceWorker' in navigator) addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(() => { /* offline support is optional */ }) });
 
 // Dev aid: ?region=0-7 previews a destination's art.
 const dbg = import.meta.env.DEV ? new URLSearchParams(location.search).get('region') : null;

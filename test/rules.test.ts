@@ -42,7 +42,56 @@ describe('input parsing', () => {
     expect(parseGuess(' 1,234 ', q)).toEqual({ ok: true, value: 1234 });
     expect(parseGuess('42', q)).toEqual({ ok: true, value: 42 });
   });
-  it.each(['', '0', '-3', '1e3', '1/2', '12 km', '1,23', '1.5', '9999999', '1,2345'])('rejects %j', s => expect(parseGuess(s, q).ok).toBe(false));
+  it.each(['', '0', '-3', '1/2', '12 km', '1,23', '1.5', '9999999', '1,2345', '1.000', '2.5', '1e', 'e3', '8x', '1 2', '8 bn bn'])('rejects %j', s => expect(parseGuess(s, q).ok).toBe(false));
+  const big = { decimalPlaces: 0, inputMin: 1, inputMax: 1e13 };
+  it.each([
+    ['8b', 8e9], ['8 billion', 8e9], [' 8BN ', 8e9], ['2.5m', 2.5e6], ['2.5 Mn', 2.5e6], ['1.2 thousand', 1200], ['3k', 3000], ['1.1t', 1.1e12],
+    ['2 million', 2e6], ['8e9', 8e9], ['8E+9', 8e9], ['8x10^9', 8e9], ['8*10^9', 8e9], ['1.5e3', 1500],
+    ['8 000 000', 8e6], ['8_000_000', 8e6], ['1.000.000', 1e6], ['1,234,567', 1234567], ['1.1m', 1.1e6],
+  ])('forgiving %j -> %d', (s, v) => expect(parseGuess(s, big)).toEqual({ ok: true, value: v }));
+  it('requires whole numbers after expansion, honours decimals and range', () => {
+    expect(parseGuess('2.5', big).ok).toBe(false);
+    expect(parseGuess('1.0005k', big).ok).toBe(false);
+    expect(parseGuess('2.5', { ...big, decimalPlaces: 1 })).toEqual({ ok: true, value: 2.5 });
+    expect(parseGuess('2.5k', { ...big, decimalPlaces: 1 })).toEqual({ ok: true, value: 2500 });
+    expect(parseGuess('9t', { decimalPlaces: 0, inputMin: 1, inputMax: 1e6 }).ok).toBe(false);
+  });
+});
+
+describe('relaxed timer and practice', () => {
+  const t0 = Date.UTC(2026, 11, 8, 20);
+  it('a 60 s attempt times out at 60, not 30', () => {
+    let now = t0; const auth = new Authority(memStore(), () => now);
+    const a = auth.startOrResume(undefined, 60);
+    expect(a.timerSeconds).toBe(60);
+    const { deadlineAt, startedAt } = auth.beginRound(a);
+    expect(deadlineAt - startedAt).toBe(60_000);
+    now = startedAt + 45_000;
+    expect(() => auth.saveDraft(a, 1, '5')).not.toThrow();
+    now = startedAt + 60_001;
+    expect(() => auth.saveDraft(a, 2, '6')).toThrow(RuleError);
+    expect(auth.resolveTimeout(a).outcome).toBe('timeout');
+  });
+  it('practice never touches official attempts, stats or streak', () => {
+    const now = t0; const s = memStore(); const auth = new Authority(s, () => now);
+    const before = JSON.stringify(auth.stats());
+    const today = challengeFor(now).ordinal;
+    const keysBefore = s.keys().filter(k => k.startsWith('statistica:attempt:'));
+    const p = auth.startPractice(today - 1);
+    expect(p.mode).toBe('practice');
+    for (let i = 0; i < 7; i++) { auth.beginRound(p); auth.lockAnswer(p, `op${i}`, '1'); if (i < 6) auth.next(p) }
+    expect(p.state).toBe('completed');
+    expect(JSON.stringify(auth.stats())).toBe(before);
+    expect(s.keys().filter(k => k.startsWith('statistica:attempt:'))).toEqual(keysBefore);
+    expect(s.keys().some(k => k.startsWith('statistica:practice:'))).toBe(true);
+    expect(auth.getDaily().today).toBeNull();
+  });
+  it('rejects today, future and invalid ordinals', () => {
+    const auth = new Authority(memStore(), () => t0);
+    const today = challengeFor(t0).ordinal;
+    for (const o of [today, today + 1, 0, -1, 1.5]) expect(() => auth.startPractice(o)).toThrow(RuleError);
+    expect(() => auth.startPractice(1)).not.toThrow();
+  });
 });
 
 function memStore(): Storage & { keys(): string[]; m: Map<string, string> } {

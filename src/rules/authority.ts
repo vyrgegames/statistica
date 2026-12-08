@@ -55,12 +55,14 @@ export function challengeFor(now: number) {
 }
 
 function questionsFor(ordinal: number): QuestionRevision[] { return dailySet(ordinal) }
+/** Calendar date (YYYY-MM-DD) of a daily challenge ordinal. */
+export function dateForOrdinal(ordinal: number): string { return new Date(EPOCH_DATE + (ordinal - 1) * DAY).toISOString().slice(0, 10) }
 const byRevision = new Map(BANK.map(q => [q.revisionId, q]));
 
 export class Authority {
   constructor(private store: Storage, private clock: Clock = Date.now) {}
 
-  private key(id: string) { return `statistica:attempt:${id}` }
+  private key(id: string, mode: Attempt['mode'] = 'official') { return mode === 'practice' ? `statistica:practice:${id}` : `statistica:attempt:${id}` }
   private load(challengeId: string): Attempt | null {
     const raw = this.store.get(this.key(challengeId));
     if (!raw) return null;
@@ -75,9 +77,9 @@ export class Authority {
   }
   /** Optimistic concurrency: refuse to overwrite a newer copy written by another tab. */
   private save(a: Attempt) {
-    const raw = this.store.get(this.key(a.challengeId));
+    const raw = this.store.get(this.key(a.challengeId, a.mode));
     if (raw) { try { const cur = JSON.parse(raw) as Attempt; if (cur.attemptId === a.attemptId && cur.revision > a.revision) throw new RuleError('STALE_REVISION', 'This game was updated in another tab.') } catch (e) { if (e instanceof RuleError) throw e } }
-    a.revision++; this.store.set(this.key(a.challengeId), JSON.stringify(a));
+    a.revision++; this.store.set(this.key(a.challengeId, a.mode), JSON.stringify(a));
   }
   private expireIfClosed(a: Attempt) {
     if (a.state === 'active' && this.clock() >= a.expiresAt) { a.state = 'expired'; this.save(a); throw new RuleError('ATTEMPT_EXPIRED', 'This challenge has closed.') }
@@ -93,7 +95,7 @@ export class Authority {
     return { ...c, today, resumable, damaged };
   }
 
-  startOrResume(challengeId?: string): Attempt {
+  startOrResume(challengeId?: string, timerSeconds: number = TIMER_SECONDS): Attempt {
     const now = this.clock();
     const daily = this.getDaily();
     if (challengeId && daily.resumable?.challengeId === challengeId) return this.settle(daily.resumable);
@@ -109,9 +111,24 @@ export class Authority {
     const qs = questionsFor(daily.ordinal);
     const a: Attempt = {
       schema: SCHEMA, attemptId: `att-${daily.challengeId}-${now.toString(36)}`, challengeId: daily.challengeId, ordinal: daily.ordinal,
-      mode: 'official', scoringVersion: SCORING_VERSION, timerSeconds: TIMER_SECONDS, state: 'active', currentIndex: 0, revision: 0,
+      mode: 'official', scoringVersion: SCORING_VERSION, timerSeconds, state: 'active', currentIndex: 0, revision: 0,
       rounds: qs.map(q => ({ revisionId: q.revisionId, startedAt: null, deadlineAt: null, draft: null, receipt: null })),
       totalPoints: 0, startedAt: now, completedAt: null, expiresAt: daily.completionCutoffAt, ops: {},
+    };
+    this.save(a);
+    return a;
+  }
+
+  /** Unscored practice run of a past day's questions. Stored under a separate `practice:` key; never counts toward stats or streak. */
+  startPractice(ordinal: number, timerSeconds: number = TIMER_SECONDS): Attempt {
+    const now = this.clock();
+    if (!Number.isInteger(ordinal) || ordinal < 1 || ordinal >= challengeFor(now).ordinal) throw new RuleError('INVALID_INPUT', 'Only past days can be practiced.');
+    const id = dateForOrdinal(ordinal);
+    const a: Attempt = {
+      schema: SCHEMA, attemptId: `prac-${id}-${now.toString(36)}`, challengeId: id, ordinal, mode: 'practice',
+      scoringVersion: SCORING_VERSION, timerSeconds, state: 'active', currentIndex: 0, revision: 0,
+      rounds: questionsFor(ordinal).map(q => ({ revisionId: q.revisionId, startedAt: null, deadlineAt: null, draft: null, receipt: null })),
+      totalPoints: 0, startedAt: now, completedAt: null, expiresAt: Number.MAX_SAFE_INTEGER, ops: {},
     };
     this.save(a);
     return a;
