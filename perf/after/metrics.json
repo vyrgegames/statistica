@@ -1,0 +1,29 @@
+{
+  "mobileThrottled": {
+    "fcp": 1356,
+    "lcp": 1460,
+    "domContentLoaded": 1360.4,
+    "load": 1361.6,
+    "uiReadyMs": 2084,
+    "transferKB": 119.4,
+    "requests": 7
+  },
+  "desktop": {
+    "fcp": 276,
+    "lcp": 0,
+    "domContentLoaded": 270.3,
+    "load": 270.3,
+    "uiReadyMs": 489,
+    "transferKB": 119.4,
+    "requests": 7
+  },
+  "lighthouse": {
+    "performance": 72,
+    "accessibility": 100,
+    "best-practices": 96,
+    "seo": 91,
+    "LCP": "2.2 s",
+    "TBT": "1,730 ms",
+    "FCP": "0.8 s"
+  }
+}

@@ -580,3 +580,23 @@ input.vol:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
   .chip small { font-size: 15px !important; }
   .chip b { font-size: 42px; }
 }
+
+/* ===== v15 design polish (from Playwright review) ===== */
+/* one wordmark on the home screen: the hero title, not a second small logo above it */
+#app:has(.home) .hud .logo { visibility: hidden; }
+.hud { align-items: center; }
+/* tagline: readable over bright planets (Earth's cyan rim on desktop) */
+.home .tag { text-shadow: 0 0 2px rgba(5,3,20,1), 0 2px 10px rgba(5,3,20,.95); }
+.home::before { background: radial-gradient(ellipse 60% 70% at 50% 55%, rgba(8,6,26,.82), rgba(8,6,26,.45) 55%, rgba(8,6,26,0) 80%); }
+/* rules line: balanced wrap, tighter tracking so it reads as a sentence */
+.home .fine.top { text-wrap: balance; letter-spacing: .04em; max-width: 36ch; margin-left: auto; margin-right: auto; }
+/* secondary actions: equal widths, aligned to the main button */
+.home .nav { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 520px; margin: 18px auto 0; }
+.home .nav .link { width: 100%; }
+.home .fine.top .nw { display: inline-block; }
+@media (min-width: 900px) { .home .tag { font-size: 18px; } .home .fine.top { font-size: 16px; } }
+/* panels match the square, pixel-edged language of the home and game screens */
+.panel, .panel .btn, .panel .btn.ghost { border-radius: 0; }
+.panel .steps { line-height: 1.45; padding-left: 22px; margin: 0 0 14px; }
+.panel .steps li + li { margin-top: 10px; }
+.panel .src b { color: #e6e2ff; }

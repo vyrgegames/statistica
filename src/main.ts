@@ -118,7 +118,7 @@ function home() {
     <div class="spacer"></div>
     <section class="dock home fade-in">
       <h1 class="title" data-text="STATISTICA">STATISTICA</h1>
-      <p class="tag">HOW FAR CAN YOUR KNOWLEDGE TAKE YOU?</p><p class="fine top">7 questions · 30 seconds each · closer guesses fly farther</p>
+      <p class="tag">HOW FAR CAN YOUR KNOWLEDGE TAKE YOU?</p><p class="fine top"><span class="nw">7 questions · 30 seconds each.</span> <span class="nw">Closer guesses fly farther.</span></p>
       <button class="btn" id="play" ${a?.state === 'expired' ? 'disabled' : ''}>${label}</button>
       <p class="fine">DAILY CHALLENGE #${String(a?.ordinal ?? d.ordinal).padStart(3, '0')}<span class="sep"> · </span><br class="brk">Next challenge in <span id="reset">${resetIn()}</span></p>
       ${d.damaged ? `<p class="err">Saved progress for today is damaged and can’t be replayed officially.</p>` : ''}
@@ -250,7 +250,7 @@ function reveal(rc: AnswerReceipt) {
       <div class="meterrow"><div class="meter" aria-hidden="true"><i id="meter"></i></div>${offText ? `<span class="off">${offText}</span>` : ''}</div>
       <div class="morewrap">
         <div id="more" style="opacity:0;transition:opacity .3s">
-          <p class="src srcline"><a href="${h(rc.source.url)}" target="_blank" rel="noopener">${h(rc.source.publisher)} — ${h(rc.source.title)} ↗</a><span>unverified draft</span></p>
+          <p class="src srcline"><a href="${h(rc.source.url)}" target="_blank" rel="noopener">${h(rc.source.publisher)} — ${h(rc.source.title)} ↗</a></p>
           <button class="btn" id="next" style="margin-top:12px">${last ? 'View Results' : 'Next Question'}</button>
         </div>
         <button class="link skipover" id="skip">Skip animation</button>
@@ -389,8 +389,8 @@ function panel(title: string, body: string) {
   bindNav(); document.getElementById('ph')!.focus();
 }
 function how() {
-  panel('How to Play', `<ol style="line-height:1.7;padding-left:20px;margin:0 0 8px"><li><b>Estimate</b> — type a number in the unit shown.</li><li><b>Lock In</b> — you have 30 seconds per question.</li><li><b>Travel</b> — the closer you are, the farther your ship flies. Up to 100 points each, 700 total.</li></ol>
-  <p class="src">Closeness is proportional: guessing half or double the answer scores the same (59).</p><p class="src">Way Off · Ballpark · Close · Sharp · Dead On · <b style="color:var(--gold)">Bullseye</b> (100). Hit a Bullseye and your ship turns gold.</p>`);
+  panel('How to Play', `<ol class="steps"><li><b>Estimate</b> — type a number in the unit shown.</li><li><b>Lock In</b> — you have 30 seconds per question.</li><li><b>Travel</b> — the closer you are, the farther your ship flies. Up to 100 points each, 700 total.</li></ol>
+  <p class="src"><b>Number questions</b> score by ratio: guessing half or double the answer scores the same (59).</p><p class="src"><b>Percentage questions</b> score by points off: 1 point off scores 95, 10 off scores 61.</p><p class="src">Way Off · Ballpark · Close · Sharp · Dead On · <b style="color:var(--gold)">Bullseye</b> (100). Hit a Bullseye and your ship turns gold.</p>`);
 }
 function stats() {
   const s = auth.stats();

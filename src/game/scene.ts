@@ -170,7 +170,7 @@ export class Scene {
     const sameWidth = w === this.cssW;
     if (sameWidth && h <= this.cssH) return;
     this.cssH = sameWidth ? Math.max(h, this.cssH) : h; this.cssW = w;
-    const dpr = devicePixelRatio || 1;
+    const dpr = Math.min(2, devicePixelRatio || 1); // 3x screens: same art, 56% fewer pixels to fill each frame
     // phones: 1 art pixel per CSS pixel so the ship, planets and nebula share one pixel density
     const scale = w < 700 ? 1 : Math.max(2, Math.round(Math.min(w / 480, innerHeight / 300)));
     this.W = w / scale; this.H = this.cssH / scale; this.px = scale * dpr;
@@ -217,7 +217,9 @@ export class Scene {
     idle(() => {
       const keep = new Set([this.region, this.prevRegion, Math.min(REGIONS.length - 1, this.region + 1), this.pendingRegion].filter(r => r >= 0));
       for (const [key, l] of this.layers) if (!keep.has(+key.split(':')[0])) { this.release(l); this.layers.delete(key) }
-      keep.forEach(r => this.layer(r));
+      const order = [...keep].sort((a, b) => (a === this.region ? -1 : b === this.region ? 1 : 0));
+      const next = () => { const r = order.shift(); if (r === undefined) return; this.layer(r); if (order.length) idle(next) };
+      next();
     });
   }
   private release(l: { bg: HTMLCanvasElement | null; body: HTMLCanvasElement | null; bloom: HTMLCanvasElement | null }) {
@@ -261,7 +263,12 @@ export class Scene {
       let bloom: HTMLCanvasElement | null = null;
       if (body && i !== 6) {
         bloom = document.createElement('canvas'); bloom.width = body.width; bloom.height = body.height;
-        const b = bloom.getContext('2d')!; b.filter = 'blur(4px) brightness(1.35) saturate(1.3)'; b.drawImage(body, 0, 0);
+        const b = bloom.getContext('2d')!;
+        // blur a quarter-size copy (16x fewer pixels), then scale it back up: same soft glow, far cheaper
+        const sm = document.createElement('canvas'); sm.width = Math.max(1, body.width >> 2); sm.height = Math.max(1, body.height >> 2);
+        const sg = sm.getContext('2d')!; sg.filter = 'blur(1px) brightness(1.35) saturate(1.3)'; sg.drawImage(body, 0, 0, sm.width, sm.height);
+        b.imageSmoothingEnabled = true; b.imageSmoothingQuality = 'high'; b.drawImage(sm, 0, 0, body.width, body.height);
+        sm.width = sm.height = 0;
         if (i === 6) { // keep the event horizon pure black: no glow may leak into it
           const S = Math.min(Wi, Hi), Rs = Math.max(10, S * 0.105);
           b.filter = 'none'; b.globalCompositeOperation = 'destination-out';
